@@ -1,0 +1,6 @@
+role_id,title,openings,years_min,years_max,band_min_lpa,band_max_lpa,city,remote,must_have,nice_to_have,domains,search_started,hard_problem
+R1,Business Analyst,2,2,4,14,20,Bengaluru,no,SQL; Python; Dashboarding,Power BI; A/B testing,Lending; NBFC; Banking,2026-11-18,"building the weekly business review: one set of numbers the leadership team trusts, from raw tables to the dashboard."
+R2,"Senior Manager, Analytics",1,8,12,30,36,Bengaluru,no,SQL; Dashboarding; Team leadership; Unicorn experience,Python; Stakeholder management,Lending; NBFC,2026-12-01,"owning analytics end to end before the next funding round, and hiring the team under you."
+R3,Finance Analyst,1,2,5,12,18,Bengaluru,no,Excel; Financial modelling; Budgeting,Power BI; SQL,Lending; Fintech; SaaS; Banking; NBFC,2026-11-20,"building the monthly plan-vs-actual model the founder takes to the board, from scratch."
+R4,Strategy Analyst,1,1,3,16,22,Bengaluru,no,Excel; SQL; Problem solving,Consulting; Financial modelling,Consulting; Fintech; Lending,2026-11-16,"working straight with the founder on pricing, new lending partners and the board deck."
+R5,Data Analyst,1,1,3,7,9,Bengaluru,no,SQL; Excel,Python; Statistics,Lending; NBFC; Banking; Fintech,2026-11-25,turning messy operations data into the daily reports the team actually runs on.

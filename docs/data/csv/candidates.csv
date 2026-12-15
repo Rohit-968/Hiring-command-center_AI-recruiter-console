@@ -1,0 +1,901 @@
+candidate_id,name,current_title,job_family,years,current_ctc_lpa,expected_ctc_lpa,city,open_to_relocate,notice_days,domain,skills,last_active_days
+C001,Isha Pillai,FP&A Analyst,Finance,5,13.4,16.7,Bengaluru,yes,30,Fintech,Excel; Budgeting; Power BI; SQL,24
+C002,Omkar Agarwal,Product Analyst,Product analytics,1,8,10.8,Bengaluru,yes,90,Fintech,Power BI,18
+C003,Arjun Bhat,Reporting Analyst,Product analytics,2,11,14.8,Bengaluru,no,30,Banking,SQL,49
+C004,Naina Fernandes,"Senior Manager, Analytics",Analytics leadership,14,42,57.7,Delhi NCR,no,60,Banking,SQL; Dashboarding; Team leadership,10
+C005,Vidya Srinivasan,Analyst,Business analytics,2,10.6,13.7,Hyderabad,yes,60,Banking,SQL; Python; Power BI,1
+C006,Tarun Thomas,Product Analyst,Product analytics,6,14.2,19.7,Hyderabad,no,60,E-commerce,Excel; Python; Power BI,5
+C007,Zoya Sharma,FP&A Analyst,Finance,2,9.7,13,Bengaluru,no,90,SaaS,Excel; Financial modelling; Budgeting; SQL,13
+C008,Deepa Singh,Analytics Manager,Analytics leadership,8,23.9,30.6,Mumbai,yes,30,Banking,SQL,57
+C009,Siddharth Varma,Analyst,Business analytics,1,8.9,11,Pune,yes,60,Banking,SQL; Dashboarding; Excel; Power BI,40
+C010,Neel Kapoor,Data Analyst,Data & reporting,4,12.6,15.5,Bengaluru,yes,60,NBFC,SQL; Excel; Statistics,10
+C011,Harsh Pillai,Business Analyst,Business analytics,5,16.5,20.2,Bengaluru,no,60,NBFC,SQL; A/B testing,57
+C012,Manav Mehta,Finance Analyst,Finance,7,19.6,24.3,Bengaluru,yes,30,E-commerce,Financial modelling; Budgeting; Power BI; SQL,25
+C013,Pooja Bhat,Analyst,Business analytics,3,12,15.4,Bengaluru,no,90,Fintech,SQL; Python; Dashboarding; Excel; A/B testing,38
+C014,Sahil Reddy,"Senior Manager, Analytics",Analytics leadership,6,24.7,33.1,Delhi NCR,no,60,NBFC,SQL; Dashboarding,44
+C015,Aarav Varma,Junior Data Scientist,Product analytics,4,12.1,15.3,Pune,yes,60,Fintech,Excel,8
+C016,Riya Khan,Finance Analyst,Finance,7,17.3,21.4,Mumbai,yes,90,Banking,Excel; Power BI,37
+C017,Vidya Kamath,Finance Analyst,Finance,4,15.3,21.2,Bengaluru,no,30,SaaS,Excel; Financial modelling,26
+C018,Nisha Das,Senior Analyst,Business analytics,6,19.8,25.3,Bengaluru,no,90,Lending,SQL; Python; Dashboarding; Excel,22
+C019,Naina Gupta,Business Finance Associate,Finance,6,15.9,19.3,Delhi NCR,no,30,E-commerce,Excel; Financial modelling; Budgeting; Power BI; SQL,39
+C020,Avni Kulkarni,Senior Analyst,Business analytics,7,22.6,29.3,Bengaluru,yes,30,Lending,SQL,40
+C021,Harsh Pai,Reporting Analyst,Product analytics,4,13.1,15.9,Bengaluru,no,60,SaaS,Excel; Python; Power BI,9
+C022,Tanvi Thomas,FP&A Analyst,Finance,4,12.1,16.9,Delhi NCR,no,90,Fintech,Excel; Financial modelling; Budgeting; SQL,59
+C023,Kabir Joshi,FP&A Analyst,Finance,2,10.4,13.5,Bengaluru,yes,60,E-commerce,Excel; Power BI; SQL,5
+C024,Gauri Shetty,Finance Analyst,Finance,3,11.3,13.7,Pune,no,30,Fintech,Excel; Financial modelling; Budgeting,3
+C025,Sahil Rao,Analyst,Business analytics,6,17,23.8,Hyderabad,no,90,NBFC,SQL; Python; Dashboarding; Excel,53
+C026,Kavya Chopra,Business Analyst,Strategy & consulting,3,18.5,23.7,Bengaluru,no,30,E-commerce,Excel; Problem solving; Consulting,12
+C027,Sneha Srinivasan,Junior Data Scientist,Product analytics,5,14.1,18,Pune,yes,60,E-commerce,SQL; Excel; Power BI,54
+C028,Isha Jain,Reporting Analyst,Product analytics,0,7.9,10.8,Bengaluru,no,60,E-commerce,SQL; Excel; Python; Power BI,49
+C029,Lakshmi Kamath,FP&A Analyst,Finance,2,10.6,14.3,Bengaluru,yes,90,SaaS,Excel; SQL,25
+C030,Uday Das,Senior Analyst,Business analytics,1,11.1,15,Bengaluru,no,60,Banking,SQL; Python; Excel,26
+C031,Lakshmi Reddy,Strategy Associate,Strategy & consulting,5,22.8,29.3,Pune,yes,90,Consulting,Excel; Problem solving; Consulting; Power BI,24
+C032,Ananya Iyer,Head of Analytics,Analytics leadership,13,39.7,53.1,Delhi NCR,no,30,Banking,SQL; Python; Stakeholder management,29
+C033,Sneha Singh,Consulting Analyst,Strategy & consulting,5,22.4,27.6,Mumbai,no,60,Fintech,SQL; Consulting; Financial modelling; Power BI,9
+C034,Pooja Jain,Business Analyst,Business analytics,7,24.2,29.7,Bengaluru,no,60,NBFC,Python; Dashboarding; Excel,7
+C035,Ishaan Reddy,Business Analyst,Business analytics,1,10.9,15.2,Pune,no,30,NBFC,SQL; Python; Excel; A/B testing,25
+C036,Pooja Reddy,Analyst,Business analytics,3,12.8,17,Delhi NCR,yes,30,Lending,SQL; Excel; Power BI; A/B testing,54
+C037,Ananya Pillai,Analyst,Business analytics,1,11.3,14.6,Bengaluru,yes,60,Banking,SQL; Python; A/B testing,38
+C038,Pranav Pai,Reporting Analyst,Product analytics,5,15.1,19.2,Mumbai,no,30,E-commerce,Excel,26
+C039,Divya Patel,Operations Analyst,Data & reporting,5,14.7,18.4,Bengaluru,no,90,Banking,SQL; Excel,42
+C040,Krish Saxena,Business Analyst,Business analytics,3,15.5,18.9,Bengaluru,no,60,Lending,SQL; Dashboarding; Excel; Power BI; A/B testing,23
+C041,Krish Desai,Head of Analytics,Analytics leadership,9,30.6,37.8,Bengaluru,yes,90,Banking,SQL; Dashboarding; Team leadership; Stakeholder management; Unicorn experience,31
+C042,Vidya Thomas,Data Analyst,Data & reporting,1,7.5,10.2,Bengaluru,no,30,NBFC,SQL; Excel; Python,31
+C043,Vaibhav Srinivasan,Data Analyst,Data & reporting,5,11.2,14,Mumbai,yes,90,NBFC,Excel; Python,38
+C044,Nikhil Singh,FP&A Analyst,Finance,5,14.2,19.1,Delhi NCR,no,60,Banking,Excel; Financial modelling; Budgeting; Power BI; SQL,12
+C045,Pranav Agarwal,Business Finance Associate,Finance,6,18.7,23.9,Mumbai,no,90,E-commerce,Excel,44
+C046,Farhan Reddy,Analyst,Business analytics,7,21.7,27,Pune,no,60,NBFC,SQL; Dashboarding; Excel; Power BI; A/B testing,12
+C047,Lakshmi Pai,Product Analyst,Product analytics,3,11.8,14.2,Mumbai,no,90,SaaS,SQL; Excel; Power BI,4
+C048,Neel Singh,Strategy Associate,Strategy & consulting,0,9.2,12.6,Bengaluru,no,30,Fintech,Excel; SQL; Problem solving; Consulting; Power BI,36
+C049,Lakshmi Mishra,Consulting Analyst,Strategy & consulting,2,13.7,18.9,Pune,no,30,Consulting,Excel; Problem solving; Financial modelling; Power BI,16
+C050,Rahul Saxena,Reporting Analyst,Product analytics,3,12,16.7,Bengaluru,no,30,SaaS,SQL; Python,6
+C051,Priya Patel,Analyst,Business analytics,5,18.9,24.5,Bengaluru,no,60,NBFC,SQL; Python; Excel; Power BI,54
+C052,Sameer Jain,Senior Analyst,Business analytics,6,19.8,27.1,Mumbai,no,90,E-commerce,SQL; Python; Dashboarding; Excel; A/B testing,31
+C053,Avni Joshi,Junior Data Scientist,Product analytics,4,11.9,14.5,Delhi NCR,yes,30,SaaS,Excel; Power BI,44
+C054,Varun Sharma,Business Analyst,Business analytics,6,21.9,30.1,Bengaluru,yes,60,Banking,SQL; Python; Dashboarding; Excel,21
+C055,Riya Rao,Operations Analyst,Data & reporting,5,13.5,16.3,Bengaluru,yes,30,NBFC,SQL; Excel,31
+C056,Avni Das,Analyst,Business analytics,7,21.1,26.1,Bengaluru,yes,90,Fintech,Dashboarding; A/B testing,19
+C057,Zoya Kapoor,Reporting Analyst,Product analytics,4,13.9,18,Bengaluru,no,60,Fintech,SQL; Excel,55
+C058,Ananya Agarwal,Senior Analyst,Business analytics,1,11.3,15.4,Mumbai,no,90,Lending,SQL; Python; Dashboarding; Excel; A/B testing,23
+C059,Aditi Mehta,Senior Analyst,Business analytics,5,15.9,21.9,Bengaluru,no,90,NBFC,SQL; Python; Dashboarding; Excel,14
+C060,Sana Kamath,Senior Analyst,Business analytics,2,12.8,17.2,Mumbai,yes,30,Lending,SQL; Python; Dashboarding; Excel,3
+C061,Riya Sharma,Senior Analyst,Business analytics,3,15,20.6,Delhi NCR,yes,30,Lending,SQL; Python; Dashboarding; Power BI,8
+C062,Naina Kamath,Head of Analytics,Analytics leadership,9,25.8,31.3,Bengaluru,yes,60,Banking,SQL; Team leadership; Python,27
+C063,Pooja Menon,Senior Analyst,Business analytics,1,10.4,12.9,Bengaluru,no,60,Lending,SQL; Python; Dashboarding; Excel,45
+C064,Chirag Singh,Operations Analyst,Data & reporting,1,7,9.4,Mumbai,yes,90,NBFC,SQL; Excel; Python,37
+C065,Akash Srinivasan,Analyst,Business analytics,1,8.9,12,Mumbai,no,90,Fintech,SQL; Python; Excel; Power BI,58
+C066,Lakshmi Srinivasan,Business Analyst,Business analytics,6,18.9,26,Bengaluru,yes,30,Banking,SQL; Python; Dashboarding; Power BI,51
+C067,Aarav Saxena,Business Analyst,Strategy & consulting,1,11,15.3,Delhi NCR,no,60,Consulting,Excel; SQL; Power BI,27
+C068,Chirag Kulkarni,Data Analyst,Data & reporting,5,12.8,17.6,Delhi NCR,yes,30,Banking,SQL; Excel,2
+C069,Rohan Iyer,Product Analyst,Product analytics,5,17,21.3,Mumbai,yes,90,SaaS,SQL; Excel; Power BI,50
+C070,Arjun Gupta,Consulting Analyst,Strategy & consulting,2,14.1,18.3,Bengaluru,no,60,Consulting,Excel; Problem solving,16
+C071,Neel Reddy,Business Finance Associate,Finance,5,16.8,20.5,Pune,no,90,Fintech,Excel; Financial modelling; Budgeting,51
+C072,Sahil Gupta,Business Analyst,Business analytics,4,15.9,20.9,Delhi NCR,no,90,Lending,SQL; Python; Excel,36
+C073,Sameer Nair,Operations Analyst,Data & reporting,6,14.4,18.7,Bengaluru,no,30,NBFC,SQL; Excel,21
+C074,Pranav Pillai,Business Analyst,Business analytics,6,16.6,20,Bengaluru,no,30,NBFC,SQL; Power BI; A/B testing,48
+C075,Lakshmi Chopra,Consulting Analyst,Strategy & consulting,2,16.3,21.3,Mumbai,yes,90,E-commerce,Excel; SQL; Problem solving; Consulting,50
+C076,Harsh Kulkarni,Business Analyst,Business analytics,2,10.8,13.7,Bengaluru,yes,30,NBFC,SQL; Python; Dashboarding; Excel,32
+C077,Nikhil Nair,Reporting Analyst,Product analytics,5,16.6,20.8,Bengaluru,no,30,SaaS,SQL; Excel,21
+C078,Sana Varma,Finance Analyst,Finance,5,15.5,18.8,Bengaluru,no,30,NBFC,Excel; Budgeting; Power BI,8
+C079,Ananya Kulkarni,Consulting Analyst,Strategy & consulting,5,19.5,25,Bengaluru,no,90,E-commerce,Excel; SQL; Problem solving; Consulting; Financial modelling; Power BI,42
+C080,Manav Hegde,Finance Analyst,Finance,1,9.6,11.8,Mumbai,no,60,Lending,Excel; Financial modelling; Budgeting,48
+C081,Pranav Patel,Reporting Analyst,Product analytics,0,7.1,9.4,Bengaluru,no,90,E-commerce,SQL; Excel; Python,39
+C082,Gauri Fernandes,Business Finance Associate,Finance,4,11.6,14,Bengaluru,no,90,E-commerce,Excel; Financial modelling; Budgeting; Power BI,46
+C083,Tarun Shetty,Analyst,Business analytics,1,10.1,12.4,Delhi NCR,no,30,NBFC,SQL; Python; Excel; Power BI,6
+C084,Siddharth Kapoor,FP&A Analyst,Finance,4,14.4,19.5,Delhi NCR,yes,30,E-commerce,Excel; Budgeting; Power BI,24
+C085,Ishaan Desai,Senior Analyst,Business analytics,4,17.3,22.1,Hyderabad,no,90,Fintech,SQL; Python; Dashboarding; Excel,27
+C086,Isha Joshi,Finance Analyst,Finance,5,16.3,22,Bengaluru,yes,30,Banking,Excel; Financial modelling; Budgeting,11
+C087,Priya Jain,Senior Analyst,Business analytics,2,13.3,18.3,Delhi NCR,no,90,Lending,SQL; Dashboarding; Excel; Power BI; A/B testing,59
+C088,Krish Srinivasan,Analyst,Business analytics,3,11.9,15.2,Bengaluru,yes,60,Lending,Python; Dashboarding; Excel,7
+C089,Naina Saxena,Analyst,Business analytics,2,11.5,15.5,Hyderabad,yes,60,Fintech,SQL; Python; Excel,49
+C090,Sahil Mehta,Business Finance Associate,Finance,6,18.7,23.1,Bengaluru,no,30,SaaS,Excel; Budgeting,20
+C091,Kabir Desai,Operations Analyst,Data & reporting,1,7.9,10,Mumbai,yes,60,Lending,SQL; Excel; Statistics,17
+C092,Meera Reddy,FP&A Analyst,Finance,6,17.6,22.9,Pune,no,90,SaaS,Excel; Financial modelling; Budgeting; Power BI; SQL,36
+C093,Sana Das,MIS Analyst,Data & reporting,3,10.2,12.3,Delhi NCR,no,90,E-commerce,Excel,21
+C094,Lakshmi Thomas,Data Analyst,Data & reporting,1,7.2,8.7,Bengaluru,no,90,E-commerce,SQL,58
+C095,Neel Sharma,Operations Analyst,Data & reporting,2,9.2,12.3,Mumbai,no,90,Banking,SQL; Excel; Python,51
+C096,Varun Fernandes,Junior Data Scientist,Product analytics,0,7.4,9.2,Delhi NCR,yes,90,SaaS,Excel; Power BI,45
+C097,Vaibhav Bhat,Business Analyst,Business analytics,4,17.9,22.4,Mumbai,no,30,Lending,SQL; Dashboarding; Excel; Power BI,43
+C098,Dev Kulkarni,"Senior Manager, Analytics",Analytics leadership,11,31.2,43.1,Bengaluru,yes,90,Lending,SQL; Dashboarding; Python,35
+C099,Jai Singh,Data Analyst,Data & reporting,2,7.8,10.7,Delhi NCR,yes,60,Lending,SQL; Excel; Python,35
+C100,Uday Shah,Analyst,Business analytics,3,14,18.4,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding; Excel; Power BI,35
+C101,Kavya Jain,Data Analyst,Data & reporting,4,10.2,14,Hyderabad,no,60,Lending,SQL; Excel; Statistics,48
+C102,Tanvi Khan,Analyst,Business analytics,1,9.6,13.2,Delhi NCR,no,30,Fintech,SQL; Python; Dashboarding; Excel; Power BI,50
+C103,Krish Agarwal,Reporting Analyst,Product analytics,2,11.6,14.6,Mumbai,no,30,Banking,SQL; Excel; Python,33
+C104,Akash Menon,Business Finance Associate,Finance,4,13.8,18.6,Delhi NCR,yes,90,Fintech,Excel; Budgeting,50
+C105,Isha Pai,Finance Analyst,Finance,4,12.1,14.5,Mumbai,yes,90,Fintech,Excel; Financial modelling; SQL,5
+C106,Nisha Agarwal,Operations Analyst,Data & reporting,2,10.4,14.3,Bengaluru,yes,90,Banking,SQL; Excel; Python,5
+C107,Dev Varma,Business Finance Associate,Finance,3,13.2,17.8,Bengaluru,no,90,SaaS,Excel; Financial modelling; Power BI,57
+C108,Rohan Gupta,Senior Analyst,Business analytics,7,22.4,28.8,Delhi NCR,yes,60,Lending,SQL; Dashboarding; Excel; A/B testing,47
+C109,Meera Jain,Senior Analyst,Business analytics,1,9.9,13.6,Pune,no,90,Lending,SQL; Python; Excel; Power BI,56
+C110,Saanvi Mehta,Senior Analyst,Business analytics,7,20.5,25.2,Hyderabad,no,60,Banking,SQL; Python; Excel; A/B testing,16
+C111,Rohan Pillai,FP&A Analyst,Finance,8,18.8,24.1,Mumbai,no,60,SaaS,Excel; Financial modelling,49
+C112,Naina Joshi,Business Finance Associate,Finance,7,19.9,27.3,Bengaluru,yes,90,Banking,Excel; Financial modelling; Budgeting,13
+C113,Siddharth Kamath,Data Analyst,Data & reporting,3,10,12.5,Bengaluru,yes,60,NBFC,Excel; Python,52
+C114,Rohan Saxena,Consulting Analyst,Strategy & consulting,2,16.3,21.8,Delhi NCR,no,30,Consulting,Excel; SQL; Problem solving; Consulting; Power BI,9
+C115,Mihir Fernandes,Business Analyst,Business analytics,6,18.7,26.1,Delhi NCR,no,90,Lending,SQL; Excel; A/B testing,45
+C116,Uday Joshi,FP&A Analyst,Finance,5,16.7,20.3,Mumbai,no,30,Banking,Excel; Financial modelling; Budgeting; Power BI,32
+C117,Uday Iyer,Analytics Manager,Analytics leadership,9,28.9,36,Bengaluru,yes,90,Banking,SQL; Team leadership; Python; Stakeholder management; Unicorn experience,38
+C118,Chirag Desai,Analyst,Business analytics,1,10.7,13.5,Bengaluru,yes,60,Lending,SQL; Python; Excel; A/B testing,14
+C119,Pooja Srinivasan,"Senior Manager, Analytics",Analytics leadership,6,25.2,30.6,Bengaluru,no,60,Lending,SQL; Team leadership; Python; Stakeholder management,15
+C120,Harsh Jain,Head of Analytics,Analytics leadership,7,25.2,35.2,Bengaluru,yes,30,Fintech,SQL; Dashboarding; Team leadership; Python; Stakeholder management,31
+C121,Chirag Rao,Analyst,Business analytics,5,15,20.8,Hyderabad,yes,60,Banking,SQL; Excel; A/B testing,52
+C122,Sana Reddy,Senior Analyst,Business analytics,4,17.2,23.6,Pune,yes,90,Fintech,Dashboarding; Excel,49
+C123,Pranav Bhat,Analyst,Business analytics,4,17.7,23.9,Bengaluru,no,90,NBFC,SQL; A/B testing,45
+C124,Dev Pai,Analyst,Business analytics,3,13.3,18.4,Bengaluru,no,30,NBFC,SQL; Python; Dashboarding; Excel,58
+C125,Krish Menon,Business Analyst,Business analytics,6,19.4,25.7,Hyderabad,no,90,NBFC,SQL; Python; Dashboarding; Excel; Power BI,19
+C126,Divya Shah,Finance Analyst,Finance,3,10.7,13.7,Mumbai,no,90,E-commerce,Excel; Financial modelling; Budgeting; Power BI; SQL,25
+C127,Sneha Sharma,Business Analyst,Business analytics,3,14.1,19.2,Bengaluru,no,90,Banking,SQL; Dashboarding; Excel; A/B testing,24
+C128,Naina Menon,Business Analyst,Business analytics,7,21.7,29.5,Bengaluru,yes,30,E-commerce,SQL; Python; Dashboarding; Excel; Power BI,7
+C129,Rohan Fernandes,Product Analyst,Product analytics,7,17.8,22.9,Mumbai,no,60,E-commerce,SQL; Excel; Python; Power BI,36
+C130,Saanvi Varma,Business Finance Associate,Finance,1,9,11.4,Mumbai,yes,90,NBFC,Excel; Financial modelling,1
+C131,Jai Kapoor,Finance Analyst,Finance,4,14.1,18.6,Delhi NCR,no,90,E-commerce,Excel; Financial modelling; Budgeting; Power BI; SQL,39
+C132,Siddharth Gupta,FP&A Analyst,Finance,4,13.9,17.8,Pune,no,30,NBFC,Excel; Financial modelling; SQL,23
+C133,Avni Thomas,Operations Analyst,Data & reporting,4,12.3,15.2,Bengaluru,yes,90,NBFC,Excel,15
+C134,Tanvi Mishra,Analyst,Business analytics,7,23.1,29,Bengaluru,yes,90,Lending,SQL; Dashboarding; Excel; A/B testing,35
+C135,Vidya Jain,Reporting Analyst,Product analytics,1,7.3,10.2,Mumbai,yes,90,SaaS,Excel; Power BI,10
+C136,Riya Desai,Business Analyst,Business analytics,5,17.3,21.4,Bengaluru,no,60,Lending,SQL; Python; Dashboarding,42
+C137,Yash Kamath,Consulting Analyst,Strategy & consulting,1,13.7,17,Delhi NCR,yes,90,Consulting,Excel; SQL; Problem solving,44
+C138,Naina Singh,Business Finance Associate,Finance,2,9.9,12.6,Bengaluru,no,30,SaaS,Financial modelling; Power BI,7
+C139,Chirag Sharma,Data Analyst,Data & reporting,0,5.9,7.3,Bengaluru,yes,90,E-commerce,Statistics,39
+C140,Shreya Das,Finance Analyst,Finance,3,12.8,17.5,Mumbai,yes,60,Fintech,Excel; Financial modelling; Budgeting,57
+C141,Varun Kulkarni,Operations Analyst,Data & reporting,2,10.4,13.7,Delhi NCR,no,30,Banking,Excel; Statistics,39
+C142,Zoya Menon,Senior Analyst,Business analytics,3,15.1,18.9,Mumbai,no,30,Banking,SQL; Python; Dashboarding; Power BI,7
+C143,Chirag Shah,Senior Analyst,Business analytics,6,21,29.3,Delhi NCR,yes,60,Fintech,SQL; Python; Dashboarding; A/B testing,56
+C144,Deepa Shah,Analytics Manager,Analytics leadership,12,39.9,54.7,Delhi NCR,yes,30,Banking,SQL; Dashboarding; Python; Stakeholder management,55
+C145,Riya Thomas,MIS Analyst,Data & reporting,1,6.7,8.9,Bengaluru,yes,30,NBFC,SQL; Excel; Statistics,16
+C146,Rahul Joshi,FP&A Analyst,Finance,4,14.8,18.8,Hyderabad,no,90,Fintech,Excel; Financial modelling; Budgeting; SQL,36
+C147,Omkar Bhat,Analyst,Business analytics,1,10.1,13,Bengaluru,yes,90,Fintech,SQL; Excel; Power BI,58
+C148,Saanvi Shah,Data Analyst,Data & reporting,0,5.8,7.9,Bengaluru,yes,60,NBFC,SQL; Excel; Python,44
+C149,Mihir Kulkarni,Reporting Analyst,Product analytics,1,8.3,11,Bengaluru,no,30,Banking,SQL; Excel; Power BI,52
+C150,Uday Patel,Finance Analyst,Finance,2,11.2,13.8,Delhi NCR,no,30,Fintech,Excel; Budgeting,23
+C151,Deepa Shetty,FP&A Analyst,Finance,7,19.3,25.9,Bengaluru,yes,30,E-commerce,Excel; Financial modelling; Budgeting,56
+C152,Deepa Kulkarni,Data Analyst,Data & reporting,0,6.5,8.1,Mumbai,no,30,Banking,SQL; Excel; Statistics,4
+C153,Arjun Shah,Business Finance Associate,Finance,1,7.5,10.3,Pune,no,60,NBFC,Excel; Financial modelling,47
+C154,Omkar Saxena,Senior Analyst,Business analytics,1,9.2,12.4,Bengaluru,no,30,Lending,SQL; Power BI; A/B testing,22
+C155,Naina Agarwal,Analyst,Business analytics,3,13.6,18,Delhi NCR,yes,60,Fintech,SQL; Dashboarding; Excel,12
+C156,Vaibhav Iyer,Finance Analyst,Finance,7,20.1,25.4,Pune,no,60,Banking,Excel; Financial modelling; Budgeting; Power BI,49
+C157,Omkar Rao,Junior Data Scientist,Product analytics,4,14.2,19.8,Mumbai,yes,30,SaaS,SQL; Excel; Python,17
+C158,Gauri Saxena,Finance Analyst,Finance,6,16.2,21.2,Bengaluru,no,60,E-commerce,Excel; Financial modelling; Power BI,20
+C159,Meera Varma,FP&A Analyst,Finance,7,18.5,23.6,Delhi NCR,yes,90,NBFC,Excel; SQL,15
+C160,Chirag Iyer,Junior Data Scientist,Product analytics,4,11.7,14.4,Delhi NCR,yes,30,Fintech,SQL; Excel,38
+C161,Aarav Mishra,Data Analyst,Data & reporting,6,16.3,19.9,Mumbai,yes,30,Lending,Excel; Python; Statistics,41
+C162,Kavya Srinivasan,Reporting Analyst,Product analytics,7,17,21.1,Hyderabad,no,30,SaaS,Excel,59
+C163,Sana Saxena,Junior Data Scientist,Product analytics,7,17.8,23.9,Mumbai,no,60,SaaS,SQL; Python,9
+C164,Aarav Kulkarni,Reporting Analyst,Product analytics,0,6.4,8.8,Hyderabad,no,90,E-commerce,Excel; Python,15
+C165,Akash Sharma,Product Analyst,Product analytics,2,10.6,14.5,Pune,no,30,SaaS,SQL; Excel; Python,41
+C166,Zoya Shah,Finance Analyst,Finance,6,16.3,20.3,Mumbai,no,30,E-commerce,Budgeting,4
+C167,Saanvi Chopra,Junior Data Scientist,Product analytics,5,13.8,17.6,Hyderabad,yes,60,Fintech,SQL,21
+C168,Pooja Varma,"Senior Manager, Analytics",Analytics leadership,7,22.1,27.4,Bengaluru,no,30,Banking,SQL; Team leadership; Stakeholder management,30
+C169,Aditi Kulkarni,Strategy Associate,Strategy & consulting,4,16.8,20.3,Bengaluru,no,90,Lending,Excel; Problem solving; Power BI,57
+C170,Isha Mehta,Consulting Analyst,Strategy & consulting,4,20.6,28.8,Mumbai,yes,30,Lending,Excel; SQL; Problem solving; Financial modelling,46
+C171,Vidya Mehta,FP&A Analyst,Finance,7,20.9,26.2,Bengaluru,no,60,Banking,Excel; Financial modelling; Power BI; SQL,44
+C172,Shreya Mishra,Consulting Analyst,Strategy & consulting,0,10.6,13.4,Bengaluru,no,90,E-commerce,Excel; SQL; Problem solving; Financial modelling; Power BI,21
+C173,Gauri Pillai,Analytics Manager,Analytics leadership,13,38.4,53.4,Bengaluru,no,30,Banking,SQL; Team leadership; Stakeholder management,38
+C174,Arjun Kulkarni,Strategy Associate,Strategy & consulting,5,18.4,25,Bengaluru,no,30,E-commerce,Excel; SQL; Problem solving,35
+C175,Nikhil Jain,Data Analyst,Data & reporting,3,9.2,11.6,Mumbai,no,90,Banking,SQL; Excel; Statistics,36
+C176,Rahul Fernandes,Analyst,Business analytics,3,12,15,Pune,no,30,NBFC,Python; Dashboarding; Power BI,44
+C177,Arjun Agarwal,Senior Analyst,Business analytics,7,21.5,26.7,Mumbai,no,30,Banking,SQL; Dashboarding; Excel,43
+C178,Aditi Saxena,Business Finance Associate,Finance,5,17.1,21.6,Delhi NCR,yes,30,E-commerce,Excel; Financial modelling,43
+C179,Farhan Hegde,Senior Analyst,Business analytics,4,16.6,22,Mumbai,yes,30,Lending,SQL; Python; Dashboarding; Power BI; A/B testing,46
+C180,Sahil Agarwal,Business Analyst,Strategy & consulting,3,15.7,20.2,Pune,yes,30,E-commerce,Excel; Problem solving; Financial modelling,59
+C181,Riya Reddy,Strategy Associate,Strategy & consulting,2,12.8,17,Mumbai,yes,30,Lending,Excel; SQL,10
+C182,Dev Kamath,Business Analyst,Strategy & consulting,3,18.5,24,Pune,yes,90,Consulting,Excel; Problem solving; Financial modelling,2
+C183,Arjun Kamath,Senior Analyst,Business analytics,4,13.3,17.2,Bengaluru,yes,90,Lending,SQL; Python; Dashboarding; Excel,54
+C184,Avni Mehta,Reporting Analyst,Product analytics,5,13.2,18,Mumbai,no,60,Banking,SQL; Excel; Python,4
+C185,Deepa Sharma,Product Analyst,Product analytics,0,7,9.2,Delhi NCR,yes,30,E-commerce,SQL; Python; Power BI,57
+C186,Pooja Kulkarni,Senior Analyst,Business analytics,3,13.6,17.6,Hyderabad,yes,60,Banking,SQL; Python; Dashboarding; Excel,38
+C187,Jai Reddy,Finance Analyst,Finance,4,13.7,17,Bengaluru,no,90,SaaS,Excel; Budgeting; SQL,21
+C188,Nisha Kamath,Senior Analyst,Business analytics,7,24.1,30.7,Pune,yes,90,Lending,SQL; Dashboarding; Excel; Power BI; A/B testing,56
+C189,Aditi Pai,Finance Analyst,Finance,3,13.2,17.2,Hyderabad,no,90,Fintech,Excel; Power BI,15
+C190,Aditi Sharma,Analyst,Business analytics,6,17.5,23.1,Mumbai,no,90,Banking,SQL; Python; Power BI; A/B testing,10
+C191,Naina Iyer,Data Analyst,Data & reporting,3,11.3,14.2,Mumbai,no,60,Lending,SQL; Statistics,46
+C192,Bhavya Pillai,Strategy Associate,Strategy & consulting,1,12.9,15.6,Bengaluru,yes,90,Lending,Excel; SQL; Problem solving; Consulting; Financial modelling; Power BI,14
+C193,Saanvi Shetty,Business Finance Associate,Finance,7,15.8,21.7,Delhi NCR,yes,60,Fintech,Excel; Financial modelling; Budgeting,33
+C194,Isha Singh,Operations Analyst,Data & reporting,5,11.2,15.3,Mumbai,no,60,E-commerce,SQL; Excel; Python; Statistics,18
+C195,Akash Jain,MIS Analyst,Data & reporting,5,11.6,15.4,Bengaluru,yes,60,E-commerce,SQL; Excel; Python,14
+C196,Krish Khan,MIS Analyst,Data & reporting,5,12.1,15.6,Mumbai,no,90,NBFC,SQL; Excel,50
+C197,Isha Agarwal,Business Analyst,Strategy & consulting,5,20,27.6,Bengaluru,yes,90,Lending,Excel; SQL; Problem solving; Financial modelling,49
+C198,Zoya Mehta,Head of Analytics,Analytics leadership,11,35,48.4,Bengaluru,no,90,Lending,Dashboarding; Team leadership; Python; Stakeholder management,44
+C199,Bhavya Nair,Consulting Analyst,Strategy & consulting,4,17.7,22.2,Bengaluru,no,60,Consulting,Excel; Financial modelling; Power BI,19
+C200,Lakshmi Patel,Business Analyst,Strategy & consulting,0,10.6,14.1,Mumbai,no,30,Fintech,Excel; SQL; Problem solving,14
+C201,Sana Jain,Head of Analytics,Analytics leadership,5,21,26.3,Mumbai,no,90,Banking,SQL; Dashboarding; Team leadership; Stakeholder management; Unicorn experience,6
+C202,Dev Das,Analyst,Business analytics,7,23.2,28.8,Pune,yes,60,NBFC,SQL; Python; Dashboarding; Power BI; A/B testing,58
+C203,Pooja Thomas,FP&A Analyst,Finance,4,13.8,16.9,Mumbai,yes,90,SaaS,Excel; Financial modelling; Budgeting,11
+C204,Ishaan Kulkarni,Finance Analyst,Finance,1,7.7,10.3,Bengaluru,no,90,NBFC,Excel; Budgeting; SQL,33
+C205,Farhan Kapoor,FP&A Analyst,Finance,1,8.6,11.2,Delhi NCR,yes,30,SaaS,Excel; Financial modelling; Budgeting; SQL,38
+C206,Chirag Nair,Analyst,Business analytics,7,21.3,28.1,Bengaluru,no,90,Banking,SQL; Python; Excel,2
+C207,Meera Thomas,"Senior Manager, Analytics",Analytics leadership,5,19.1,26.7,Hyderabad,yes,60,Banking,SQL; Team leadership; Python; Stakeholder management,15
+C208,Meera Kapoor,FP&A Analyst,Finance,1,9.3,11.3,Mumbai,no,30,NBFC,Excel; Financial modelling; Budgeting,40
+C209,Manav Chopra,Operations Analyst,Data & reporting,2,9.5,12.2,Hyderabad,no,60,Fintech,Excel; Statistics,2
+C210,Riya Srinivasan,Operations Analyst,Data & reporting,6,16,19.9,Delhi NCR,no,90,Banking,Excel; Statistics,1
+C211,Ishaan Bhat,FP&A Analyst,Finance,6,17.4,22.7,Delhi NCR,no,60,Fintech,Excel; Financial modelling; Budgeting,2
+C212,Gauri Agarwal,Business Analyst,Business analytics,2,10.3,13.2,Mumbai,yes,30,Fintech,SQL; Python; Dashboarding; Excel; A/B testing,46
+C213,Farhan Das,Strategy Associate,Strategy & consulting,5,20.2,27.6,Pune,no,30,Consulting,Excel; Problem solving; Power BI,6
+C214,Dev Rao,Strategy Associate,Strategy & consulting,5,19.2,26.8,Bengaluru,yes,30,E-commerce,Excel; SQL; Problem solving; Consulting,25
+C215,Varun Nair,Consulting Analyst,Strategy & consulting,4,19.4,27.2,Hyderabad,yes,60,SaaS,Excel; SQL; Problem solving; Consulting; Financial modelling,13
+C216,Yash Iyer,FP&A Analyst,Finance,7,20.1,26.6,Hyderabad,no,60,E-commerce,Excel; Financial modelling; SQL,20
+C217,Tanvi Pillai,Data Analyst,Data & reporting,2,9.3,12.9,Bengaluru,yes,60,Fintech,SQL; Excel,58
+C218,Shreya Pai,Finance Analyst,Finance,6,15.4,19.2,Bengaluru,no,30,SaaS,Excel; Financial modelling; Budgeting,28
+C219,Sneha Saxena,Analyst,Business analytics,1,8.7,10.9,Bengaluru,no,30,Banking,SQL; Python; Dashboarding; Excel; A/B testing,51
+C220,Akash Rao,Product Analyst,Product analytics,1,7.4,9.8,Mumbai,no,60,SaaS,SQL; Excel; Python,10
+C221,Nikhil Patel,Analyst,Business analytics,1,11.3,15.3,Hyderabad,no,90,Banking,SQL; Python; Dashboarding; Excel,24
+C222,Ananya Fernandes,Analytics Manager,Analytics leadership,8,31.5,43.2,Mumbai,no,90,Lending,Team leadership; Python,55
+C223,Vaibhav Agarwal,Finance Analyst,Finance,3,12.1,14.9,Bengaluru,yes,60,NBFC,Excel; Financial modelling; Budgeting; Power BI,32
+C224,Vidya Joshi,Strategy Associate,Strategy & consulting,5,21.9,26.8,Bengaluru,yes,60,E-commerce,SQL; Problem solving,16
+C225,Sneha Fernandes,Product Analyst,Product analytics,7,19.9,26,Pune,yes,90,E-commerce,SQL; Excel; Python,56
+C226,Akash Mehta,Finance Analyst,Finance,2,8.7,11.2,Bengaluru,yes,90,E-commerce,Excel; Budgeting; Power BI,37
+C227,Naina Kapoor,Senior Analyst,Business analytics,6,22.3,28.1,Pune,yes,90,Fintech,SQL; Python; Dashboarding; Excel; Power BI,51
+C228,Rohan Srinivasan,FP&A Analyst,Finance,3,12.7,15.7,Mumbai,yes,90,E-commerce,Excel; Financial modelling,48
+C229,Zoya Khan,Product Analyst,Product analytics,7,17.5,22.6,Bengaluru,no,90,SaaS,SQL; Excel; Python,17
+C230,Vidya Chopra,FP&A Analyst,Finance,5,14.1,17,Hyderabad,no,30,NBFC,Excel; Financial modelling,19
+C231,Nisha Varma,Consulting Analyst,Strategy & consulting,3,16.1,21.5,Hyderabad,no,30,E-commerce,Excel; Problem solving; Consulting,29
+C232,Neel Mishra,Business Analyst,Business analytics,2,10.6,14.6,Bengaluru,yes,90,Lending,SQL; Python; Excel; A/B testing,5
+C233,Ishaan Shetty,Data Analyst,Data & reporting,0,7.4,9.5,Pune,no,90,Fintech,Python,42
+C234,Farhan Srinivasan,Business Analyst,Business analytics,5,19.3,26.2,Bengaluru,no,60,Banking,SQL; Python; Dashboarding; Power BI; A/B testing,56
+C235,Kabir Jain,Consulting Analyst,Strategy & consulting,0,10.6,13.5,Mumbai,no,90,Consulting,Excel; Problem solving; Consulting,5
+C236,Aditi Shetty,Junior Data Scientist,Product analytics,6,14.4,18.9,Pune,no,90,Fintech,Excel; Power BI,37
+C237,Divya Hegde,Business Finance Associate,Finance,3,12.2,17,Bengaluru,yes,90,Lending,Excel; Power BI,17
+C238,Deepa Saxena,MIS Analyst,Data & reporting,3,10,12.2,Delhi NCR,no,90,Banking,SQL; Excel,1
+C239,Pranav Iyer,Data Analyst,Data & reporting,2,9.9,13.2,Bengaluru,yes,90,Lending,SQL; Excel; Statistics,33
+C240,Omkar Shah,Analyst,Business analytics,5,19.7,24.7,Pune,yes,60,Banking,SQL; Python; Dashboarding; Excel; A/B testing,9
+C241,Jai Saxena,Business Analyst,Business analytics,1,8.8,10.9,Bengaluru,no,30,NBFC,Python; Excel; Power BI; A/B testing,41
+C242,Nikhil Varma,Senior Analyst,Business analytics,5,16.9,21.2,Mumbai,no,60,E-commerce,SQL; Dashboarding; Excel; Power BI,0
+C243,Krish Gupta,Business Finance Associate,Finance,1,9.4,12.3,Bengaluru,no,30,SaaS,Excel; Financial modelling; Budgeting,46
+C244,Manav Khan,Analyst,Business analytics,5,16.7,22.2,Mumbai,yes,90,Banking,SQL; Dashboarding; Excel; Power BI,54
+C245,Farhan Saxena,FP&A Analyst,Finance,6,16.7,22.9,Pune,yes,60,E-commerce,Excel; Budgeting; Power BI,59
+C246,Nikhil Shah,Business Analyst,Strategy & consulting,0,10.4,13.2,Bengaluru,no,60,Consulting,Excel; SQL; Problem solving; Consulting; Power BI,54
+C247,Chirag Srinivasan,Junior Data Scientist,Product analytics,6,15.1,18.3,Bengaluru,yes,90,E-commerce,SQL; Excel; Python,51
+C248,Kabir Shah,Analyst,Business analytics,1,10.8,13.3,Bengaluru,no,30,NBFC,SQL; Python; Excel,58
+C249,Chirag Pai,Business Analyst,Business analytics,2,10.2,13.4,Pune,yes,30,NBFC,SQL; Python; Dashboarding; Excel,14
+C250,Manav Varma,Reporting Analyst,Product analytics,2,8.9,11.6,Bengaluru,yes,90,SaaS,SQL; Excel; Python; Power BI,57
+C251,Mihir Desai,Strategy Associate,Strategy & consulting,0,10.8,14.1,Delhi NCR,yes,90,E-commerce,Excel; Financial modelling,6
+C252,Dev Gupta,Business Finance Associate,Finance,8,21.1,27.2,Bengaluru,yes,30,NBFC,Excel; Financial modelling; SQL,10
+C253,Divya Khan,Analyst,Business analytics,5,16.7,21.4,Delhi NCR,no,60,NBFC,SQL; Dashboarding; Excel; Power BI,28
+C254,Dev Reddy,Senior Analyst,Business analytics,3,12,16.3,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding; Power BI; A/B testing,1
+C255,Farhan Sharma,Analytics Manager,Analytics leadership,7,25.3,33.9,Mumbai,yes,60,NBFC,SQL; Dashboarding; Team leadership,25
+C256,Sana Singh,MIS Analyst,Data & reporting,2,9.1,11.1,Pune,no,60,NBFC,SQL; Excel; Statistics,4
+C257,Krish Mehta,Business Analyst,Business analytics,1,9.7,12.8,Pune,yes,90,Lending,SQL; Python; Excel,55
+C258,Tarun Kapoor,Senior Analyst,Business analytics,2,12.7,15.7,Mumbai,no,30,Lending,SQL; Excel; Power BI,56
+C259,Mihir Mishra,Junior Data Scientist,Product analytics,5,16.9,23.6,Bengaluru,no,30,SaaS,SQL; Excel; Python,2
+C260,Arjun Mishra,Head of Analytics,Analytics leadership,13,34.8,45.6,Pune,yes,30,Banking,SQL; Dashboarding; Team leadership; Python; Stakeholder management,6
+C261,Kabir Iyer,Strategy Associate,Strategy & consulting,2,15.5,19.8,Bengaluru,no,60,Consulting,Excel; SQL; Problem solving; Consulting; Financial modelling; Power BI,58
+C262,Priya Sharma,Finance Analyst,Finance,2,9.5,11.7,Bengaluru,no,60,Lending,Excel; Financial modelling; Budgeting; Power BI; SQL,1
+C263,Divya Fernandes,Operations Analyst,Data & reporting,3,9.4,11.5,Bengaluru,yes,60,Lending,Excel; Python; Statistics,57
+C264,Rohan Bhat,Junior Data Scientist,Product analytics,1,9.8,13.3,Delhi NCR,yes,90,E-commerce,SQL; Excel; Python,42
+C265,Aditi Thomas,Strategy Associate,Strategy & consulting,0,8.8,12.3,Bengaluru,yes,90,SaaS,Excel; Consulting; Power BI,18
+C266,Neel Iyer,Consulting Analyst,Strategy & consulting,3,15.2,20.3,Bengaluru,yes,60,SaaS,Excel; Financial modelling; Power BI,40
+C267,Naina Das,Business Finance Associate,Finance,7,18.6,24.4,Bengaluru,yes,60,SaaS,Excel,29
+C268,Naina Pillai,Data Analyst,Data & reporting,0,6.1,8.3,Bengaluru,no,90,Banking,SQL; Excel; Statistics,34
+C269,Manav Shetty,Operations Analyst,Data & reporting,3,11.3,15.4,Delhi NCR,no,90,Lending,SQL; Excel,57
+C270,Sameer Mishra,Business Analyst,Business analytics,4,15.3,18.8,Hyderabad,yes,60,Fintech,SQL; Python; Excel; Power BI; A/B testing,51
+C271,Tanvi Varma,Consulting Analyst,Strategy & consulting,4,17.5,23.9,Bengaluru,no,60,SaaS,SQL; Problem solving; Financial modelling,0
+C272,Bhavya Reddy,MIS Analyst,Data & reporting,3,9.6,12.4,Mumbai,yes,30,NBFC,Excel,22
+C273,Sana Sharma,Senior Analyst,Business analytics,7,20.7,26.6,Hyderabad,yes,90,Lending,SQL; Dashboarding; Excel,41
+C274,Nisha Sharma,Analytics Manager,Analytics leadership,9,31.3,41.5,Pune,yes,90,Lending,SQL; Dashboarding; Team leadership; Python; Stakeholder management,31
+C275,Bhavya Fernandes,Product Analyst,Product analytics,6,14.7,19.5,Mumbai,no,60,Banking,Excel; Python,13
+C276,Meera Kamath,"Senior Manager, Analytics",Analytics leadership,10,28.5,39.3,Bengaluru,no,90,Banking,SQL; Dashboarding; Team leadership; Python; Stakeholder management,10
+C277,Pooja Iyer,Analyst,Business analytics,3,13.1,15.9,Mumbai,yes,90,NBFC,SQL; Python; Excel; Power BI; A/B testing,1
+C278,Yash Kulkarni,Strategy Associate,Strategy & consulting,5,17.9,23,Mumbai,no,60,Consulting,Excel; SQL; Problem solving; Consulting; Financial modelling,5
+C279,Bhavya Agarwal,FP&A Analyst,Finance,3,10.5,14.2,Mumbai,no,60,E-commerce,Excel; Financial modelling; Budgeting,29
+C280,Krish Nair,Business Analyst,Business analytics,4,16,22.2,Mumbai,no,60,Lending,SQL; Dashboarding; Excel,24
+C281,Aditi Nair,Junior Data Scientist,Product analytics,1,9.8,13,Hyderabad,yes,90,SaaS,SQL; Excel,59
+C282,Ishaan Saxena,Business Finance Associate,Finance,4,14.5,19.2,Delhi NCR,yes,60,E-commerce,Excel; Financial modelling,38
+C283,Sameer Kapoor,Product Analyst,Product analytics,6,15.3,18.4,Delhi NCR,no,90,Banking,SQL; Excel; Python,6
+C284,Nisha Pai,Junior Data Scientist,Product analytics,4,12.1,15.4,Mumbai,no,90,E-commerce,SQL; Python,15
+C285,Divya Rao,Consulting Analyst,Strategy & consulting,2,16.5,22.9,Bengaluru,yes,90,SaaS,Excel; SQL; Problem solving,4
+C286,Ananya Mishra,Business Analyst,Business analytics,1,10.6,13.9,Bengaluru,no,90,Lending,SQL,52
+C287,Siddharth Menon,Business Finance Associate,Finance,8,21.9,28.8,Delhi NCR,yes,90,Lending,Excel; Budgeting; SQL,53
+C288,Manav Joshi,MIS Analyst,Data & reporting,1,6.8,8.7,Bengaluru,no,90,Banking,SQL; Statistics,43
+C289,Tarun Hegde,Senior Analyst,Business analytics,1,9.1,12.5,Delhi NCR,no,90,Fintech,Excel; A/B testing,33
+C290,Arjun Rao,FP&A Analyst,Finance,8,17.7,24.1,Pune,no,90,Fintech,Excel,23
+C291,Rohan Kapoor,Analyst,Business analytics,1,9.6,13.2,Mumbai,no,60,Banking,SQL; Python; Dashboarding; Excel,36
+C292,Yash Srinivasan,Finance Analyst,Finance,8,22.2,31,Bengaluru,yes,60,SaaS,Excel; Financial modelling; Power BI,50
+C293,Rohan Hegde,Business Analyst,Strategy & consulting,1,11.7,15.8,Bengaluru,no,90,E-commerce,Excel; SQL; Consulting,26
+C294,Saanvi Fernandes,Data Analyst,Data & reporting,0,6.3,8,Delhi NCR,yes,60,NBFC,SQL; Excel; Statistics,42
+C295,Tarun Menon,Finance Analyst,Finance,4,13.6,16.6,Hyderabad,no,60,SaaS,Excel; Budgeting; SQL,33
+C296,Vidya Pillai,Business Analyst,Business analytics,6,18.7,24.2,Mumbai,yes,60,Fintech,Dashboarding; Excel,44
+C297,Pooja Chopra,FP&A Analyst,Finance,8,18.5,24.1,Bengaluru,yes,90,Fintech,Excel; Budgeting; Power BI; SQL,8
+C298,Priya Menon,Product Analyst,Product analytics,2,10.4,13.2,Delhi NCR,no,60,Banking,SQL,33
+C299,Gauri Srinivasan,Data Analyst,Data & reporting,3,11.7,15.2,Hyderabad,no,30,Lending,SQL; Excel; Python,20
+C300,Riya Menon,Business Analyst,Business analytics,5,19.9,23.9,Hyderabad,no,60,Lending,SQL; Python; Dashboarding; Excel; Power BI,41
+C301,Isha Patel,Consulting Analyst,Strategy & consulting,0,9.7,12.4,Mumbai,yes,90,E-commerce,Excel; Problem solving; Consulting; Financial modelling,43
+C302,Tanvi Patel,Head of Analytics,Analytics leadership,5,22.5,27.5,Bengaluru,yes,60,Banking,SQL; Dashboarding; Stakeholder management; Unicorn experience,56
+C303,Zoya Chopra,Business Analyst,Business analytics,6,16.6,20.6,Mumbai,no,60,Fintech,SQL; Python; Excel; A/B testing,27
+C304,Omkar Kapoor,Junior Data Scientist,Product analytics,4,13,16.7,Pune,no,60,SaaS,SQL; Excel; Python; Power BI,15
+C305,Rohan Mehta,Data Analyst,Data & reporting,0,6.9,9.4,Mumbai,no,90,Fintech,Excel; Python; Statistics,4
+C306,Saanvi Desai,FP&A Analyst,Finance,4,13.8,18.2,Delhi NCR,yes,90,Lending,Excel; Financial modelling; Power BI; SQL,5
+C307,Saanvi Iyer,Junior Data Scientist,Product analytics,2,10.2,13.9,Mumbai,no,90,E-commerce,SQL; Excel; Power BI,37
+C308,Farhan Singh,FP&A Analyst,Finance,2,10.2,13.9,Bengaluru,no,90,Lending,Excel; Financial modelling,58
+C309,Shreya Jain,Product Analyst,Product analytics,2,11.3,13.8,Bengaluru,no,90,E-commerce,SQL; Power BI,6
+C310,Vaibhav Desai,Business Analyst,Business analytics,3,14.6,19.4,Bengaluru,yes,90,Fintech,SQL; Python; A/B testing,55
+C311,Shreya Singh,Analyst,Business analytics,6,19.2,25.7,Delhi NCR,no,30,NBFC,SQL; Python; Dashboarding; Excel; Power BI,31
+C312,Rohan Shah,Consulting Analyst,Strategy & consulting,1,12.5,17.4,Bengaluru,yes,90,SaaS,Excel; Problem solving; Consulting; Financial modelling,42
+C313,Pooja Joshi,Business Finance Associate,Finance,5,17.1,22.9,Delhi NCR,yes,30,E-commerce,Excel; Financial modelling; Budgeting; Power BI,59
+C314,Sameer Kamath,Reporting Analyst,Product analytics,0,7.9,10.7,Delhi NCR,yes,90,SaaS,SQL; Excel,14
+C315,Sneha Kapoor,Business Analyst,Business analytics,6,19,25.5,Hyderabad,no,60,NBFC,SQL; Python; Dashboarding; Excel,0
+C316,Nisha Fernandes,Business Analyst,Business analytics,6,19.4,23.9,Bengaluru,no,60,NBFC,SQL; Python; Dashboarding; Excel; A/B testing,21
+C317,Zoya Mishra,Finance Analyst,Finance,5,17,20.9,Bengaluru,yes,30,SaaS,Excel; SQL,21
+C318,Riya Singh,Junior Data Scientist,Product analytics,5,15.7,20,Bengaluru,no,90,E-commerce,SQL; Excel; Python,55
+C319,Yash Khan,Head of Analytics,Analytics leadership,6,26.1,32.9,Hyderabad,no,90,Banking,Dashboarding; Python,12
+C320,Pranav Gupta,Head of Analytics,Analytics leadership,12,36.6,47.6,Bengaluru,no,90,Lending,SQL; Dashboarding; Team leadership,47
+C321,Vidya Desai,Analyst,Business analytics,1,9.1,12.4,Delhi NCR,yes,30,Fintech,SQL; Python; Dashboarding; Excel; A/B testing,38
+C322,Ishaan Thomas,Business Analyst,Business analytics,7,19.9,25.8,Bengaluru,yes,30,Banking,SQL; Python; Dashboarding; Excel,25
+C323,Tanvi Das,Business Analyst,Strategy & consulting,3,16.3,21.9,Hyderabad,no,60,Lending,Excel; Problem solving,2
+C324,Akash Saxena,MIS Analyst,Data & reporting,5,14,17.1,Mumbai,no,90,Fintech,Excel,40
+C325,Ananya Das,Analyst,Business analytics,7,22,26.5,Bengaluru,yes,60,Lending,Power BI,47
+C326,Ishaan Shah,Senior Analyst,Business analytics,5,17.9,23.3,Bengaluru,no,90,Banking,SQL; Python; Excel,41
+C327,Omkar Gupta,Senior Analyst,Business analytics,1,10.5,14.2,Bengaluru,yes,60,Lending,SQL; Python; Dashboarding,14
+C328,Neel Desai,Business Finance Associate,Finance,6,15,20.4,Bengaluru,no,90,SaaS,Excel; Financial modelling; Budgeting,34
+C329,Akash Das,Senior Analyst,Business analytics,6,21.2,28.3,Bengaluru,yes,60,Banking,SQL; Python; Dashboarding; Excel; A/B testing,51
+C330,Pranav Khan,Data Analyst,Data & reporting,2,8.9,10.9,Pune,no,30,NBFC,SQL; Excel; Statistics,0
+C331,Omkar Kamath,Analyst,Business analytics,5,17.1,23.3,Bengaluru,yes,30,NBFC,SQL; Dashboarding; Excel; Power BI,50
+C332,Sana Gupta,Junior Data Scientist,Product analytics,4,12.5,17.2,Bengaluru,yes,90,Banking,SQL; Excel,42
+C333,Isha Saxena,Data Analyst,Data & reporting,6,13.5,17.8,Delhi NCR,no,30,E-commerce,SQL,36
+C334,Vaibhav Varma,Business Finance Associate,Finance,1,8.9,12.1,Bengaluru,yes,30,Banking,Excel; Financial modelling; Budgeting; Power BI,38
+C335,Avni Rao,Junior Data Scientist,Product analytics,2,9,11.9,Bengaluru,no,30,SaaS,SQL; Excel; Python,34
+C336,Omkar Das,"Senior Manager, Analytics",Analytics leadership,11,30.2,40.2,Hyderabad,no,60,Banking,SQL; Team leadership; Python,52
+C337,Divya Iyer,Business Analyst,Strategy & consulting,3,17.4,21,Mumbai,no,30,SaaS,Excel; Problem solving; Consulting,21
+C338,Siddharth Jain,Senior Analyst,Business analytics,1,9,11,Delhi NCR,yes,90,Fintech,SQL; Python; Dashboarding; Excel; Power BI,3
+C339,Siddharth Mehta,FP&A Analyst,Finance,4,15.1,18.2,Bengaluru,yes,90,Fintech,Excel; Financial modelling; Budgeting; Power BI,4
+C340,Ananya Reddy,MIS Analyst,Data & reporting,4,12.8,16.1,Bengaluru,yes,60,E-commerce,Excel,18
+C341,Mihir Reddy,MIS Analyst,Data & reporting,2,9.7,12.3,Bengaluru,no,60,Lending,SQL; Excel; Python; Statistics,26
+C342,Saanvi Srinivasan,MIS Analyst,Data & reporting,1,7.8,10.6,Delhi NCR,no,30,Lending,SQL; Excel; Statistics,49
+C343,Ishaan Khan,FP&A Analyst,Finance,5,13.7,17.6,Bengaluru,no,90,E-commerce,Excel; Financial modelling; Power BI,25
+C344,Harsh Patel,Data Analyst,Data & reporting,4,13.4,17.9,Mumbai,yes,90,Lending,SQL; Statistics,47
+C345,Varun Menon,Business Analyst,Business analytics,1,9.8,13,Pune,no,30,Banking,SQL; Dashboarding; Excel; A/B testing,11
+C346,Dev Shetty,Reporting Analyst,Product analytics,5,15.7,21.2,Bengaluru,no,60,Fintech,SQL; Python; Power BI,51
+C347,Sameer Varma,FP&A Analyst,Finance,3,13.6,18.4,Mumbai,yes,30,E-commerce,Excel; Financial modelling; Budgeting; Power BI,44
+C348,Arjun Patel,FP&A Analyst,Finance,8,19.4,26.9,Delhi NCR,no,30,Banking,Excel; Financial modelling; Budgeting; Power BI; SQL,7
+C349,Krish Kamath,Senior Analyst,Business analytics,2,11.5,15,Delhi NCR,yes,60,Lending,SQL; Dashboarding; Excel; A/B testing,26
+C350,Tanvi Mehta,Senior Analyst,Business analytics,6,19.4,25.7,Bengaluru,yes,60,Banking,SQL; Python; A/B testing,4
+C351,Bhavya Shetty,Business Analyst,Business analytics,2,12.2,14.8,Bengaluru,yes,30,Banking,SQL; Python; Excel; Power BI,15
+C352,Uday Mishra,Head of Analytics,Analytics leadership,8,29.8,35.9,Bengaluru,yes,90,Banking,SQL; Dashboarding; Team leadership; Python,29
+C353,Uday Thomas,MIS Analyst,Data & reporting,2,8.2,10.6,Delhi NCR,yes,60,E-commerce,SQL; Excel; Statistics,16
+C354,Riya Mishra,Analyst,Business analytics,5,15.5,19.6,Hyderabad,no,90,NBFC,SQL; Python; A/B testing,56
+C355,Shreya Saxena,Analyst,Business analytics,2,11.5,14.8,Bengaluru,no,60,Banking,SQL; Dashboarding; Excel; A/B testing,11
+C356,Deepa Reddy,Business Finance Associate,Finance,4,13,17.5,Bengaluru,no,90,Banking,Excel; Financial modelling,53
+C357,Divya Menon,Junior Data Scientist,Product analytics,1,8.5,11.8,Mumbai,yes,90,E-commerce,SQL; Excel; Python,37
+C358,Isha Rao,MIS Analyst,Data & reporting,4,12.4,17.3,Mumbai,no,60,NBFC,SQL; Excel; Python,35
+C359,Deepa Pai,Business Finance Associate,Finance,4,14.2,18.3,Pune,yes,30,SaaS,Excel,32
+C360,Sameer Khan,FP&A Analyst,Finance,1,7.5,9.8,Bengaluru,no,30,Lending,Excel; Budgeting; SQL,18
+C361,Manav Shah,Business Finance Associate,Finance,3,10.2,13.9,Bengaluru,yes,90,E-commerce,Excel; Financial modelling; Budgeting,27
+C362,Sana Rao,Analyst,Business analytics,7,23.4,29,Mumbai,yes,60,NBFC,SQL; Power BI,56
+C363,Lakshmi Pillai,Analyst,Business analytics,6,22.2,27,Delhi NCR,no,90,NBFC,SQL; Python; Excel,53
+C364,Naina Sharma,Strategy Associate,Strategy & consulting,1,12,16.8,Mumbai,yes,60,SaaS,Excel; SQL; Problem solving; Consulting,25
+C365,Kavya Iyer,"Senior Manager, Analytics",Analytics leadership,6,22.8,28,Bengaluru,yes,60,Lending,Dashboarding; Team leadership; Python; Stakeholder management,13
+C366,Kabir Kamath,Business Analyst,Strategy & consulting,4,19.9,24.6,Bengaluru,no,30,Consulting,Excel; Problem solving; Consulting,37
+C367,Deepa Iyer,Finance Analyst,Finance,2,10.4,12.8,Bengaluru,yes,60,SaaS,Excel; Financial modelling,50
+C368,Dev Mishra,Data Analyst,Data & reporting,0,6.8,8.9,Pune,no,60,Lending,SQL; Excel; Statistics,8
+C369,Isha Shetty,MIS Analyst,Data & reporting,2,10,13.2,Delhi NCR,no,90,Banking,SQL; Excel,35
+C370,Rahul Thomas,Senior Analyst,Business analytics,1,11.1,14.8,Bengaluru,yes,60,NBFC,SQL; Dashboarding; Excel,4
+C371,Deepa Khan,Reporting Analyst,Product analytics,3,10.8,13,Mumbai,no,90,SaaS,SQL; Excel; Python; Power BI,9
+C372,Aditi Jain,Business Analyst,Strategy & consulting,4,17.9,22.4,Bengaluru,yes,60,E-commerce,Excel; SQL; Problem solving; Consulting,15
+C373,Tarun Kulkarni,Senior Analyst,Business analytics,2,12.1,14.7,Delhi NCR,no,60,NBFC,SQL; Python; Dashboarding; Excel,50
+C374,Arjun Shetty,Operations Analyst,Data & reporting,5,13.9,17.8,Bengaluru,no,30,Fintech,SQL; Excel; Statistics,44
+C375,Tanvi Reddy,Business Analyst,Strategy & consulting,5,22.4,28.8,Bengaluru,no,90,SaaS,Excel; SQL; Problem solving; Consulting,55
+C376,Sahil Chopra,Strategy Associate,Strategy & consulting,5,22.4,26.9,Delhi NCR,no,90,SaaS,Excel; SQL; Problem solving; Consulting,36
+C377,Akash Varma,Consulting Analyst,Strategy & consulting,0,9.5,11.4,Mumbai,yes,90,Consulting,Excel; Problem solving; Consulting,1
+C378,Harsh Menon,FP&A Analyst,Finance,7,17.2,22.3,Bengaluru,no,60,Banking,Excel; Financial modelling; Budgeting,6
+C379,Deepa Bhat,Junior Data Scientist,Product analytics,4,12.3,16.2,Pune,yes,90,E-commerce,SQL; Python,20
+C380,Arjun Fernandes,Business Finance Associate,Finance,7,15.7,21.3,Mumbai,yes,30,E-commerce,Excel; Financial modelling; Budgeting,16
+C381,Ishaan Rao,Product Analyst,Product analytics,6,18.5,25.7,Delhi NCR,yes,60,E-commerce,SQL,50
+C382,Kavya Saxena,Senior Analyst,Business analytics,1,10.1,13.1,Bengaluru,no,60,Lending,SQL; Python; Dashboarding; Excel,19
+C383,Nisha Kapoor,Strategy Associate,Strategy & consulting,1,13.2,16.2,Delhi NCR,no,30,Consulting,Excel; SQL; Problem solving; Consulting; Financial modelling,54
+C384,Tarun Sharma,Reporting Analyst,Product analytics,5,13.8,18.5,Mumbai,yes,30,E-commerce,SQL; Excel; Python,31
+C385,Bhavya Shah,Senior Analyst,Business analytics,7,20.4,27.4,Mumbai,no,90,Banking,SQL; Excel,14
+C386,Akash Kamath,Senior Analyst,Business analytics,6,20.7,27.9,Bengaluru,no,30,NBFC,SQL; Python,4
+C387,Arjun Mehta,Reporting Analyst,Product analytics,4,13.6,17.3,Mumbai,no,30,E-commerce,SQL; Power BI,34
+C388,Krish Iyer,Business Finance Associate,Finance,5,14,17.3,Delhi NCR,no,60,SaaS,Excel; Financial modelling; Budgeting,39
+C389,Deepa Jain,Analytics Manager,Analytics leadership,12,37.5,45.6,Mumbai,yes,30,Banking,SQL; Team leadership; Python; Stakeholder management,34
+C390,Manav Singh,Senior Analyst,Business analytics,7,23.8,32,Delhi NCR,no,90,Fintech,SQL; Python; Dashboarding; Excel; Power BI,1
+C391,Vidya Agarwal,Business Analyst,Strategy & consulting,4,16.3,22.1,Bengaluru,no,90,E-commerce,,52
+C392,Saanvi Agarwal,Analyst,Business analytics,2,11.7,16,Pune,yes,60,NBFC,SQL; Dashboarding; Excel,15
+C393,Vaibhav Jain,Analyst,Business analytics,3,12.5,15.5,Bengaluru,yes,90,Lending,SQL; Python; Excel; Power BI,28
+C394,Jai Chopra,Data Analyst,Data & reporting,0,6.1,7.5,Delhi NCR,no,60,NBFC,Excel; Statistics,30
+C395,Zoya Srinivasan,Product Analyst,Product analytics,2,9.4,11.7,Bengaluru,no,60,E-commerce,SQL; Excel; Python,27
+C396,Deepa Patel,Senior Analyst,Business analytics,6,21.5,26.2,Pune,no,30,Fintech,SQL; Dashboarding; Power BI,11
+C397,Shreya Menon,Product Analyst,Product analytics,5,13.1,18.2,Mumbai,yes,90,Fintech,SQL; Excel; Python,49
+C398,Ishaan Kamath,Finance Analyst,Finance,1,7.8,10.7,Bengaluru,yes,90,Lending,Excel; Financial modelling; Budgeting,20
+C399,Jai Varma,MIS Analyst,Data & reporting,3,11.8,15.8,Hyderabad,no,30,Banking,SQL; Excel; Statistics,56
+C400,Kavya Patel,Business Analyst,Business analytics,1,8.6,12,Bengaluru,no,60,Lending,SQL; Excel; A/B testing,0
+C401,Manav Srinivasan,MIS Analyst,Data & reporting,1,6.7,9.3,Bengaluru,no,90,Banking,Excel; Statistics,17
+C402,Pranav Das,Senior Analyst,Business analytics,2,11.6,14.3,Mumbai,no,90,Lending,SQL; Python; Dashboarding; Excel,31
+C403,Gauri Hegde,Business Analyst,Business analytics,1,11,13.2,Bengaluru,no,30,NBFC,SQL; Excel; Power BI,12
+C404,Vaibhav Reddy,Senior Analyst,Business analytics,7,19.5,24.7,Delhi NCR,no,90,Lending,SQL; Dashboarding; Excel; Power BI,51
+C405,Avni Bhat,Business Analyst,Business analytics,5,17.6,24.6,Delhi NCR,no,60,Fintech,SQL; Python; Dashboarding; Excel,33
+C406,Uday Nair,Analytics Manager,Analytics leadership,5,18.5,23.1,Pune,no,30,NBFC,SQL; Dashboarding; Team leadership; Unicorn experience,53
+C407,Farhan Khan,Product Analyst,Product analytics,6,16.6,23,Bengaluru,yes,90,Fintech,SQL; Excel; Power BI,32
+C408,Tarun Srinivasan,Analytics Manager,Analytics leadership,7,23.5,30.7,Pune,yes,90,Banking,SQL; Dashboarding; Team leadership; Unicorn experience,33
+C409,Mihir Hegde,Data Analyst,Data & reporting,3,9.5,13.1,Bengaluru,yes,90,Fintech,Excel; Statistics,19
+C410,Avni Mishra,Senior Analyst,Business analytics,1,10.9,15,Bengaluru,yes,60,Lending,SQL; Excel; Power BI; A/B testing,10
+C411,Harsh Mishra,Consulting Analyst,Strategy & consulting,0,8.8,10.8,Bengaluru,yes,60,E-commerce,SQL; Power BI,34
+C412,Neel Joshi,Consulting Analyst,Strategy & consulting,4,16.7,21.9,Delhi NCR,no,60,Fintech,Excel; SQL; Problem solving; Consulting; Financial modelling,4
+C413,Sameer Saxena,Strategy Associate,Strategy & consulting,5,22.1,27.5,Hyderabad,no,30,Consulting,Excel; SQL; Problem solving; Consulting,41
+C414,Bhavya Saxena,Senior Analyst,Business analytics,7,20.5,25,Delhi NCR,no,60,Lending,Python; Dashboarding; Excel; A/B testing,22
+C415,Aarav Iyer,Business Finance Associate,Finance,2,8.7,11.5,Mumbai,no,90,SaaS,Excel; Budgeting,58
+C416,Avni Jain,FP&A Analyst,Finance,2,10.7,14,Bengaluru,no,60,Fintech,Excel; Financial modelling; Budgeting; Power BI,55
+C417,Ishaan Joshi,Data Analyst,Data & reporting,1,8.7,11.4,Bengaluru,yes,30,Banking,Excel; Statistics,40
+C418,Naina Mishra,Analytics Manager,Analytics leadership,7,23.5,31,Pune,no,90,Banking,SQL; Dashboarding; Python,32
+C419,Tanvi Agarwal,Consulting Analyst,Strategy & consulting,5,18.1,24.6,Bengaluru,yes,30,Fintech,Excel; SQL; Financial modelling; Power BI,49
+C420,Krish Sharma,Product Analyst,Product analytics,6,15.7,19.5,Pune,yes,90,SaaS,SQL; Excel; Python,10
+C421,Neel Pai,Consulting Analyst,Strategy & consulting,1,11.8,14.7,Pune,yes,30,Fintech,Excel; Problem solving; Consulting,0
+C422,Jai Desai,Data Analyst,Data & reporting,2,8.5,11.2,Bengaluru,no,90,E-commerce,SQL; Excel; Statistics,38
+C423,Aditi Bhat,Finance Analyst,Finance,8,19,22.9,Bengaluru,no,90,E-commerce,Excel; Financial modelling; Budgeting; SQL,9
+C424,Aarav Chopra,Business Finance Associate,Finance,7,18.7,24.3,Bengaluru,yes,60,Fintech,Excel; Budgeting,33
+C425,Ananya Desai,Senior Analyst,Business analytics,1,9.7,13.5,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding; Excel,24
+C426,Rohan Mishra,Senior Analyst,Business analytics,5,17.4,23.3,Bengaluru,no,90,Banking,SQL; Python; Excel,19
+C427,Tarun Jain,Product Analyst,Product analytics,7,20.3,26.1,Bengaluru,no,60,E-commerce,Excel; Python; Power BI,2
+C428,Pooja Mehta,Operations Analyst,Data & reporting,4,13.2,17.3,Bengaluru,yes,60,NBFC,Excel,23
+C429,Rahul Khan,Business Analyst,Strategy & consulting,5,22.4,30.8,Bengaluru,no,90,Fintech,Excel; SQL; Problem solving; Financial modelling,37
+C430,Aditi Fernandes,Reporting Analyst,Product analytics,2,9.8,12.2,Bengaluru,no,90,Banking,SQL; Excel,59
+C431,Tanvi Pai,Product Analyst,Product analytics,3,11.2,13.5,Bengaluru,no,30,Banking,SQL; Excel,52
+C432,Rohan Jain,Head of Analytics,Analytics leadership,5,19.9,24.8,Bengaluru,no,30,Banking,SQL; Dashboarding; Team leadership,51
+C433,Tarun Mishra,Data Analyst,Data & reporting,3,10.3,14.2,Mumbai,no,90,NBFC,SQL; Excel,58
+C434,Mihir Joshi,Analyst,Business analytics,3,15,18.9,Bengaluru,yes,30,Lending,SQL; Python; Dashboarding; Excel; Power BI,54
+C435,Priya Nair,Business Analyst,Strategy & consulting,2,16,22,Bengaluru,yes,60,E-commerce,Excel; SQL; Problem solving,26
+C436,Sameer Patel,Consulting Analyst,Strategy & consulting,2,14.2,17.2,Hyderabad,yes,90,Consulting,Excel; SQL; Problem solving,30
+C437,Divya Nair,Finance Analyst,Finance,4,12.1,16.6,Pune,no,60,Lending,Excel; Financial modelling; Budgeting,38
+C438,Priya Joshi,Data Analyst,Data & reporting,3,9.6,12,Mumbai,no,30,Lending,SQL; Excel; Statistics,12
+C439,Lakshmi Khan,Business Analyst,Strategy & consulting,2,12.4,15,Bengaluru,yes,30,Consulting,Excel; SQL; Problem solving; Financial modelling,57
+C440,Nikhil Kulkarni,Data Analyst,Data & reporting,3,9,11.4,Bengaluru,no,90,Fintech,SQL; Excel; Statistics,43
+C441,Neel Nair,FP&A Analyst,Finance,6,17.9,23.5,Bengaluru,no,30,E-commerce,Excel,55
+C442,Aditi Hegde,Consulting Analyst,Strategy & consulting,4,17.9,23.8,Delhi NCR,yes,60,Consulting,Excel; SQL; Problem solving; Consulting; Financial modelling,6
+C443,Siddharth Joshi,Consulting Analyst,Strategy & consulting,1,14,18.9,Mumbai,no,90,Consulting,SQL; Consulting,24
+C444,Nikhil Hegde,Operations Analyst,Data & reporting,5,12.5,16.3,Delhi NCR,no,30,Fintech,SQL; Excel,9
+C445,Meera Kulkarni,Business Finance Associate,Finance,3,10.4,13.2,Bengaluru,no,90,E-commerce,Excel; Financial modelling; Budgeting,32
+C446,Ananya Nair,Senior Analyst,Business analytics,4,14.3,18.4,Bengaluru,yes,30,Banking,SQL; Python; Dashboarding; Excel; A/B testing,45
+C447,Zoya Kamath,Operations Analyst,Data & reporting,5,13,17.6,Pune,no,60,NBFC,Excel; Python; Statistics,54
+C448,Sneha Chopra,Senior Analyst,Business analytics,2,12.2,15.5,Hyderabad,no,90,Banking,SQL; Excel; A/B testing,52
+C449,Harsh Mehta,Consulting Analyst,Strategy & consulting,0,11,14.3,Bengaluru,yes,30,Fintech,Excel; SQL; Problem solving,14
+C450,Dev Saxena,MIS Analyst,Data & reporting,6,15.4,19.3,Pune,yes,30,Banking,SQL; Excel,43
+C451,Neel Srinivasan,Reporting Analyst,Product analytics,2,8.8,11.3,Bengaluru,yes,30,Fintech,SQL; Excel; Power BI,47
+C452,Ishaan Das,Business Analyst,Strategy & consulting,5,22.1,27,Bengaluru,no,60,Consulting,Excel; Problem solving,28
+C453,Ananya Varma,Strategy Associate,Strategy & consulting,2,14,17.8,Bengaluru,no,90,Consulting,Excel; SQL; Problem solving,22
+C454,Nikhil Joshi,Operations Analyst,Data & reporting,1,8,9.7,Bengaluru,no,90,NBFC,SQL; Excel; Statistics,6
+C455,Mihir Thomas,MIS Analyst,Data & reporting,3,10.2,13,Mumbai,no,60,E-commerce,SQL; Excel; Python; Statistics,24
+C456,Tarun Shah,Business Analyst,Business analytics,7,18.5,25.1,Bengaluru,yes,60,NBFC,SQL; Dashboarding; Excel; Power BI,57
+C457,Riya Saxena,Business Analyst,Business analytics,4,16.1,20.6,Mumbai,no,90,NBFC,Python; Dashboarding,14
+C458,Divya Thomas,Senior Analyst,Business analytics,4,15.4,20.2,Mumbai,yes,90,Lending,SQL; Python; Dashboarding; Excel; A/B testing,59
+C459,Kabir Shetty,Senior Analyst,Business analytics,4,15.7,19.3,Bengaluru,no,90,Banking,SQL; Python; Excel,33
+C460,Divya Pai,Analyst,Business analytics,2,12.8,15.9,Pune,no,30,Lending,SQL; Python; Dashboarding; A/B testing,54
+C461,Kavya Varma,Business Analyst,Business analytics,5,15.3,19,Bengaluru,yes,60,NBFC,SQL; Dashboarding; Excel,32
+C462,Meera Saxena,Data Analyst,Data & reporting,4,11.9,14.8,Pune,yes,90,Fintech,SQL; Statistics,22
+C463,Akash Khan,Business Finance Associate,Finance,5,15.8,20.9,Delhi NCR,yes,90,E-commerce,Excel; Financial modelling; Budgeting; SQL,22
+C464,Priya Pai,Data Analyst,Data & reporting,1,9,11.7,Bengaluru,yes,60,Lending,Excel,15
+C465,Farhan Gupta,FP&A Analyst,Finance,6,16.7,20.1,Hyderabad,yes,90,NBFC,Excel; Financial modelling; Budgeting; Power BI,23
+C466,Zoya Agarwal,Consulting Analyst,Strategy & consulting,3,18.4,23.2,Bengaluru,no,90,SaaS,Excel; Problem solving; Financial modelling,5
+C467,Harsh Srinivasan,Reporting Analyst,Product analytics,5,15.3,20.9,Bengaluru,no,90,E-commerce,SQL; Excel; Python; Power BI,51
+C468,Priya Srinivasan,Business Analyst,Business analytics,1,10.6,13.2,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding,48
+C469,Pooja Khan,FP&A Analyst,Finance,4,15.3,21.4,Hyderabad,no,90,SaaS,Financial modelling; Budgeting; SQL,25
+C470,Nisha Hegde,Junior Data Scientist,Product analytics,5,14.7,18.5,Mumbai,no,90,Fintech,SQL; Excel; Python; Power BI,10
+C471,Aarav Khan,Finance Analyst,Finance,5,16.5,20.9,Bengaluru,no,60,E-commerce,Excel; Budgeting,51
+C472,Tarun Desai,Senior Analyst,Business analytics,4,14.8,17.8,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding; A/B testing,58
+C473,Sneha Hegde,Reporting Analyst,Product analytics,7,16.1,21.3,Bengaluru,yes,90,Fintech,SQL; Excel; Python; Power BI,58
+C474,Rahul Mehta,Business Finance Associate,Finance,4,11.5,15.3,Delhi NCR,no,90,SaaS,Excel; Financial modelling; Budgeting; SQL,40
+C475,Rahul Pillai,Finance Analyst,Finance,5,14.8,19.6,Bengaluru,no,30,E-commerce,Excel; Budgeting,27
+C476,Nisha Mishra,Analyst,Business analytics,6,22.2,26.9,Mumbai,no,90,NBFC,SQL; Python; Dashboarding,6
+C477,Aarav Hegde,Business Finance Associate,Finance,8,18,23.9,Bengaluru,no,90,SaaS,Excel; Financial modelling; Budgeting; SQL,38
+C478,Aditi Das,Junior Data Scientist,Product analytics,1,7.9,10.3,Delhi NCR,yes,30,E-commerce,SQL; Excel; Python,34
+C479,Lakshmi Varma,MIS Analyst,Data & reporting,3,9.6,13,Bengaluru,no,90,NBFC,SQL; Excel; Statistics,34
+C480,Ishaan Mehta,Business Analyst,Strategy & consulting,1,10.8,14.9,Delhi NCR,no,30,Lending,Excel; Problem solving; Financial modelling,23
+C481,Riya Chopra,Business Finance Associate,Finance,5,14.4,18.7,Bengaluru,yes,30,E-commerce,Excel; Financial modelling; Budgeting; SQL,49
+C482,Harsh Shah,Data Analyst,Data & reporting,1,6.9,8.6,Bengaluru,yes,90,Lending,SQL; Statistics,1
+C483,Farhan Shah,Business Analyst,Business analytics,7,23.9,30.1,Bengaluru,no,60,Banking,SQL; Python; Dashboarding; Excel; Power BI,19
+C484,Aditi Gupta,Operations Analyst,Data & reporting,6,13.9,18.8,Bengaluru,no,90,Banking,Excel,7
+C485,Lakshmi Das,MIS Analyst,Data & reporting,1,7,9.7,Bengaluru,no,90,NBFC,SQL; Excel; Statistics,4
+C486,Sahil Shah,Business Finance Associate,Finance,6,15,19.9,Hyderabad,no,30,E-commerce,Excel; Financial modelling; Budgeting,13
+C487,Aarav Das,MIS Analyst,Data & reporting,2,9.9,13.2,Bengaluru,yes,30,Fintech,SQL; Excel,58
+C488,Gauri Jain,Consulting Analyst,Strategy & consulting,0,10.1,13.6,Delhi NCR,yes,90,Fintech,Excel; SQL; Problem solving; Power BI,14
+C489,Kabir Sharma,Junior Data Scientist,Product analytics,0,6.7,8.6,Mumbai,no,90,SaaS,SQL; Excel; Python; Power BI,40
+C490,Rohan Joshi,Senior Analyst,Business analytics,4,14.2,17.8,Mumbai,no,90,Banking,Python; Dashboarding; Excel,5
+C491,Vidya Kulkarni,MIS Analyst,Data & reporting,2,10.4,14.4,Pune,yes,60,NBFC,SQL; Excel; Python; Statistics,25
+C492,Siddharth Singh,Data Analyst,Data & reporting,4,12.7,16.2,Pune,no,60,E-commerce,SQL; Excel,27
+C493,Bhavya Chopra,Finance Analyst,Finance,2,9,12.4,Bengaluru,yes,60,SaaS,Excel,30
+C494,Sana Agarwal,Business Analyst,Strategy & consulting,0,8.9,11,Delhi NCR,no,60,Consulting,Excel; Problem solving; Financial modelling,41
+C495,Meera Agarwal,FP&A Analyst,Finance,8,21.8,29,Delhi NCR,yes,30,SaaS,Excel; Power BI; SQL,40
+C496,Deepa Desai,Business Analyst,Business analytics,7,20.7,25.9,Mumbai,no,30,NBFC,SQL; Python; Dashboarding; Excel; A/B testing,6
+C497,Pooja Shah,Senior Analyst,Business analytics,3,14.3,18.6,Bengaluru,yes,60,NBFC,SQL; Python; Dashboarding; Excel,31
+C498,Manav Sharma,Analytics Manager,Analytics leadership,10,29.9,39,Bengaluru,no,30,NBFC,SQL; Dashboarding; Team leadership; Python,44
+C499,Siddharth Mishra,Analyst,Business analytics,7,23.6,32.8,Bengaluru,no,30,Banking,SQL; Python; Dashboarding; Excel; Power BI,29
+C500,Yash Pillai,Senior Analyst,Business analytics,1,10.7,12.9,Bengaluru,yes,60,Fintech,SQL; Python; Dashboarding; Excel,10
+C501,Isha Chopra,Junior Data Scientist,Product analytics,6,14.6,18.2,Bengaluru,no,60,E-commerce,SQL; Excel; Python,24
+C502,Harsh Agarwal,Finance Analyst,Finance,6,15.6,21.6,Bengaluru,yes,60,Fintech,Excel; Financial modelling; Budgeting,50
+C503,Krish Shetty,"Senior Manager, Analytics",Analytics leadership,10,36.1,45.9,Mumbai,no,30,Banking,SQL; Dashboarding; Team leadership; Python,7
+C504,Omkar Chopra,Business Analyst,Business analytics,7,22.1,30.6,Bengaluru,yes,60,Banking,SQL; Python; Dashboarding; Power BI,14
+C505,Nikhil Saxena,MIS Analyst,Data & reporting,1,8.6,10.6,Bengaluru,yes,60,Banking,Excel,43
+C506,Zoya Hegde,Product Analyst,Product analytics,7,19.7,25.6,Delhi NCR,no,90,SaaS,SQL; Excel; Power BI,30
+C507,Ishaan Kapoor,Data Analyst,Data & reporting,4,12.1,16,Bengaluru,yes,90,NBFC,SQL; Excel,14
+C508,Avni Gupta,Senior Analyst,Business analytics,7,19.4,23.8,Hyderabad,no,90,Banking,SQL; Python; Dashboarding; Excel; Power BI,16
+C509,Dev Chopra,Business Analyst,Business analytics,5,18.9,23.5,Bengaluru,yes,90,Lending,SQL; Dashboarding; Excel; Power BI; A/B testing,47
+C510,Avni Menon,Operations Analyst,Data & reporting,4,12.6,16.5,Mumbai,no,30,Banking,SQL; Excel,36
+C511,Priya Desai,Product Analyst,Product analytics,1,9.2,11.4,Mumbai,no,60,Banking,Excel; Power BI,26
+C512,Nisha Saxena,Analyst,Business analytics,4,16.2,22.4,Mumbai,yes,60,Lending,SQL; Dashboarding,42
+C513,Deepa Hegde,Operations Analyst,Data & reporting,3,9.2,12.1,Delhi NCR,no,90,Fintech,Python; Statistics,36
+C514,Varun Saxena,Business Analyst,Strategy & consulting,5,22.2,29.8,Mumbai,no,90,Consulting,Excel; SQL; Problem solving; Consulting,37
+C515,Uday Menon,Senior Analyst,Business analytics,7,19.4,23.8,Mumbai,no,90,Lending,SQL; Dashboarding; Excel,18
+C516,Naina Khan,Business Analyst,Business analytics,1,10.8,13.5,Delhi NCR,no,90,NBFC,SQL; Python; Dashboarding,2
+C517,Tanvi Nair,MIS Analyst,Data & reporting,6,16.2,21.6,Bengaluru,no,60,Lending,SQL,44
+C518,Nikhil Thomas,Data Analyst,Data & reporting,5,12.6,16.7,Delhi NCR,yes,30,NBFC,SQL; Excel; Statistics,45
+C519,Arjun Jain,Analyst,Business analytics,2,11.6,15.3,Bengaluru,no,90,Banking,SQL; Python; Excel; Power BI; A/B testing,13
+C520,Gauri Mishra,Senior Analyst,Business analytics,5,18.2,24.2,Bengaluru,no,90,NBFC,SQL; Excel,49
+C521,Aditi Varma,Business Analyst,Business analytics,5,16,19.9,Mumbai,no,30,Lending,SQL; Python; Dashboarding; A/B testing,5
+C522,Vidya Gupta,FP&A Analyst,Finance,7,18.2,25,Bengaluru,no,90,Banking,Excel; Financial modelling; Power BI; SQL,0
+C523,Ishaan Gupta,Analyst,Business analytics,7,23.5,30.1,Bengaluru,yes,60,Banking,SQL; Python; Excel,43
+C524,Rohan Menon,Finance Analyst,Finance,3,13.5,18.9,Bengaluru,no,30,E-commerce,Excel; Financial modelling; Budgeting,57
+C525,Jai Nair,Business Finance Associate,Finance,6,15.8,19.1,Delhi NCR,yes,30,E-commerce,Excel; Financial modelling; Budgeting,42
+C526,Sana Srinivasan,Product Analyst,Product analytics,7,17.5,22.4,Bengaluru,no,60,E-commerce,SQL; Excel; Python,58
+C527,Pranav Kamath,Consulting Analyst,Strategy & consulting,5,19.6,24.9,Bengaluru,yes,60,E-commerce,Excel; SQL; Consulting; Financial modelling,59
+C528,Vidya Shetty,Analyst,Business analytics,6,19.7,25.5,Bengaluru,no,60,Lending,SQL; Python; Dashboarding,6
+C529,Aarav Rao,Senior Analyst,Business analytics,5,15.7,22,Bengaluru,no,30,Lending,SQL; Python; Power BI,30
+C530,Dev Desai,Head of Analytics,Analytics leadership,10,34.8,45,Delhi NCR,yes,30,Lending,SQL; Dashboarding; Python; Stakeholder management; Unicorn experience,29
+C531,Uday Pillai,Analytics Manager,Analytics leadership,13,41.6,49.9,Bengaluru,no,60,Lending,SQL; Dashboarding; Team leadership,15
+C532,Ananya Srinivasan,Operations Analyst,Data & reporting,0,5.8,8.1,Pune,yes,60,NBFC,SQL; Excel,32
+C533,Farhan Mishra,Analyst,Business analytics,2,12.2,15.4,Bengaluru,yes,90,Banking,SQL; Python; Excel; Power BI,2
+C534,Nikhil Mehta,Strategy Associate,Strategy & consulting,2,14.2,17.6,Hyderabad,no,30,E-commerce,Excel; Problem solving; Consulting; Power BI,52
+C535,Mihir Pillai,MIS Analyst,Data & reporting,4,12.1,15.4,Bengaluru,no,90,Fintech,SQL; Excel; Python; Statistics,7
+C536,Sameer Singh,Operations Analyst,Data & reporting,1,8.4,11.7,Bengaluru,no,60,Fintech,SQL; Excel,10
+C537,Rahul Shah,MIS Analyst,Data & reporting,4,10.3,13.1,Mumbai,no,60,Fintech,SQL; Excel,9
+C538,Siddharth Sharma,Product Analyst,Product analytics,4,13.7,17,Pune,no,60,Banking,Excel; Python; Power BI,21
+C539,Siddharth Kulkarni,Senior Analyst,Business analytics,4,17,21.8,Bengaluru,no,90,NBFC,SQL; Dashboarding; Excel,8
+C540,Arjun Khan,Head of Analytics,Analytics leadership,11,37.1,50.8,Bengaluru,no,90,Banking,SQL; Python; Stakeholder management,43
+C541,Harsh Iyer,Business Finance Associate,Finance,5,15.7,21.8,Delhi NCR,yes,60,Fintech,Excel; Financial modelling; Power BI; SQL,9
+C542,Deepa Fernandes,Analyst,Business analytics,3,15.3,20.6,Bengaluru,no,60,NBFC,SQL; Python; Excel,20
+C543,Isha Hegde,Operations Analyst,Data & reporting,0,7,8.5,Hyderabad,yes,60,NBFC,SQL; Excel; Python,7
+C544,Tarun Kamath,FP&A Analyst,Finance,5,16.7,23.2,Bengaluru,no,60,SaaS,Excel; Financial modelling; Budgeting; Power BI,52
+C545,Akash Bhat,Business Analyst,Business analytics,5,14.9,18.6,Bengaluru,no,90,Banking,SQL; Python; Dashboarding; Power BI,8
+C546,Divya Mehta,Senior Analyst,Business analytics,5,19.6,25.3,Bengaluru,yes,60,Banking,SQL; Excel; A/B testing,56
+C547,Sahil Pillai,Consulting Analyst,Strategy & consulting,4,20.6,24.7,Pune,yes,90,Consulting,SQL; Problem solving; Power BI,7
+C548,Tanvi Shetty,Consulting Analyst,Strategy & consulting,4,18.1,24,Delhi NCR,yes,30,Lending,Excel; SQL; Problem solving; Consulting,16
+C549,Isha Sharma,Operations Analyst,Data & reporting,3,10.4,12.9,Bengaluru,yes,90,NBFC,,48
+C550,Harsh Kamath,Strategy Associate,Strategy & consulting,5,20.7,28.5,Bengaluru,yes,60,E-commerce,Excel; SQL; Problem solving; Financial modelling,58
+C551,Uday Iyer E.,Business Finance Associate,Finance,8,22.2,30.3,Hyderabad,yes,90,E-commerce,Excel; Budgeting,43
+C552,Mihir Jain,Junior Data Scientist,Product analytics,2,10.1,13.1,Bengaluru,no,60,Fintech,SQL; Excel; Python; Power BI,59
+C553,Aarav Shah,Business Analyst,Business analytics,4,13.7,16.7,Pune,no,60,Lending,SQL; Python; Excel,35
+C554,Krish Bhat,Data Analyst,Data & reporting,2,8.1,10.2,Bengaluru,yes,30,Fintech,Excel; Python,41
+C555,Deepa Srinivasan,Analyst,Business analytics,7,21.4,26.9,Bengaluru,yes,60,Lending,SQL,35
+C556,Aditi Shah,Data Analyst,Data & reporting,2,9.2,11.2,Delhi NCR,no,30,E-commerce,SQL; Excel; Statistics,55
+C557,Priya Fernandes,Analyst,Business analytics,6,19.6,25.4,Bengaluru,yes,90,Lending,SQL; Python; Dashboarding; Power BI,14
+C558,Vaibhav Mishra,Business Analyst,Strategy & consulting,1,10.5,14.5,Bengaluru,yes,90,Consulting,Excel; Problem solving; Consulting,22
+C559,Siddharth Pai,Business Analyst,Business analytics,5,19.4,24.9,Pune,yes,90,Lending,SQL; Python; Dashboarding; Excel; A/B testing,33
+C560,Bhavya Sharma,Product Analyst,Product analytics,4,15.1,19.4,Pune,yes,90,Banking,SQL; Excel; Power BI,49
+C561,Divya Sharma,MIS Analyst,Data & reporting,1,7.2,9.6,Bengaluru,no,60,Lending,Excel; Python,6
+C562,Tarun Nair,Junior Data Scientist,Product analytics,2,11.2,13.5,Bengaluru,no,90,Fintech,SQL; Excel; Python; Power BI,34
+C563,Saanvi Mishra,Finance Analyst,Finance,6,18,22.7,Bengaluru,no,60,SaaS,Excel; Financial modelling,57
+C564,Manav Thomas,Consulting Analyst,Strategy & consulting,1,13,16.7,Mumbai,no,90,Consulting,Excel; SQL; Consulting; Financial modelling,11
+C565,Manav Patel,Senior Analyst,Business analytics,2,13.5,17.8,Bengaluru,no,90,NBFC,SQL; Dashboarding; Excel; Power BI; A/B testing,42
+C566,Sana Pillai,Business Analyst,Strategy & consulting,4,19,24.3,Hyderabad,no,30,SaaS,Excel; SQL; Problem solving,4
+C567,Jai Hegde,Analyst,Business analytics,3,15.5,19.2,Mumbai,no,60,NBFC,SQL; Python; Excel,7
+C568,Akash Patel,Business Analyst,Strategy & consulting,2,16,20.4,Mumbai,yes,90,Lending,Excel; Problem solving; Power BI,52
+C569,Akash Singh,Business Analyst,Business analytics,6,17.6,21.8,Pune,no,30,Banking,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,54
+C570,Vaibhav Kamath,Data Analyst,Data & reporting,4,11.2,14.8,Pune,no,60,NBFC,Excel; Python; Statistics,26
+C571,Sneha Mishra,Consulting Analyst,Strategy & consulting,4,20.1,25.7,Mumbai,yes,60,Fintech,Excel; Problem solving; Consulting; Financial modelling,11
+C572,Varun Srinivasan,MIS Analyst,Data & reporting,5,14.4,19.5,Delhi NCR,yes,90,Banking,SQL; Excel; Python,8
+C573,Saanvi Kapoor,Operations Analyst,Data & reporting,2,8.3,11.2,Mumbai,no,90,Lending,SQL; Excel; Statistics,44
+C574,Tanvi Das E.,Business Analyst,Strategy & consulting,4,17.4,21.9,Hyderabad,no,60,SaaS,,24
+C575,Krish Joshi,Analyst,Business analytics,7,18.4,24.1,Bengaluru,no,30,Lending,SQL; Excel,10
+C576,Aarav Desai,Business Analyst,Business analytics,1,10.5,12.9,Delhi NCR,yes,60,Lending,SQL; Python; Dashboarding; Excel; Power BI,34
+C577,Ananya Pai,Analyst,Business analytics,5,17.5,21.9,Bengaluru,no,90,Lending,SQL; Dashboarding; Excel; A/B testing,25
+C578,Farhan Iyer,Business Finance Associate,Finance,1,8.8,12,Bengaluru,no,60,SaaS,Excel; Financial modelling; Budgeting; Power BI,44
+C579,Divya Desai,MIS Analyst,Data & reporting,3,11.3,13.8,Mumbai,no,90,NBFC,SQL; Excel; Statistics,51
+C580,Bhavya Khan,Consulting Analyst,Strategy & consulting,4,19.1,23.2,Mumbai,no,60,Lending,Excel; Problem solving,10
+C581,Deepa Gupta,Analytics Manager,Analytics leadership,5,20.1,27.1,Bengaluru,no,30,Banking,SQL; Dashboarding; Team leadership; Python; Stakeholder management,13
+C582,Yash Varma,Consulting Analyst,Strategy & consulting,0,11.2,15.4,Pune,no,60,Consulting,Excel; SQL; Problem solving,58
+C583,Sameer Menon,Data Analyst,Data & reporting,0,7.2,8.7,Delhi NCR,yes,30,NBFC,Excel; Python,28
+C584,Sneha Kamath,Senior Analyst,Business analytics,5,17,21.7,Mumbai,yes,90,Banking,SQL; Dashboarding; Excel; Power BI; A/B testing,31
+C585,Isha Desai,FP&A Analyst,Finance,4,13.6,18.4,Bengaluru,yes,30,Banking,Excel; SQL,11
+C586,Rohan Kulkarni,Data Analyst,Data & reporting,4,12.5,16.9,Hyderabad,no,90,E-commerce,SQL; Excel,28
+C587,Neel Saxena,Product Analyst,Product analytics,6,17.3,23.2,Mumbai,no,90,Banking,SQL; Excel,52
+C588,Pooja Patel,Analyst,Business analytics,2,12.6,16,Hyderabad,no,90,NBFC,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,14
+C589,Divya Gupta,MIS Analyst,Data & reporting,4,12.6,16,Bengaluru,yes,90,NBFC,SQL; Excel; Python,47
+C590,Omkar Sharma,Analyst,Business analytics,7,21.6,27.8,Bengaluru,no,90,NBFC,SQL; Python,28
+C591,Sahil Shetty,FP&A Analyst,Finance,1,8.3,10.7,Bengaluru,no,90,Lending,Excel; Financial modelling; Budgeting; SQL,40
+C592,Gauri Sharma,Business Analyst,Business analytics,7,22.6,29.3,Bengaluru,yes,90,Fintech,SQL; Python; Dashboarding; A/B testing,9
+C593,Nisha Jain,Head of Analytics,Analytics leadership,7,28.6,39.9,Bengaluru,no,30,Fintech,SQL; Dashboarding; Python; Stakeholder management,53
+C594,Omkar Thomas,Business Finance Associate,Finance,8,18.3,24.8,Delhi NCR,no,90,Banking,Excel; Financial modelling,48
+C595,Nikhil Agarwal,Data Analyst,Data & reporting,1,6.8,8.4,Hyderabad,no,90,NBFC,SQL; Excel; Statistics,11
+C596,Rohan Patel,Operations Analyst,Data & reporting,1,7.6,9.4,Delhi NCR,no,90,Lending,SQL; Excel; Statistics,57
+C597,Yash Kapoor,Strategy Associate,Strategy & consulting,4,20.8,25.2,Delhi NCR,yes,60,Consulting,Excel; SQL; Problem solving; Financial modelling,44
+C598,Krish Rao,Junior Data Scientist,Product analytics,2,9.8,13.6,Pune,no,90,SaaS,Excel,11
+C599,Manav Pai,Operations Analyst,Data & reporting,0,7.1,9,Delhi NCR,no,90,NBFC,SQL; Excel; Statistics,55
+C600,Siddharth Menon E.,MIS Analyst,Data & reporting,6,15,21,Bengaluru,no,30,Lending,Excel,15
+C601,Vaibhav Das,Finance Analyst,Finance,5,16.9,21.9,Delhi NCR,yes,90,Banking,Excel; Budgeting; Power BI,17
+C602,Dev Patel,Business Finance Associate,Finance,5,13.2,16.4,Mumbai,no,90,Fintech,Excel; Financial modelling; Budgeting; Power BI; SQL,44
+C603,Neel Shetty,Business Finance Associate,Finance,7,18.3,25.4,Bengaluru,no,60,NBFC,Excel; Financial modelling; Budgeting; Power BI; SQL,21
+C604,Kabir Chopra,Analyst,Business analytics,2,12.4,16.6,Bengaluru,no,60,Lending,SQL; Python; Dashboarding; Excel; Power BI,43
+C605,Varun Hegde,Junior Data Scientist,Product analytics,7,18.2,24.3,Bengaluru,no,30,E-commerce,Excel; Python; Power BI,41
+C606,Tarun Saxena,Data Analyst,Data & reporting,6,15.4,20.2,Mumbai,no,30,Lending,SQL; Excel; Python,11
+C607,Tarun Reddy,Strategy Associate,Strategy & consulting,0,11.5,14.7,Delhi NCR,yes,30,SaaS,Excel; SQL; Problem solving; Consulting; Financial modelling,13
+C608,Tanvi Jain,Senior Analyst,Business analytics,3,13.8,18.5,Mumbai,no,90,Fintech,SQL; Python; Excel,32
+C609,Chirag Patel,Business Finance Associate,Finance,7,15.8,20.7,Hyderabad,no,90,Lending,Excel; Financial modelling; Budgeting; Power BI; SQL,46
+C610,Chirag Kapoor,Junior Data Scientist,Product analytics,6,15.6,18.9,Delhi NCR,yes,30,SaaS,SQL; Excel; Python,3
+C611,Ishaan Chopra,FP&A Analyst,Finance,2,11.2,14,Mumbai,yes,90,SaaS,Excel; Budgeting,28
+C612,Deepa Kapoor,FP&A Analyst,Finance,3,11,13.9,Mumbai,yes,60,E-commerce,Excel,42
+C613,Neel Mehta,Analyst,Business analytics,5,16.6,22.9,Hyderabad,no,90,Banking,Python; Dashboarding; Power BI; A/B testing,22
+C614,Manav Kulkarni,Senior Analyst,Business analytics,7,21.6,29.9,Delhi NCR,no,90,Banking,SQL; Python; Dashboarding; Excel; A/B testing,49
+C615,Chirag Saxena,Operations Analyst,Data & reporting,5,12.2,15.5,Bengaluru,no,90,NBFC,SQL; Excel; Python,16
+C616,Yash Patel,MIS Analyst,Data & reporting,4,11.5,16,Hyderabad,no,60,NBFC,Excel; Python; Statistics,40
+C617,Varun Shetty,Business Finance Associate,Finance,1,8.5,10.4,Delhi NCR,no,90,Banking,Excel; Financial modelling,15
+C618,Zoya Bhat,Consulting Analyst,Strategy & consulting,4,18.1,24.7,Pune,yes,90,Consulting,Excel; Problem solving; Consulting,59
+C619,Uday Fernandes,Senior Analyst,Business analytics,5,16.3,22.4,Hyderabad,yes,60,NBFC,SQL; Python; Dashboarding; Excel; A/B testing,18
+C620,Ishaan Nair,FP&A Analyst,Finance,3,11.7,16,Mumbai,no,60,SaaS,Excel; Financial modelling; Power BI,32
+C621,Aarav Joshi,Analyst,Business analytics,1,8.6,11.3,Mumbai,yes,60,Banking,SQL; Python; Excel,47
+C622,Omkar Iyer,Finance Analyst,Finance,3,10.5,14.2,Bengaluru,no,90,E-commerce,Excel; Financial modelling; SQL,15
+C623,Yash Das,Analyst,Business analytics,2,10.1,12.6,Delhi NCR,no,60,Banking,SQL; Python; Dashboarding; Excel,8
+C624,Farhan Fernandes,Analyst,Business analytics,4,16.8,21.3,Bengaluru,yes,30,E-commerce,SQL; Python; Dashboarding; Excel; A/B testing,7
+C625,Priya Kamath,Analyst,Business analytics,3,13.4,17.3,Delhi NCR,yes,60,Banking,SQL; Python; Dashboarding; A/B testing,42
+C626,Mihir Pai,Product Analyst,Product analytics,1,7.8,9.8,Bengaluru,yes,90,SaaS,SQL; Power BI,4
+C627,Aditi Joshi,Operations Analyst,Data & reporting,2,10.4,12.9,Delhi NCR,no,60,Lending,Excel,53
+C628,Sameer Pai,Consulting Analyst,Strategy & consulting,4,21.1,28.4,Hyderabad,yes,60,Consulting,Excel; Problem solving,51
+C629,Jai Agarwal,Business Finance Associate,Finance,4,13.8,16.9,Mumbai,no,90,Banking,Excel; Power BI,35
+C630,Tanvi Das F.,Finance Analyst,Finance,3,13.4,18.8,Pune,no,30,SaaS,Excel; Financial modelling; Budgeting; Power BI,24
+C631,Vaibhav Gupta,FP&A Analyst,Finance,4,13.4,18.6,Bengaluru,no,60,Banking,Excel; Financial modelling; Budgeting; SQL,14
+C632,Sneha Pillai,FP&A Analyst,Finance,3,10.7,15,Pune,yes,90,E-commerce,Excel; Power BI,50
+C633,Nisha Singh,Analytics Manager,Analytics leadership,11,37.1,46.1,Pune,no,30,Banking,SQL; Dashboarding; Team leadership; Stakeholder management,0
+C634,Naina Jain,Product Analyst,Product analytics,5,15.8,19.4,Mumbai,no,60,Fintech,Excel; Python; Power BI,38
+C635,Isha Srinivasan,Junior Data Scientist,Product analytics,7,19,23.1,Bengaluru,yes,90,SaaS,SQL; Excel; Python,30
+C636,Priya Shetty,Analyst,Business analytics,1,9.8,12,Bengaluru,no,90,Lending,SQL; Excel,11
+C637,Harsh Gupta,Business Analyst,Strategy & consulting,5,18.1,23.3,Bengaluru,no,30,Consulting,Excel; SQL,35
+C638,Nisha Desai,Operations Analyst,Data & reporting,5,12.2,17.1,Bengaluru,yes,90,Lending,SQL; Excel; Python,13
+C639,Dev Nair,Senior Analyst,Business analytics,3,13.1,16.2,Bengaluru,yes,90,NBFC,SQL; Python; Dashboarding; Excel; A/B testing,5
+C640,Pooja Kamath,Junior Data Scientist,Product analytics,0,7.6,9.2,Bengaluru,yes,60,E-commerce,SQL; Excel,6
+C641,Vaibhav Nair,Business Finance Associate,Finance,6,17.9,24.7,Hyderabad,yes,60,Banking,Excel; Budgeting; Power BI,19
+C642,Priya Shah,MIS Analyst,Data & reporting,3,11,13.7,Delhi NCR,no,60,Fintech,SQL; Excel; Python,9
+C643,Sana Pai,Senior Analyst,Business analytics,1,9.2,12,Bengaluru,no,30,Banking,SQL; Python; Excel,23
+C644,Sana Shetty,Strategy Associate,Strategy & consulting,0,9.1,12.1,Bengaluru,yes,90,Consulting,Excel; Problem solving; Consulting; Financial modelling,54
+C645,Nisha Saxena E.,Strategy Associate,Strategy & consulting,3,14.7,19.9,Delhi NCR,no,30,SaaS,Excel; Problem solving; Power BI,17
+C646,Chirag Mishra,Analyst,Business analytics,1,9.9,12.1,Bengaluru,yes,90,NBFC,SQL; Python; Excel; Power BI,6
+C647,Farhan Mehta,Analyst,Business analytics,1,9.6,11.7,Bengaluru,yes,90,Lending,SQL; Excel,21
+C648,Bhavya Jain,Finance Analyst,Finance,5,14.1,18.4,Mumbai,no,30,E-commerce,Excel; Financial modelling; Budgeting; Power BI,7
+C649,Neel Hegde,Business Finance Associate,Finance,6,19,23.1,Hyderabad,yes,30,Fintech,Excel,27
+C650,Zoya Pai,Consulting Analyst,Strategy & consulting,5,24,29.9,Pune,no,30,Fintech,Excel; Problem solving; Consulting,3
+C651,Uday Reddy,Reporting Analyst,Product analytics,7,20.4,25,Mumbai,yes,90,E-commerce,SQL; Excel; Power BI,18
+C652,Rahul Nair,Consulting Analyst,Strategy & consulting,0,9.6,12.2,Mumbai,no,60,Consulting,Excel; SQL; Financial modelling; Power BI,46
+C653,Ananya Singh,Finance Analyst,Finance,4,13.3,16.4,Delhi NCR,yes,90,Fintech,Excel; Financial modelling; Power BI; SQL,2
+C654,Aditi Srinivasan,Operations Analyst,Data & reporting,0,6.7,8.9,Delhi NCR,no,90,NBFC,Excel; Statistics,0
+C655,Varun Rao,FP&A Analyst,Finance,7,16.9,22,Pune,no,90,SaaS,Excel; Financial modelling,44
+C656,Tanvi Singh,Analyst,Business analytics,2,11.7,15.9,Bengaluru,no,30,Banking,SQL; Python; Excel; Power BI; A/B testing,24
+C657,Zoya Iyer,Business Analyst,Business analytics,5,17,20.7,Bengaluru,yes,60,Banking,SQL; Python; Excel,27
+C658,Chirag Hegde,Junior Data Scientist,Product analytics,5,14.3,17.3,Bengaluru,no,90,Fintech,SQL; Excel; Python; Power BI,19
+C659,Manav Agarwal,Senior Analyst,Business analytics,3,13,16,Delhi NCR,no,60,Lending,SQL; Python; Excel; Power BI,57
+C660,Jai Bhat,Head of Analytics,Analytics leadership,14,43.6,54,Delhi NCR,yes,30,Banking,SQL; Team leadership,0
+C661,Tarun Chopra,"Senior Manager, Analytics",Analytics leadership,10,35.6,48.4,Pune,no,60,Lending,SQL; Dashboarding; Team leadership,41
+C662,Siddharth Chopra,Operations Analyst,Data & reporting,5,14.7,19.4,Bengaluru,no,60,Banking,SQL; Excel,24
+C663,Vidya Das,Junior Data Scientist,Product analytics,2,9.1,11.4,Bengaluru,no,90,SaaS,SQL; Excel; Python; Power BI,22
+C664,Meera Desai,Data Analyst,Data & reporting,2,7.9,11,Bengaluru,yes,60,NBFC,Excel; Statistics,22
+C665,Krish Mishra,Business Analyst,Strategy & consulting,3,15.5,20.4,Bengaluru,yes,60,Consulting,Excel; SQL; Financial modelling,38
+C666,Varun Desai,Senior Analyst,Business analytics,6,17.2,23.9,Bengaluru,no,60,Lending,Dashboarding; Excel,56
+C667,Pooja Agarwal,Business Analyst,Strategy & consulting,1,11,13.8,Mumbai,no,90,Consulting,Excel; SQL; Consulting,40
+C668,Meera Khan,Analyst,Business analytics,4,14.9,20.8,Bengaluru,yes,30,Lending,SQL; Python; Dashboarding; Excel; A/B testing,45
+C669,Ananya Bhat,Product Analyst,Product analytics,0,7.2,9.7,Bengaluru,no,60,SaaS,SQL; Excel; Power BI,35
+C670,Pooja Nair,Business Analyst,Business analytics,5,15.4,19.4,Mumbai,yes,60,Lending,SQL; Dashboarding; Excel,54
+C671,Zoya Das,Finance Analyst,Finance,1,8.5,11.5,Bengaluru,no,30,Fintech,Excel; Financial modelling; SQL,52
+C672,Rahul Das,Operations Analyst,Data & reporting,2,10.4,14.4,Mumbai,no,30,Banking,SQL; Excel; Statistics,9
+C673,Shreya Rao,FP&A Analyst,Finance,2,11,14.6,Bengaluru,no,30,Fintech,Excel; Financial modelling; Budgeting; Power BI; SQL,52
+C674,Sameer Bhat,"Senior Manager, Analytics",Analytics leadership,12,34.9,48.4,Bengaluru,no,90,Banking,SQL; Dashboarding; Unicorn experience,47
+C675,Pranav Chopra,Business Analyst,Business analytics,4,13.7,18.6,Delhi NCR,yes,60,NBFC,SQL; Python; Dashboarding; Excel; A/B testing,14
+C676,Farhan Kulkarni,Reporting Analyst,Product analytics,3,12,16.7,Mumbai,no,60,Banking,SQL; Excel; Python,6
+C677,Mihir Iyer,Consulting Analyst,Strategy & consulting,4,18.8,24.9,Mumbai,yes,30,Lending,Excel; SQL; Problem solving,49
+C678,Lakshmi Nair,Junior Data Scientist,Product analytics,5,15.9,21.4,Bengaluru,yes,30,E-commerce,SQL; Python,6
+C679,Lakshmi Kulkarni,Business Analyst,Strategy & consulting,3,15.8,19.7,Mumbai,no,60,SaaS,Excel; SQL; Problem solving; Financial modelling,35
+C680,Divya Saxena,Strategy Associate,Strategy & consulting,4,20,24.1,Bengaluru,no,90,E-commerce,Excel,40
+C681,Sahil Fernandes,Data Analyst,Data & reporting,0,7.2,9.6,Mumbai,no,30,NBFC,SQL; Excel; Python,2
+C682,Naina Pai,Business Analyst,Strategy & consulting,5,20.7,26,Bengaluru,no,30,Consulting,Problem solving; Consulting,12
+C683,Tarun Jain E.,Finance Analyst,Finance,5,13.9,18,Bengaluru,no,60,SaaS,Excel; Budgeting; Power BI; SQL,16
+C684,Rohan Agarwal,Analyst,Business analytics,3,13.3,16.7,Bengaluru,no,90,Banking,SQL; Python; Dashboarding; Excel,17
+C685,Aarav Menon,Data Analyst,Data & reporting,0,7.3,10.2,Bengaluru,no,90,Fintech,SQL; Excel,19
+C686,Vidya Rao,Business Analyst,Strategy & consulting,4,16.9,21.4,Pune,yes,90,Fintech,Excel; SQL; Consulting; Financial modelling; Power BI,30
+C687,Yash Menon,Analyst,Business analytics,7,19.1,26,Mumbai,yes,30,NBFC,SQL; Python; Excel,42
+C688,Shreya Khan,Operations Analyst,Data & reporting,1,7.7,10,Mumbai,no,90,E-commerce,SQL; Excel,12
+C689,Krish Kapoor,Analyst,Business analytics,4,17.9,22.3,Bengaluru,yes,90,Lending,Python; Excel; Power BI,46
+C690,Pooja Pai,Finance Analyst,Finance,4,14.4,19.6,Hyderabad,no,90,SaaS,Excel; Financial modelling; Budgeting; Power BI,55
+C691,Dev Shetty E.,Business Analyst,Business analytics,2,11.8,14.2,Mumbai,yes,90,Banking,SQL; Excel,58
+C692,Ananya Hegde,Product Analyst,Product analytics,2,10.3,14.1,Bengaluru,no,30,Banking,SQL; Excel; Python; Power BI,39
+C693,Tanvi Das G.,Business Analyst,Strategy & consulting,1,10.9,13.9,Bengaluru,no,30,Fintech,Excel; SQL; Problem solving,39
+C694,Harsh Jain E.,Consulting Analyst,Strategy & consulting,5,19,24.4,Mumbai,no,30,SaaS,Excel; SQL; Problem solving,39
+C695,Krish Pai,Finance Analyst,Finance,4,15.2,20.4,Mumbai,yes,30,Lending,Excel; Financial modelling; Budgeting; Power BI,56
+C696,Avni Agarwal,Business Analyst,Business analytics,1,10.2,12.6,Bengaluru,no,60,Banking,SQL; Python; Excel,25
+C697,Mihir Khan,Business Analyst,Strategy & consulting,4,18.9,25.5,Mumbai,no,30,Fintech,Excel; SQL; Problem solving; Consulting; Financial modelling; Power BI,30
+C698,Shreya Iyer,Business Analyst,Business analytics,3,12.3,15.4,Bengaluru,yes,90,NBFC,SQL; Excel,26
+C699,Gauri Kulkarni,MIS Analyst,Data & reporting,2,8.9,12.4,Bengaluru,no,90,Fintech,SQL; Excel; Statistics,42
+C700,Jai Jain,FP&A Analyst,Finance,2,11.2,15.5,Pune,no,30,Banking,Excel; Financial modelling; Budgeting,38
+C701,Divya Bhat,MIS Analyst,Data & reporting,3,11.5,15.6,Delhi NCR,no,60,Banking,Excel; Statistics,33
+C702,Tanvi Hegde,Consulting Analyst,Strategy & consulting,4,16.8,21.1,Bengaluru,no,90,SaaS,Excel; SQL; Problem solving; Financial modelling; Power BI,41
+C703,Neel Thomas,Strategy Associate,Strategy & consulting,3,17.3,23.9,Delhi NCR,no,90,E-commerce,Excel; SQL; Problem solving,30
+C704,Kavya Gupta,Junior Data Scientist,Product analytics,7,16.2,20.2,Delhi NCR,no,90,Fintech,SQL; Excel; Python; Power BI,48
+C705,Saanvi Pillai,Business Analyst,Business analytics,5,18.1,22.4,Delhi NCR,yes,90,Banking,SQL; Python; Dashboarding; Excel; Power BI,41
+C706,Rahul Patel,Junior Data Scientist,Product analytics,0,6.5,7.8,Mumbai,yes,60,SaaS,Excel; Python; Power BI,39
+C707,Riya Patel,Business Analyst,Business analytics,4,15.5,21.2,Bengaluru,no,30,E-commerce,SQL; Python; Excel,8
+C708,Saanvi Kamath,Consulting Analyst,Strategy & consulting,0,10.3,12.6,Delhi NCR,no,60,SaaS,Excel; Problem solving; Consulting; Financial modelling,21
+C709,Omkar Srinivasan,Senior Analyst,Business analytics,5,18.4,25.4,Bengaluru,yes,90,Lending,Python; Dashboarding; Excel; A/B testing,14
+C710,Nikhil Kamath,Business Analyst,Business analytics,4,16.5,20.1,Delhi NCR,yes,60,NBFC,Python; Dashboarding; Power BI,30
+C711,Gauri Iyer,Analyst,Business analytics,3,14.7,18.6,Bengaluru,yes,60,Lending,SQL; Python; Dashboarding; A/B testing,30
+C712,Riya Iyer,Analyst,Business analytics,3,15.1,18.9,Bengaluru,no,30,NBFC,SQL; Dashboarding; Excel; Power BI,14
+C713,Bhavya Patel,Business Analyst,Business analytics,7,24.3,30.6,Bengaluru,yes,90,Lending,Python; Excel,19
+C714,Rahul Reddy,Product Analyst,Product analytics,1,8.9,11.9,Mumbai,no,90,Fintech,SQL; Excel; Power BI,18
+C715,Nikhil Mishra,Finance Analyst,Finance,1,8,10.5,Bengaluru,no,60,E-commerce,Excel; Budgeting; Power BI,43
+C716,Saanvi Patel,Business Finance Associate,Finance,5,14.9,18.4,Bengaluru,no,90,Fintech,Excel; Budgeting; Power BI; SQL,57
+C717,Pooja Menon E.,Consulting Analyst,Strategy & consulting,1,11,14,Bengaluru,yes,90,Fintech,Excel; SQL; Financial modelling; Power BI,55
+C718,Nisha Kulkarni,FP&A Analyst,Finance,1,7.9,10.8,Bengaluru,no,90,SaaS,Excel; Financial modelling; Budgeting; Power BI; SQL,11
+C719,Krish Singh,Operations Analyst,Data & reporting,2,8,10.6,Bengaluru,no,90,Fintech,Excel,34
+C720,Ishaan Mishra,Business Finance Associate,Finance,8,16.8,21,Bengaluru,no,30,SaaS,Excel; Financial modelling,31
+C721,Riya Joshi,Business Analyst,Business analytics,3,11.8,16.2,Hyderabad,no,30,Banking,SQL; Python; Power BI,48
+C722,Lakshmi Kapoor,Analyst,Business analytics,2,10.8,13.5,Hyderabad,no,30,NBFC,SQL; Python; Excel; Power BI; A/B testing,0
+C723,Uday Rao,Product Analyst,Product analytics,4,12.5,15.4,Delhi NCR,yes,90,Fintech,SQL; Excel; Python; Power BI,36
+C724,Vidya Patel,MIS Analyst,Data & reporting,5,12.7,16.2,Bengaluru,yes,60,Fintech,SQL; Excel; Python; Statistics,56
+C725,Tanvi Chopra,Product Analyst,Product analytics,1,8.2,10.8,Bengaluru,yes,90,E-commerce,SQL; Excel,9
+C726,Avni Nair,Junior Data Scientist,Product analytics,1,9.8,13.1,Hyderabad,no,60,Banking,SQL; Power BI,46
+C727,Nisha Joshi,Finance Analyst,Finance,4,12.8,16.4,Pune,no,90,Lending,Excel; Budgeting,2
+C728,Kabir Menon,Business Finance Associate,Finance,2,9.5,12.3,Pune,yes,60,SaaS,Excel,58
+C729,Riya Hegde,Data Analyst,Data & reporting,6,16.3,20.9,Mumbai,yes,60,NBFC,SQL; Excel,16
+C730,Neel Bhat,Senior Analyst,Business analytics,4,15.3,21.1,Delhi NCR,no,90,E-commerce,SQL; Excel; Power BI,11
+C731,Chirag Jain,Analyst,Business analytics,4,15,18.2,Hyderabad,no,60,Lending,SQL; Python; A/B testing,40
+C732,Varun Patel,Consulting Analyst,Strategy & consulting,1,11,13.6,Mumbai,yes,30,Consulting,Excel; Consulting; Financial modelling,5
+C733,Naina Mehta,Business Analyst,Business analytics,4,17.8,22.5,Delhi NCR,yes,30,Banking,SQL; Dashboarding; Excel; Power BI,32
+C734,Isha Kapoor,Data Analyst,Data & reporting,5,11.8,14.4,Bengaluru,yes,90,NBFC,SQL; Excel,28
+C735,Tanvi Desai,Business Analyst,Business analytics,3,13.7,19,Bengaluru,yes,90,Lending,SQL; Python; Excel,24
+C736,Lakshmi Agarwal,Reporting Analyst,Product analytics,0,6.9,8.5,Mumbai,yes,90,E-commerce,SQL; Excel; Python,47
+C737,Aarav Agarwal,Consulting Analyst,Strategy & consulting,0,10.2,13.5,Mumbai,no,90,Consulting,Excel; SQL; Problem solving,28
+C738,Pooja Kapoor,Analytics Manager,Analytics leadership,6,22.5,29.5,Mumbai,no,90,NBFC,SQL; Dashboarding; Team leadership; Python; Unicorn experience,42
+C739,Nisha Saxena F.,Finance Analyst,Finance,4,13.7,18.9,Bengaluru,no,60,SaaS,Excel; Financial modelling; Budgeting; SQL,15
+C740,Yash Shah,Business Analyst,Business analytics,1,8.6,11.6,Bengaluru,no,90,Banking,SQL; Excel,28
+C741,Kabir Kulkarni,Analyst,Business analytics,2,13.1,15.8,Mumbai,no,90,Banking,SQL; Dashboarding; Excel,34
+C742,Shreya Joshi,Business Analyst,Business analytics,7,23.2,31.7,Mumbai,no,90,Banking,SQL; Excel,13
+C743,Nikhil Das,Finance Analyst,Finance,3,10.9,13.9,Bengaluru,no,60,Banking,Financial modelling; Budgeting,46
+C744,Pranav Saxena,Analytics Manager,Analytics leadership,13,35,44.3,Pune,no,90,Banking,SQL; Dashboarding; Team leadership; Stakeholder management,36
+C745,Sahil Desai,Product Analyst,Product analytics,3,11.7,15.9,Mumbai,yes,90,E-commerce,Power BI,8
+C746,Riya Jain,Senior Analyst,Business analytics,5,19.3,24.1,Delhi NCR,yes,90,Banking,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,13
+C747,Priya Bhat,Analytics Manager,Analytics leadership,12,36.3,44.7,Bengaluru,no,90,NBFC,SQL; Dashboarding; Team leadership; Stakeholder management; Unicorn experience,3
+C748,Gauri Singh,Data Analyst,Data & reporting,6,16.4,19.7,Pune,no,90,Lending,SQL; Excel; Python,51
+C749,Sameer Agarwal,Finance Analyst,Finance,2,11.4,15.5,Bengaluru,no,90,Fintech,Excel; Financial modelling; Budgeting,25
+C750,Manav Jain,Consulting Analyst,Strategy & consulting,2,13.4,17.7,Mumbai,no,30,Consulting,Excel,55
+C751,Chirag Khan,Senior Analyst,Business analytics,1,10.7,14.8,Pune,yes,60,NBFC,SQL; Excel; Power BI,54
+C752,Manav Fernandes,FP&A Analyst,Finance,5,15.5,19.4,Hyderabad,no,30,Fintech,Excel; Financial modelling; Budgeting,50
+C753,Naina Bhat,FP&A Analyst,Finance,3,10.8,14.1,Bengaluru,yes,30,Fintech,Excel; Financial modelling; Budgeting; SQL,10
+C754,Gauri Pai,MIS Analyst,Data & reporting,5,14.1,19.2,Mumbai,yes,30,E-commerce,SQL; Excel,19
+C755,Priya Singh,Analyst,Business analytics,2,11.2,15.3,Mumbai,no,30,Lending,SQL; Python; Dashboarding,8
+C756,Bhavya Joshi,Business Analyst,Strategy & consulting,4,19.3,26.5,Pune,no,60,Consulting,Excel; SQL; Problem solving; Consulting; Financial modelling,51
+C757,Saanvi Das,Senior Analyst,Business analytics,1,11.2,15,Hyderabad,yes,60,NBFC,Dashboarding; Excel; A/B testing,25
+C758,Kavya Mehta,Business Analyst,Strategy & consulting,5,20.9,27.2,Mumbai,yes,30,SaaS,Excel; Problem solving; Financial modelling; Power BI,22
+C759,Mihir Agarwal,Business Analyst,Business analytics,6,18.7,24.6,Pune,no,90,Lending,Python; Excel,17
+C760,Meera Hegde,Analyst,Business analytics,1,9.3,12.2,Bengaluru,no,90,NBFC,Power BI,31
+C761,Farhan Agarwal,Analyst,Business analytics,2,12.9,17.2,Delhi NCR,yes,90,Lending,SQL; Python; Power BI,44
+C762,Varun Srinivasan E.,Operations Analyst,Data & reporting,2,8.2,11.3,Bengaluru,yes,60,Fintech,SQL; Excel; Python,30
+C763,Jai Thomas,Business Analyst,Business analytics,1,10.4,13.8,Bengaluru,no,30,Banking,SQL; Excel; Power BI,9
+C764,Riya Sharma E.,Business Analyst,Business analytics,1,10.5,14.5,Mumbai,no,30,Lending,SQL; Python; Dashboarding; Excel; Power BI,18
+C765,Sana Nair,Head of Analytics,Analytics leadership,10,32.8,43.7,Hyderabad,no,90,Banking,SQL; Dashboarding; Team leadership,2
+C766,Uday Kamath,Senior Analyst,Business analytics,3,13.4,16.5,Bengaluru,no,30,Banking,SQL; Python; Excel; A/B testing,22
+C767,Lakshmi Bhat,Senior Analyst,Business analytics,2,12.8,16.7,Bengaluru,no,60,NBFC,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,18
+C768,Pranav Varma,Product Analyst,Product analytics,0,6,8.1,Bengaluru,no,60,SaaS,SQL; Excel; Python; Power BI,10
+C769,Deepa Pillai,Senior Analyst,Business analytics,1,9.4,12.8,Bengaluru,yes,60,NBFC,SQL; Python; Dashboarding; Excel; Power BI,0
+C770,Arjun Pillai,Operations Analyst,Data & reporting,0,6.7,8.9,Pune,yes,30,NBFC,SQL; Excel; Python; Statistics,35
+C771,Sana Iyer,Product Analyst,Product analytics,5,15.2,20.1,Bengaluru,yes,90,Fintech,SQL; Excel,17
+C772,Mihir Rao,Head of Analytics,Analytics leadership,7,28.2,34.1,Hyderabad,no,30,Banking,SQL; Dashboarding; Team leadership,9
+C773,Aditi Pillai,Head of Analytics,Analytics leadership,6,20.8,28.4,Bengaluru,yes,60,NBFC,SQL; Team leadership,40
+C774,Nisha Chopra,Business Analyst,Business analytics,3,13.8,18.6,Bengaluru,yes,30,NBFC,SQL; Excel; Power BI,26
+C775,Sahil Nair,MIS Analyst,Data & reporting,4,11.1,14.5,Bengaluru,no,90,NBFC,SQL; Excel; Python; Statistics,36
+C776,Sahil Das,Product Analyst,Product analytics,0,6.9,9.6,Hyderabad,yes,90,Fintech,SQL; Excel,29
+C777,Shreya Varma,Strategy Associate,Strategy & consulting,3,16.8,21.8,Mumbai,no,60,Consulting,Excel; SQL; Problem solving; Consulting; Power BI,19
+C778,Harsh Khan,Strategy Associate,Strategy & consulting,2,15,21,Mumbai,yes,60,Fintech,Excel; Problem solving; Consulting; Power BI,20
+C779,Meera Iyer,Strategy Associate,Strategy & consulting,2,14.2,19.7,Hyderabad,no,90,Consulting,Excel; SQL; Problem solving; Financial modelling,38
+C780,Gauri Shah,Strategy Associate,Strategy & consulting,3,14.4,17.7,Bengaluru,yes,30,Consulting,Excel; Problem solving; Consulting; Financial modelling,53
+C781,Kabir Bhat,Head of Analytics,Analytics leadership,12,36.5,45.3,Bengaluru,no,60,Banking,Dashboarding,43
+C782,Saanvi Nair,Business Analyst,Strategy & consulting,1,10.5,13.3,Bengaluru,yes,90,Consulting,Excel; Problem solving; Consulting; Financial modelling,11
+C783,Bhavya Desai,Senior Analyst,Business analytics,7,22.8,28,Delhi NCR,no,90,Lending,SQL; Python; Excel; Power BI; A/B testing,45
+C784,Isha Menon,FP&A Analyst,Finance,5,16.7,20.1,Delhi NCR,no,60,NBFC,Excel; Financial modelling,23
+C785,Rahul Kapoor,Data Analyst,Data & reporting,5,11.5,15,Bengaluru,yes,60,Banking,Statistics,45
+C786,Yash Saxena,Business Analyst,Strategy & consulting,0,11,13.6,Mumbai,yes,30,Lending,Excel; SQL,17
+C787,Zoya Thomas,Junior Data Scientist,Product analytics,7,16.3,20.9,Mumbai,no,90,Banking,SQL; Excel; Python,11
+C788,Uday Gupta,Consulting Analyst,Strategy & consulting,4,21.2,26.9,Mumbai,yes,90,Consulting,Excel; Problem solving; Consulting,26
+C789,Rohan Desai,Senior Analyst,Business analytics,3,12.2,16.4,Pune,yes,90,Lending,SQL; Python; Excel,19
+C790,Riya Nair,Reporting Analyst,Product analytics,0,6.4,8.5,Hyderabad,no,60,E-commerce,SQL; Excel; Python; Power BI,31
+C791,Ananya Menon,Business Analyst,Business analytics,2,13.3,16.7,Bengaluru,yes,30,NBFC,SQL; Python; Dashboarding,41
+C792,Yash Bhat,Business Analyst,Business analytics,1,10.6,13.6,Bengaluru,no,60,NBFC,SQL; Python; Excel,50
+C793,Omkar Joshi,Data Analyst,Data & reporting,2,10.3,12.7,Delhi NCR,yes,60,Fintech,SQL; Excel,49
+C794,Omkar Varma,Reporting Analyst,Product analytics,5,13.2,17,Mumbai,yes,60,Fintech,SQL; Python,43
+C795,Sana Thomas,MIS Analyst,Data & reporting,1,7.1,9.8,Bengaluru,no,30,Banking,SQL; Excel; Python; Statistics,59
+C796,Rahul Desai,Product Analyst,Product analytics,4,12.3,16.9,Bengaluru,no,60,Banking,Excel; Python,28
+C797,Farhan Pillai,Operations Analyst,Data & reporting,0,7,9.6,Bengaluru,no,30,Lending,Excel; Python,14
+C798,Kavya Shah,Senior Analyst,Business analytics,2,11.8,15.5,Hyderabad,no,90,Banking,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,8
+C799,Deepa Rao,Operations Analyst,Data & reporting,4,12.9,16.8,Bengaluru,yes,90,Banking,Excel; Python; Statistics,56
+C800,Gauri Das,Senior Analyst,Business analytics,2,12.6,15.5,Pune,yes,90,NBFC,SQL; Dashboarding; Excel,56
+C801,Aditi Rao,MIS Analyst,Data & reporting,2,9.9,13.3,Mumbai,no,30,Banking,Excel,29
+C802,Harsh Bhat,Finance Analyst,Finance,8,18.7,23.8,Hyderabad,no,30,NBFC,Financial modelling; Power BI; SQL,17
+C803,Zoya Khan E.,Finance Analyst,Finance,7,19.1,24.1,Bengaluru,no,90,E-commerce,Excel; Budgeting; SQL,46
+C804,Chirag Menon,Senior Analyst,Business analytics,6,21,27.7,Mumbai,yes,30,Banking,SQL; Python; A/B testing,37
+C805,Rahul Gupta,Business Analyst,Strategy & consulting,4,19.9,27.6,Bengaluru,no,60,Consulting,Excel; SQL; Problem solving,42
+C806,Sameer Shetty,Operations Analyst,Data & reporting,2,9.9,13.3,Hyderabad,no,90,Lending,SQL; Excel; Statistics,15
+C807,Priya Thomas,Consulting Analyst,Strategy & consulting,0,10.1,12.6,Bengaluru,no,90,Consulting,Excel; SQL; Problem solving; Financial modelling,3
+C808,Kavya Rao,Analyst,Business analytics,6,21.1,26.4,Bengaluru,no,60,Lending,SQL; Python; Dashboarding; Excel,13
+C809,Jai Srinivasan,Strategy Associate,Strategy & consulting,0,10.3,14.2,Delhi NCR,yes,30,Consulting,Excel; SQL; Problem solving; Consulting,53
+C810,Ananya Kamath,Senior Analyst,Business analytics,5,19.7,27.3,Hyderabad,yes,30,Banking,SQL; Python; Dashboarding,55
+C811,Sana Hegde,Senior Analyst,Business analytics,2,11.7,14.6,Bengaluru,no,60,Lending,SQL; Python; Dashboarding; Excel,59
+C812,Akash Iyer,Reporting Analyst,Product analytics,2,9.3,11.4,Mumbai,no,30,SaaS,SQL; Excel; Python; Power BI,3
+C813,Nisha Gupta,Business Finance Associate,Finance,7,18.5,25.2,Bengaluru,no,30,E-commerce,Excel; Budgeting; Power BI,26
+C814,Jai Patel,Reporting Analyst,Product analytics,1,7.5,9.9,Bengaluru,no,90,SaaS,SQL; Excel,44
+C815,Tarun Pai,Analytics Manager,Analytics leadership,9,30.3,36.9,Hyderabad,no,90,Banking,SQL; Dashboarding; Team leadership; Stakeholder management; Unicorn experience,5
+C816,Tanvi Kamath,Business Analyst,Business analytics,4,17.8,24.6,Delhi NCR,no,60,Banking,Python; Dashboarding; Excel,34
+C817,Kabir Kamath E.,Reporting Analyst,Product analytics,5,15.3,21.1,Mumbai,no,90,SaaS,SQL; Excel,6
+C818,Varun Jain,Business Finance Associate,Finance,2,9.1,11.5,Delhi NCR,no,90,Banking,Excel; Financial modelling; Budgeting,18
+C819,Avni Sharma,Product Analyst,Product analytics,4,14.4,17.7,Delhi NCR,yes,60,Banking,SQL; Excel,5
+C820,Tarun Varma,MIS Analyst,Data & reporting,4,10.5,12.8,Bengaluru,no,90,Lending,SQL,2
+C821,Shreya Bhat,"Senior Manager, Analytics",Analytics leadership,5,23.4,32.7,Mumbai,no,90,NBFC,Python,48
+C822,Nikhil Menon,Business Analyst,Strategy & consulting,4,19.2,24.7,Bengaluru,no,60,E-commerce,SQL,38
+C823,Uday Shetty,Data Analyst,Data & reporting,5,14.1,18.4,Pune,yes,60,NBFC,SQL; Excel; Python; Statistics,15
+C824,Priya Das,Business Analyst,Strategy & consulting,1,10.5,12.8,Pune,no,90,E-commerce,Excel; Problem solving; Consulting; Power BI,58
+C825,Naina Thomas,Senior Analyst,Business analytics,4,17.3,23.5,Mumbai,yes,90,Fintech,Python; Excel; A/B testing,22
+C826,Krish Bhat E.,Strategy Associate,Strategy & consulting,0,10.8,14.4,Delhi NCR,no,90,Consulting,Excel; Problem solving,39
+C827,Pooja Mehta E.,Senior Analyst,Business analytics,7,20.5,27.6,Pune,no,90,Lending,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,34
+C828,Farhan Joshi,Analytics Manager,Analytics leadership,7,26.8,33.5,Bengaluru,yes,60,Banking,SQL; Dashboarding; Team leadership; Stakeholder management,8
+C829,Tarun Singh,Analyst,Business analytics,7,23.9,32.2,Hyderabad,no,60,Lending,SQL; Python; Dashboarding; Excel; Power BI,26
+C830,Ishaan Singh,Business Finance Associate,Finance,8,21.9,27.9,Mumbai,no,90,Lending,Excel; Financial modelling; Budgeting; Power BI,2
+C831,Dev Iyer,Analytics Manager,Analytics leadership,13,36.5,46.7,Bengaluru,no,90,Banking,SQL; Team leadership,28
+C832,Harsh Singh,Data Analyst,Data & reporting,4,11.2,14.2,Bengaluru,yes,90,NBFC,SQL; Excel; Python; Statistics,28
+C833,Saanvi Kulkarni,MIS Analyst,Data & reporting,4,12.1,14.7,Delhi NCR,no,90,Banking,SQL; Excel; Python; Statistics,26
+C834,Deepa Menon,Strategy Associate,Strategy & consulting,0,8.6,11.4,Mumbai,yes,90,Consulting,Excel; SQL; Problem solving; Financial modelling,34
+C835,Chirag Reddy,Business Analyst,Business analytics,7,21.9,26.5,Mumbai,no,90,NBFC,SQL; Python; Dashboarding; Excel; Power BI,16
+C836,Mihir Sharma,Head of Analytics,Analytics leadership,14,41.3,51.7,Bengaluru,yes,60,NBFC,Dashboarding; Team leadership; Python,7
+C837,Vidya Varma,FP&A Analyst,Finance,2,11,13.3,Bengaluru,no,30,Lending,Excel; Budgeting; SQL,2
+C838,Arjun Chopra,Business Analyst,Business analytics,7,21.8,28.6,Bengaluru,yes,30,NBFC,SQL; Python; Dashboarding; Excel,29
+C839,Nikhil Gupta,Finance Analyst,Finance,5,16.4,22.1,Mumbai,yes,30,Lending,Excel; Budgeting,2
+C840,Divya Varma,Product Analyst,Product analytics,3,10.5,14.1,Bengaluru,no,60,E-commerce,SQL; Excel; Python; Power BI,3
+C841,Uday Varma,Consulting Analyst,Strategy & consulting,5,19.1,25.3,Mumbai,no,90,Consulting,Excel; Problem solving; Consulting; Financial modelling,43
+C842,Mihir Patel,Reporting Analyst,Product analytics,1,7.7,10.5,Mumbai,no,60,SaaS,SQL; Excel,17
+C843,Pranav Desai,Analyst,Business analytics,3,12.9,18,Bengaluru,no,30,Lending,SQL; Python; Dashboarding; Excel; A/B testing,8
+C844,Mihir Hegde E.,Strategy Associate,Strategy & consulting,3,18.6,23.2,Hyderabad,yes,90,E-commerce,Excel; SQL; Problem solving,57
+C845,Omkar Singh,Analytics Manager,Analytics leadership,11,37.7,46.3,Mumbai,no,60,Fintech,SQL; Dashboarding; Team leadership,56
+C846,Avni Kamath,Consulting Analyst,Strategy & consulting,3,16.9,21.5,Pune,no,90,Consulting,Excel; SQL; Consulting,1
+C847,Sneha Nair,Analyst,Business analytics,3,13.5,16.4,Mumbai,yes,60,Banking,SQL; Python; Dashboarding; Excel; Power BI,27
+C848,Sana Desai,Reporting Analyst,Product analytics,1,9.1,11.2,Delhi NCR,no,60,Banking,SQL; Excel; Power BI,43
+C849,Manav Kapoor,Reporting Analyst,Product analytics,2,11,14.6,Delhi NCR,no,90,E-commerce,SQL; Excel; Python,53
+C850,Dev Hegde,Finance Analyst,Finance,4,14,18.5,Pune,yes,90,Banking,Excel; Financial modelling; Budgeting; Power BI; SQL,46
+C851,Meera Pillai,Operations Analyst,Data & reporting,0,5.7,7.9,Delhi NCR,yes,60,E-commerce,Excel; Python; Statistics,2
+C852,Bhavya Das,Reporting Analyst,Product analytics,0,7.9,10.5,Delhi NCR,no,30,SaaS,SQL; Excel; Power BI,49
+C853,Deepa Chopra,MIS Analyst,Data & reporting,1,7.3,8.8,Bengaluru,yes,90,Lending,SQL; Excel,5
+C854,Sana Shah,Data Analyst,Data & reporting,1,6.9,9,Bengaluru,yes,60,NBFC,SQL; Excel; Statistics,47
+C855,Tanvi Gupta,Product Analyst,Product analytics,5,16.3,21.2,Hyderabad,yes,90,SaaS,SQL; Excel; Python; Power BI,37
+C856,Aarav Reddy,Business Finance Associate,Finance,8,18.6,24.1,Bengaluru,yes,60,NBFC,Excel; Financial modelling; Power BI,35
+C857,Dev Pillai,Head of Analytics,Analytics leadership,7,23.3,30.4,Bengaluru,no,60,Banking,Dashboarding; Python; Stakeholder management,46
+C858,Harsh Thomas,Analyst,Business analytics,4,16.3,20.6,Mumbai,no,90,Banking,SQL; Python; Excel,59
+C859,Lakshmi Shah,Senior Analyst,Business analytics,4,13.3,16.2,Bengaluru,no,90,Lending,SQL; Python; Dashboarding; Power BI,37
+C860,Kabir Nair,Analyst,Business analytics,1,10.4,14.1,Bengaluru,yes,90,Banking,SQL; Dashboarding; Excel; A/B testing,52
+C861,Deepa Mehta,Reporting Analyst,Product analytics,0,7.2,9.5,Bengaluru,no,90,SaaS,SQL; Excel; Python; Power BI,7
+C862,Uday Hegde,Finance Analyst,Finance,5,14.8,18.7,Pune,no,30,E-commerce,Excel; Power BI,3
+C863,Saanvi Reddy,Operations Analyst,Data & reporting,0,6.6,8.3,Bengaluru,yes,60,E-commerce,Excel,59
+C864,Arjun Desai,Strategy Associate,Strategy & consulting,5,21.9,28.2,Mumbai,no,90,Consulting,Excel; Problem solving; Consulting,9
+C865,Pooja Fernandes,Business Analyst,Business analytics,2,10.9,13.1,Delhi NCR,yes,90,NBFC,SQL; Python; Dashboarding; Excel; Power BI; A/B testing,42
+C866,Sameer Thomas,Operations Analyst,Data & reporting,1,8.1,10.8,Delhi NCR,yes,30,Lending,SQL; Excel; Python,5
+C867,Sneha Khan,Consulting Analyst,Strategy & consulting,2,16.4,22.8,Bengaluru,no,60,Fintech,Excel; SQL; Problem solving; Consulting; Financial modelling,20
+C868,Ishaan Srinivasan,Finance Analyst,Finance,6,18.4,23,Mumbai,no,60,SaaS,Excel; Financial modelling; Budgeting,57
+C869,Varun Das,Junior Data Scientist,Product analytics,2,10.4,12.5,Hyderabad,no,30,Banking,Excel; Python; Power BI,50
+C870,Mihir Shetty,Business Finance Associate,Finance,6,17.2,22.3,Delhi NCR,no,90,Fintech,Excel; Financial modelling; Budgeting; SQL,48
+C871,Sameer Sharma,Product Analyst,Product analytics,6,17.1,22.7,Delhi NCR,no,30,SaaS,SQL; Excel; Python; Power BI,40
+C872,Sneha Reddy,Head of Analytics,Analytics leadership,14,38.4,47.2,Delhi NCR,no,30,Lending,SQL; Dashboarding; Team leadership,56
+C873,Yash Shetty,FP&A Analyst,Finance,3,12.1,16.6,Delhi NCR,no,30,Lending,Excel; Budgeting,43
+C874,Shreya Shetty,Product Analyst,Product analytics,2,9.2,11.4,Bengaluru,no,60,SaaS,Excel,15
+C875,Pooja Shetty,Senior Analyst,Business analytics,4,14.9,20.8,Bengaluru,no,90,Fintech,SQL; Python; Dashboarding; Excel,51
+C876,Pranav Kapoor,Strategy Associate,Strategy & consulting,4,18.1,22.7,Pune,no,60,E-commerce,Excel; SQL; Consulting; Power BI,5
+C877,Bhavya Kapoor,Finance Analyst,Finance,6,18.9,25,Pune,no,30,SaaS,Excel; Financial modelling; Budgeting; SQL,39
+C878,Kavya Mishra,Analyst,Business analytics,2,12.8,17.4,Bengaluru,no,90,Lending,SQL; Python; Dashboarding; Excel; Power BI,5
+C879,Sahil Srinivasan,Finance Analyst,Finance,1,7.4,10.1,Bengaluru,no,90,E-commerce,Excel; Financial modelling; Budgeting; Power BI,7
+C880,Tanvi Kapoor,FP&A Analyst,Finance,2,9.3,11.2,Pune,yes,90,E-commerce,Excel; Budgeting; Power BI,20
+C881,Lakshmi Khan E.,Senior Analyst,Business analytics,4,15.5,18.6,Delhi NCR,yes,60,Banking,SQL; Python; A/B testing,34
+C882,Sana Menon,FP&A Analyst,Finance,4,14.8,18.7,Pune,yes,60,Lending,Excel; Financial modelling; Budgeting; Power BI; SQL,44
+C883,Naina Shah,Business Analyst,Business analytics,6,17.6,21.5,Bengaluru,yes,90,E-commerce,SQL; Dashboarding; Excel; Power BI; A/B testing,1
+C884,Sahil Singh,Consulting Analyst,Strategy & consulting,0,10.4,13.9,Bengaluru,no,60,E-commerce,Excel; Problem solving,35
+C885,Zoya Jain,Data Analyst,Data & reporting,4,12.8,15.4,Delhi NCR,no,90,E-commerce,SQL; Excel; Statistics,30
+C886,Sahil Varma,Analytics Manager,Analytics leadership,10,27.9,38.5,Mumbai,no,60,Lending,SQL; Dashboarding; Stakeholder management,26
+C887,Meera Srinivasan,MIS Analyst,Data & reporting,5,13.6,16.6,Hyderabad,no,90,E-commerce,SQL; Excel; Python,44
+C888,Siddharth Hegde,FP&A Analyst,Finance,2,10.5,14.1,Bengaluru,yes,60,Lending,Excel; Financial modelling; Power BI,9
+C889,Riya Das,Business Finance Associate,Finance,1,9.2,11.1,Bengaluru,yes,90,Fintech,Budgeting; Power BI,44
+C890,Gauri Kamath,Business Analyst,Strategy & consulting,3,18.7,25.3,Bengaluru,no,60,E-commerce,Excel; SQL; Problem solving; Consulting; Financial modelling,25
+C891,Deepa Agarwal,FP&A Analyst,Finance,4,13.3,16.7,Pune,no,60,SaaS,Excel; Financial modelling; Budgeting,48
+C892,Akash Shah,Consulting Analyst,Strategy & consulting,0,9.1,12.6,Mumbai,yes,30,Lending,Excel; Problem solving; Power BI,9
+C893,Mihir Menon,Product Analyst,Product analytics,1,7.6,9.7,Bengaluru,no,90,E-commerce,SQL; Python; Power BI,11
+C894,Aarav Jain,Reporting Analyst,Product analytics,4,14.8,20.7,Delhi NCR,yes,30,E-commerce,SQL; Excel; Power BI,31
+C895,Nisha Shetty,FP&A Analyst,Finance,1,8.6,11.8,Bengaluru,no,60,E-commerce,Excel; Budgeting; Power BI,40
+C896,Ananya Patel,MIS Analyst,Data & reporting,0,7.4,10,Mumbai,no,60,Banking,SQL; Excel,50
+C897,Naina Nair,Data Analyst,Data & reporting,3,11.7,14.7,Delhi NCR,no,90,NBFC,SQL; Excel; Python,15
+C898,Lakshmi Sharma,Strategy Associate,Strategy & consulting,0,8.7,11.1,Delhi NCR,no,90,Consulting,Excel; Problem solving; Consulting; Financial modelling,34
+C899,Sahil Hegde,Consulting Analyst,Strategy & consulting,1,10.6,14.4,Delhi NCR,no,60,Fintech,Excel; SQL; Power BI,59
+C900,Nikhil Srinivasan,FP&A Analyst,Finance,6,17,21,Delhi NCR,no,60,E-commerce,Excel; Financial modelling; Budgeting; Power BI,52

@@ -1,0 +1,321 @@
+role_id,candidate_id,stage,first_contacted,replied_on,reply_channel,awaiting_our_reply,next_step,next_step_due,sent_to_founder,interview_date,interview_confirmed,offer_date,offer_ctc_lpa,offer_question,accepted_on,join_date,last_contact,counteroffer_answer,founder_call_done,note
+R1,C767,founder no,2026-11-18,2026-11-18,Email,no,,,2026-11-21,,,,,,,,,,,Not enough fintech exposure
+R1,C865,not interested,2026-11-18,2026-11-19,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C254,accepted,2026-11-18,2026-11-19,Email,no,,,2026-11-22,2026-11-27,no,2026-11-30,16.3,,2026-12-02,2027-03-02,2026-12-11,Maybe,no,
+R1,C434,interviewing,2026-11-18,2026-11-18,Email,no,,,2026-11-21,2026-11-25,no,,,,,,,,,
+R1,C446,contacted,2026-11-19,,,no,,,,,,,,,,,,,,
+R1,C604,not interested,2026-11-19,2026-11-19,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C639,contacted,2026-11-19,,,no,,,,,,,,,,,,,,
+R1,C711,contacted,2026-11-20,,,no,,,,,,,,,,,,,,
+R1,C843,contacted,2026-11-20,,,no,,,,,,,,,,,,,,
+R1,C859,contacted,2026-11-20,,,no,,,,,,,,,,,,,,
+R1,C878,founder no,2026-11-21,2026-11-25,Call,no,,,2026-11-28,,,,,,,,,,,Not enough fintech exposure
+R1,C668,contacted,2026-11-21,,,no,,,,,,,,,,,,,,
+R1,C179,contacted,2026-11-21,,,no,,,,,,,,,,,,,,
+R1,C458,contacted,2026-11-22,,,no,,,,,,,,,,,,,,
+R1,C625,not interested,2026-11-22,2026-11-25,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R1,C675,not interested,2026-11-22,2026-11-24,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C847,not interested,2026-11-22,2026-11-23,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C061,not interested,2026-11-23,2026-11-24,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C013,not interested,2026-11-23,2026-11-23,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C076,contacted,2026-11-23,,,no,,,,,,,,,,,,,,
+R1,C100,screen fail,2026-11-24,2026-11-27,WhatsApp,no,,,,,,,,,,,,,,has every must-have skill
+R1,C124,contacted,2026-11-24,,,no,,,,,,,,,,,,,,
+R1,C183,contacted,2026-11-24,,,no,,,,,,,,,,,,,,
+R1,C219,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R1,C472,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R1,C497,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R1,C545,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R1,C588,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R1,C684,interviewing,2026-11-26,2026-11-26,Email,no,,,2026-11-29,2026-12-08,no,,,,,,,,,
+R1,C769,not interested,2026-11-27,2026-12-02,Call,no,,,,,,,,,,,,,,Location
+R1,C791,contacted,2026-11-27,,,no,,,,,,,,,,,,,,
+R1,C798,accepted,2026-11-27,2026-11-30,WhatsApp,no,,,2026-12-03,2026-12-10,no,2026-12-13,15.5,,2026-12-15,2027-03-15,2026-12-15,Yes,no,
+R1,C811,contacted,2026-11-27,,,no,,,,,,,,,,,,,,
+R1,C040,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R1,C519,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R1,C565,not interested,2026-11-28,2026-11-29,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C656,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R1,C060,founder no,2026-11-29,2026-12-01,WhatsApp,no,,,2026-12-04,,,,,,,,,,,Not enough fintech exposure
+R1,C186,not interested,2026-11-29,2026-12-04,Call,no,,,,,,,,,,,,,,Pay below expectation
+R1,C212,interviewing,2026-11-30,2026-12-04,Call,no,,,2026-12-07,2026-12-15,no,,,,,,,,,
+R1,C249,contacted,2026-11-30,,,no,,,,,,,,,,,,,,
+R1,C576,not interested,2026-11-30,2026-12-05,Call,no,,,,,,,,,,,,,,Happy where they are
+R1,C063,not interested,2026-12-01,2026-12-03,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R1,C142,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R1,C277,not interested,2026-12-01,2026-12-01,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C327,not interested,2026-12-02,2026-12-06,Call,no,,,,,,,,,,,,,,Happy where they are
+R1,C382,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R1,C460,not interested,2026-12-02,2026-12-04,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R1,C127,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R1,C232,interview booked,2026-12-03,2026-12-08,Call,no,,,2026-12-11,2026-12-17,no,,,,,,,,,
+R1,C351,not interested,2026-12-03,2026-12-03,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C355,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R1,C393,founder no,2026-12-04,2026-12-07,WhatsApp,no,,,2026-12-10,,,,,,,,,,,Too junior for the scope
+R1,C533,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R1,C692,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R1,C712,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R1,C766,screen fail,2026-12-05,2026-12-08,WhatsApp,no,,,,,,,,,,,,,,missing Dashboarding
+R1,C875,not interested,2026-12-05,2026-12-06,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C136,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R1,C321,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R1,C338,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R1,C624,interview booked,2026-12-06,2026-12-09,WhatsApp,no,,,2026-12-12,2026-12-17,yes,,,,,,,,,
+R1,C746,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R1,C619,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R1,C705,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R1,C005,not interested,2026-12-08,2026-12-12,Call,no,,,,,,,,,,,,,,Happy where they are
+R1,C058,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R1,C059,not interested,2026-12-08,2026-12-08,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C234,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R1,C270,not interested,2026-12-09,2026-12-11,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R1,C349,interview booked,2026-12-09,2026-12-12,WhatsApp,no,,,2026-12-15,2026-12-22,yes,,,,,,,,,
+R1,C373,screen fail,2026-12-10,2026-12-14,Call,no,,,,,,,,,,,,,,has every must-have skill
+R1,C402,screen fail,2026-12-10,2026-12-10,Email,no,,,,,,,,,,,,,,has every must-have skill
+R1,C425,replied,2026-12-10,2026-12-13,WhatsApp,yes,,,,,,,,,,,,,,
+R1,C468,not interested,2026-12-11,2026-12-11,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C500,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R1,C521,interview booked,2026-12-11,2026-12-12,Email,no,,,2026-12-15,2026-12-21,yes,,,,,,,,,
+R1,C623,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R1,C710,not interested,2026-12-12,2026-12-12,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C755,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R1,C761,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R1,C764,not interested,2026-12-13,2026-12-16,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C881,not interested,2026-12-13,2026-12-15,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C037,not interested,2026-12-13,2026-12-13,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R1,C087,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R1,C088,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R1,C106,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R1,C118,not interested,2026-12-15,2026-12-16,Email,no,,,,,,,,,,,,,,Happy where they are
+R1,C310,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R1,C341,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R2,C041,not interested,2026-12-01,2026-12-05,Call,no,,,,,,,,,,,,,,Not keen on a Series A
+R2,C117,interviewing,2026-12-01,2026-12-05,Call,no,,,2026-12-08,2026-12-12,no,,,,,,,,,
+R2,C747,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R2,C276,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R2,C498,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R2,C120,interviewing,2026-12-04,2026-12-08,Call,no,,,2026-12-11,2026-12-15,no,,,,,,,,,
+R2,C274,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R2,C352,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R2,C815,screen fail,2026-12-07,2026-12-11,Call,no,,,,,,,,,,,,,,has every must-have skill
+R2,C408,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R2,C530,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R2,C828,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R2,C738,founder no,2026-12-10,2026-12-11,Email,no,,,2026-12-14,,,,,,,,,,,Weak on SQL in the take-home
+R2,C062,not interested,2026-12-10,2026-12-13,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R2,C119,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R2,C255,not interested,2026-12-12,2026-12-12,Email,no,,,,,,,,,,,,,,Location
+R2,C365,founder no,2026-12-13,2026-12-16,WhatsApp,no,,,2026-12-16,,,,,,,,,,,Not enough fintech exposure
+R2,C838,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R2,C581,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R2,C202,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R3,C262,contacted,2026-11-20,,,no,,,,,,,,,,,,,,
+R3,C673,interviewing,2026-11-20,2026-11-23,WhatsApp,no,,,2026-11-26,2026-11-30,no,,,,,,,,,
+R3,C850,not interested,2026-11-20,2026-11-22,WhatsApp,no,,,,,,,,,,,,,,Location
+R3,C007,contacted,2026-11-21,,,no,,,,,,,,,,,,,,
+R3,C223,screen fail,2026-11-21,2026-11-22,Email,no,,,,,,,,,,,,,,has every must-have skill
+R3,C416,not interested,2026-11-21,2026-11-23,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R3,C718,not interested,2026-11-22,2026-11-24,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R3,C753,founder no,2026-11-22,2026-11-22,Email,no,,,2026-11-25,,,,,,,,,,,Weak on SQL in the take-home
+R3,C882,interviewing,2026-11-22,2026-11-25,WhatsApp,no,,,2026-11-28,2026-12-03,no,,,,,,,,,
+R3,C339,contacted,2026-11-23,,,no,,,,,,,,,,,,,,
+R3,C631,not interested,2026-11-23,2026-11-26,WhatsApp,no,,,,,,,,,,,,,,Location
+R3,C739,not interested,2026-11-24,2026-11-26,WhatsApp,no,,,,,,,,,,,,,,Location
+R3,C334,screen fail,2026-11-24,2026-11-29,Call,no,,,,,,,,,,,,,,has every must-have skill
+R3,C578,contacted,2026-11-24,,,no,,,,,,,,,,,,,,
+R3,C591,awaiting founder,2026-11-25,2026-11-25,Email,no,,,2026-12-11,,,,,,,,,,,
+R3,C602,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R3,C749,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R3,C001,not interested,2026-11-26,2026-11-26,Email,no,,,,,,,,,,,,,,Pay below expectation
+R3,C683,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R3,C044,contacted,2026-11-27,,,no,,,,,,,,,,,,,,
+R3,C140,screen fail,2026-11-27,2026-11-27,Email,no,,,,,,,,,,,,,,has every must-have skill
+R3,C203,not interested,2026-11-27,2026-11-28,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R3,C205,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R3,C716,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R3,C022,not interested,2026-11-28,2026-12-03,Call,no,,,,,,,,,,,,,,Not keen on a Series A
+R3,C082,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R3,C243,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R3,C306,not interested,2026-11-30,2026-11-30,Email,no,,,,,,,,,,,,,,Pay below expectation
+R3,C398,contacted,2026-11-30,,,no,,,,,,,,,,,,,,
+R3,C474,screen fail,2026-11-30,2026-11-30,Email,no,,,,,,,,,,,,,,has every must-have skill
+R3,C653,awaiting founder,2026-12-01,2026-12-01,Email,no,,,2026-12-11,,,,,,,,,,,
+R3,C695,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R3,C107,awaiting founder,2026-12-01,2026-12-02,Email,no,,,2026-12-11,,,,,,,,,,,
+R3,C146,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R3,C187,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R3,C192,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R3,C481,not interested,2026-12-03,2026-12-05,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R3,C630,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R3,C717,not interested,2026-12-04,2026-12-05,Email,no,,,,,,,,,,,,,,Happy where they are
+R3,C837,not interested,2026-12-04,2026-12-07,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R3,C888,screen fail,2026-12-04,2026-12-07,WhatsApp,no,,,,,,,,,,,,,,missing Budgeting
+R3,C218,awaiting founder,2026-12-05,2026-12-10,Call,no,,,2026-12-11,,,,,,,,,,,
+R3,C078,not interested,2026-12-05,2026-12-08,WhatsApp,no,,,,,,,,,,,,,,Location
+R3,C347,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R3,C465,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R3,C544,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R3,C690,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R3,C024,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R3,C105,awaiting founder,2026-12-07,2026-12-09,WhatsApp,no,,,2026-12-11,,,,,,,,,,,
+R3,C126,screen fail,2026-12-08,2026-12-09,Email,no,,,,,,,,,,,,,,has every must-have skill
+R3,C361,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R3,C388,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R3,C437,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R3,C445,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R3,C700,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R3,C702,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R3,C818,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R3,C879,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R3,C891,not interested,2026-12-11,2026-12-13,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R3,C086,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R3,C116,not interested,2026-12-12,2026-12-15,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R3,C131,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R3,C204,awaiting founder,2026-12-13,2026-12-13,Email,no,,,2026-12-11,,,,,,,,,,,
+R3,C308,not interested,2026-12-13,2026-12-16,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R3,C328,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R3,C356,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R3,C360,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R3,C367,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R3,C524,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R3,C671,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R4,C192,not interested,2026-11-16,2026-11-18,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R4,C261,not interested,2026-11-16,2026-11-19,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R4,C867,contacted,2026-11-16,,,no,,,,,,,,,,,,,,
+R4,C439,founder no,2026-11-17,2026-11-19,WhatsApp,no,,,2026-11-22,,,,,,,,,,,"""Too much MIS reporting, not strategy"""
+R4,C048,not interested,2026-11-17,2026-11-21,Call,no,,,,,,,,,,,,,,Location
+R4,C246,contacted,2026-11-18,,,no,,,,,,,,,,,,,,
+R4,C383,contacted,2026-11-18,,,no,,,,,,,,,,,,,,
+R4,C453,founder no,2026-11-19,2026-11-24,Call,no,,,2026-11-27,,,,,,,,,,,"""Can't see them in front of investors"""
+R4,C693,contacted,2026-11-19,,,no,,,,,,,,,,,,,,
+R4,C807,founder no,2026-11-19,2026-11-22,WhatsApp,no,,,2026-11-25,,,,,,,,,,,"""Not consulting-grade"""
+R4,C442,contacted,2026-11-20,,,no,,,,,,,,,,,,,,
+R4,C780,not interested,2026-11-20,2026-11-20,Email,no,,,,,,,,,,,,,,Location
+R4,C782,not interested,2026-11-21,2026-11-21,Email,no,,,,,,,,,,,,,,Location
+R4,C137,screen fail,2026-11-21,2026-11-21,Email,no,,,,,,,,,,,,,,has every must-have skill
+R4,C436,contacted,2026-11-22,,,no,,,,,,,,,,,,,,
+R4,C809,screen fail,2026-11-22,2026-11-25,WhatsApp,no,,,,,,,,,,,,,,has every must-have skill
+R4,C834,screen fail,2026-11-22,2026-11-23,Email,no,,,,,,,,,,,,,,has every must-have skill
+R4,C114,not interested,2026-11-23,2026-11-26,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R4,C412,screen fail,2026-11-23,2026-11-27,Call,no,,,,,,,,,,,,,,has every must-have skill
+R4,C449,not interested,2026-11-24,2026-11-25,Email,no,,,,,,,,,,,,,,Location
+R4,C777,screen fail,2026-11-24,2026-11-27,WhatsApp,no,,,,,,,,,,,,,,has every must-have skill
+R4,C779,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R4,C262,not interested,2026-11-25,2026-11-25,Email,no,,,,,,,,,,,,,,Location
+R4,C548,not interested,2026-11-25,2026-11-26,Email,no,,,,,,,,,,,,,,Location
+R4,C558,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R4,C591,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R4,C644,not interested,2026-11-27,2026-11-27,Email,no,,,,,,,,,,,,,,Not keen on a Series A
+R4,C665,founder no,2026-11-27,2026-11-27,Email,no,,,2026-11-30,,,,,,,,,,,"""Can't see them in front of investors"""
+R4,C671,founder no,2026-11-28,2026-12-01,WhatsApp,no,,,2026-12-04,,,,,,,,,,,"""Not consulting-grade"""
+R4,C673,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R4,C717,not interested,2026-11-28,2026-12-02,Call,no,,,,,,,,,,,,,,Not keen on a Series A
+R4,C753,screen fail,2026-11-29,2026-12-02,WhatsApp,no,,,,,,,,,,,,,,missing Problem solving
+R4,C890,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R4,C075,not interested,2026-11-30,2026-12-03,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R4,C364,not interested,2026-11-30,2026-11-30,Email,no,,,,,,,,,,,,,,Happy where they are
+R4,C488,not interested,2026-12-01,2026-12-06,Call,no,,,,,,,,,,,,,,Not keen on a Series A
+R4,C607,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R4,C172,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R4,C421,not interested,2026-12-02,2026-12-04,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R4,C435,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R4,C597,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R4,C686,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R4,C702,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R4,C778,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R4,C372,screen fail,2026-12-04,2026-12-09,Call,no,,,,,,,,,,,,,,has every must-have skill
+R4,C013,not interested,2026-12-05,2026-12-07,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R4,C040,founder no,2026-12-05,2026-12-05,Email,no,,,2026-12-08,,,,,,,,,,,"""Can't see them in front of investors"""
+R4,C063,founder no,2026-12-06,2026-12-09,WhatsApp,no,,,2026-12-12,,,,,,,,,,,"""Not sharp enough on structuring"""
+R4,C070,not interested,2026-12-06,2026-12-07,Email,no,,,,,,,,,,,,,,Location
+R4,C100,not interested,2026-12-07,2026-12-09,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R4,C118,not interested,2026-12-07,2026-12-07,Email,no,,,,,,,,,,,,,,Happy where they are
+R4,C147,screen fail,2026-12-07,2026-12-12,Call,no,,,,,,,,,,,,,,missing Problem solving
+R4,C217,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R4,C232,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R4,C239,screen fail,2026-12-09,2026-12-13,Call,no,,,,,,,,,,,,,,missing Problem solving
+R4,C278,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R4,C285,not interested,2026-12-10,2026-12-14,Call,no,,,,,,,,,,,,,,Pay below expectation
+R4,C312,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R4,C341,not interested,2026-12-10,2026-12-13,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R4,C360,not interested,2026-12-11,2026-12-15,Call,no,,,,,,,,,,,,,,Happy where they are
+R4,C382,screen fail,2026-12-11,2026-12-14,WhatsApp,no,,,,,,,,,,,,,,missing Problem solving
+R4,C393,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R4,C400,screen fail,2026-12-12,2026-12-13,Email,no,,,,,,,,,,,,,,missing Problem solving
+R4,C410,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R4,C425,founder no,2026-12-13,2026-12-16,WhatsApp,no,,,2026-12-16,,,,,,,,,,,"""Not sharp enough on structuring"""
+R4,C434,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R4,C440,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R4,C451,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R4,C487,founder no,2026-12-15,2026-12-16,Email,no,,,2026-12-16,,,,,,,,,,,"""Not sharp enough on structuring"""
+R4,C500,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R5,C795,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R5,C145,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R5,C854,founder no,2026-11-25,2026-11-26,Email,no,,,2026-11-29,,,,,,,,,,,Not enough fintech exposure
+R5,C770,contacted,2026-11-25,,,no,,,,,,,,,,,,,,
+R5,C454,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R5,C485,founder no,2026-11-26,2026-11-28,WhatsApp,no,,,2026-12-01,,,,,,,,,,,Too junior for the scope
+R5,C064,contacted,2026-11-26,,,no,,,,,,,,,,,,,,
+R5,C148,contacted,2026-11-27,,,no,,,,,,,,,,,,,,
+R5,C268,founder no,2026-11-27,2026-11-28,Email,no,,,2026-12-01,,,,,,,,,,,Not enough fintech exposure
+R5,C853,not interested,2026-11-27,2026-11-30,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R5,C042,screen fail,2026-11-28,2026-11-30,WhatsApp,no,,,,,,,,,,,,,,has every must-have skill
+R5,C294,screen fail,2026-11-28,2026-11-30,WhatsApp,no,,,,,,,,,,,,,,has every must-have skill
+R5,C543,not interested,2026-11-28,2026-12-03,Call,no,,,,,,,,,,,,,,Pay below expectation
+R5,C091,contacted,2026-11-28,,,no,,,,,,,,,,,,,,
+R5,C360,not interested,2026-11-29,2026-12-02,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R5,C341,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R5,C595,contacted,2026-11-29,,,no,,,,,,,,,,,,,,
+R5,C219,contacted,2026-11-30,,,no,,,,,,,,,,,,,,
+R5,C099,contacted,2026-11-30,,,no,,,,,,,,,,,,,,
+R5,C204,contacted,2026-11-30,,,no,,,,,,,,,,,,,,
+R5,C596,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R5,C440,not interested,2026-12-01,2026-12-01,Email,no,,,,,,,,,,,,,,Location
+R5,C491,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R5,C532,contacted,2026-12-01,,,no,,,,,,,,,,,,,,
+R5,C762,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R5,C866,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R5,C338,contacted,2026-12-02,,,no,,,,,,,,,,,,,,
+R5,C591,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R5,C013,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R5,C030,contacted,2026-12-03,,,no,,,,,,,,,,,,,,
+R5,C063,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R5,C076,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R5,C100,contacted,2026-12-04,,,no,,,,,,,,,,,,,,
+R5,C106,not interested,2026-12-04,2026-12-09,Call,no,,,,,,,,,,,,,,Location
+R5,C118,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R5,C124,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R5,C152,contacted,2026-12-05,,,no,,,,,,,,,,,,,,
+R5,C232,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R5,C239,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R5,C248,contacted,2026-12-06,,,no,,,,,,,,,,,,,,
+R5,C351,not interested,2026-12-07,2026-12-08,Email,no,,,,,,,,,,,,,,Happy where they are
+R5,C368,contacted,2026-12-07,,,no,,,,,,,,,,,,,,
+R5,C382,not interested,2026-12-07,2026-12-10,WhatsApp,no,,,,,,,,,,,,,,Pay below expectation
+R5,C393,not interested,2026-12-07,2026-12-10,WhatsApp,no,,,,,,,,,,,,,,Not keen on a Series A
+R5,C425,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R5,C434,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R5,C479,contacted,2026-12-08,,,no,,,,,,,,,,,,,,
+R5,C497,not interested,2026-12-09,2026-12-09,Email,no,,,,,,,,,,,,,,Happy where they are
+R5,C500,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R5,C519,contacted,2026-12-09,,,no,,,,,,,,,,,,,,
+R5,C533,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R5,C535,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R5,C542,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R5,C552,contacted,2026-12-10,,,no,,,,,,,,,,,,,,
+R5,C562,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R5,C599,contacted,2026-12-11,,,no,,,,,,,,,,,,,,
+R5,C604,not interested,2026-12-11,2026-12-13,WhatsApp,no,,,,,,,,,,,,,,Happy where they are
+R5,C639,founder no,2026-12-12,2026-12-14,WhatsApp,no,,,2026-12-16,,,,,,,,,,,Too junior for the scope
+R5,C643,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R5,C646,contacted,2026-12-12,,,no,Call,2026-12-16,,,,,,,,,,,,
+R5,C656,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R5,C684,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R5,C692,contacted,2026-12-13,,,no,Call,2026-12-17,,,,,,,,,,,,
+R5,C696,interview booked,2026-12-13,2026-12-14,Email,no,,,2026-12-16,2026-12-22,yes,,,,,,,,,
+R5,C699,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R5,C735,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R5,C766,contacted,2026-12-14,,,no,WhatsApp,2026-12-16,,,,,,,,,,,,
+R5,C767,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R5,C768,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,
+R5,C769,contacted,2026-12-15,,,no,WhatsApp,2026-12-17,,,,,,,,,,,,

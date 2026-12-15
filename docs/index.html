@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiring Command Center · account manager console</title>
+<meta name="claude:search" content="A working console for a recruiting account manager running hiring searches for a startup founder. It checks whether a brief is realistic, ranks candidates with an explainable score, tracks every search stage against benchmarks, follow-ups, notice-period drop-out risk, fees and today's priorities. Runs on a synthetic sample or an uploaded Excel workbook. Black dashboard with indigo and teal accents.">
+<meta name="description" content="An account manager's console for outbound hiring searches: brief check, explainable matching, search health, follow-ups, notice-period risk, revenue forecast. Runs on synthetic data or your own Excel file.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--p1:#111111;--p2:#171717;--p3:#1f1f1f;--line:#2a2a2a;--gold:#818cf8;--gold2:#a5b4fc;--goldl:rgba(129,140,248,.30);--goldf:rgba(129,140,248,.09);--teal:#2dd4bf;
+--ink:#ece8df;--mute:#9b968b;--dim:#6f6b63;--red:#e5675b;--redf:rgba(229,103,91,.12);--amb:#d9a441;--ambf:rgba(217,164,65,.12);--grn:#6fbf8e;--grnf:rgba(111,191,142,.12);--r:10px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}
+button,input,select{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh;background:linear-gradient(to right,var(--p1) 231px,var(--goldl) 231px,var(--goldl) 232px,var(--bg) 232px)}
+aside{background:var(--p1);border-right:1px solid var(--goldl);padding:18px 12px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{padding:4px 10px 16px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.brand b{font-size:17px;letter-spacing:.01em;color:var(--gold2)}
+.brand span{display:block;font-size:12px;color:var(--mute)}
+.grp{font-size:11px;color:var(--dim);padding:12px 10px 4px}
+.nv{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:7px;padding:7px 10px;color:var(--mute);cursor:pointer;font-size:13.5px}
+.nv:hover{background:var(--p2);color:var(--ink)}
+.nv.on{background:var(--goldf);color:var(--gold2);box-shadow:inset 2px 0 0 var(--gold)}
+.nv em{font-style:normal;font-size:11px;background:var(--p3);border:1px solid var(--line);border-radius:9px;padding:0 6px;color:var(--mute)}
+.nv em.hot{color:var(--red);border-color:rgba(229,103,91,.4)}
+.top{position:sticky;top:0;z-index:5;background:rgba(10,10,10,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--goldl);padding:12px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.top .cl{flex:1 1 320px}
+.top .cl b{font-size:15px}
+.top .cl div{font-size:12.5px;color:var(--mute)}
+.badge{font-size:11.5px;border:1px solid var(--goldl);color:var(--gold2);border-radius:20px;padding:3px 10px;white-space:nowrap}
+.badge.own{background:var(--goldf)}
+select,input[type=text],input[type=number],input[type=search]{background:var(--p2);border:1px solid var(--line);border-radius:7px;padding:7px 10px;min-height:36px}
+select:focus,input:focus,button:focus-visible{outline:1px solid var(--gold);outline-offset:1px}
+main{padding:24px 26px 60px;max-width:1260px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em;font-weight:650}
+h2{font-size:15px;margin:0 0 10px;font-weight:600}
+.lead{color:var(--mute);margin:0 0 20px;max-width:820px}
+.card{background:var(--p1);border:1px solid var(--goldl);border-radius:var(--r);padding:16px 18px;margin-bottom:14px}
+.card.plain{border-color:var(--line)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:var(--p1);border:1px solid var(--goldl);border-radius:var(--r);padding:13px 15px}
+.kpi b{display:block;font-size:22px;font-weight:650;letter-spacing:-.01em;color:var(--ink);overflow-wrap:anywhere}
+.kpi b.g{color:var(--gold2)}
+.kpi span{font-size:12px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--dim);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--p2)}
+.chip{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:20px;white-space:nowrap;border:1px solid transparent}
+.red{background:var(--redf);color:var(--red);border-color:rgba(229,103,91,.35)}.amber{background:var(--ambf);color:var(--amb);border-color:rgba(217,164,65,.35)}.green{background:var(--grnf);color:var(--grn);border-color:rgba(111,191,142,.35)}
+.gold{background:var(--goldf);color:var(--gold2);border-color:var(--goldl)}.grey{background:var(--p3);color:var(--mute);border-color:var(--line)}
+.mute{color:var(--mute)}.dim{color:var(--dim)}.sm{font-size:12.5px}
+.bar{height:7px;background:var(--p3);border-radius:4px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--teal)}
+.bar i.r{background:var(--red)}.bar i.a{background:var(--amb)}.bar i.gr{background:var(--grn)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.sp{justify-content:space-between}
+.btn{background:var(--p2);border:1px solid var(--goldl);color:var(--gold2);border-radius:7px;padding:7px 13px;cursor:pointer;font-size:13px;min-height:36px;text-decoration:none;display:inline-flex;align-items:center}
+.btn:hover{background:var(--goldf)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.solid{background:var(--gold);color:#0a0a1a;border-color:var(--gold);font-weight:600}
+.btn.solid:hover{background:var(--gold2)}
+pre.note{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:13px;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0;color:#ddd8cc}
+.fn .s{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:4px 10px;align-items:center;padding:5px 0}
+.fn .s .bar{grid-column:1/-1}
+.worst{color:var(--red);font-weight:600}
+.plan{list-style:none;margin:6px 0 0;padding:0}
+.plan li{position:relative;padding:3px 0 3px 20px;font-size:13px}
+.plan li:before{content:"";position:absolute;left:3px;top:9px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--gold)}
+.plan li.done{color:var(--dim)}.plan li.done:before{background:var(--gold)}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px}
+.col{background:var(--p1);border:1px solid var(--line);border-radius:var(--r);padding:10px;min-height:120px}
+.col h3{font-size:12.5px;margin:0 0 8px;display:flex;justify-content:space-between;color:var(--gold2);font-weight:600}
+.cardlet{background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin-bottom:6px;cursor:pointer;font-size:12.5px}
+.cardlet:hover{border-color:var(--goldl)}
+.cardlet b{display:block;font-weight:600;font-size:13px}
+.skills span{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:12px;padding:1px 8px;margin:2px 4px 2px 0;color:var(--mute)}
+.skills span.hit{border-color:var(--goldl);color:var(--gold2)}
+input[type=range]{width:100%;accent-color:var(--gold)}
+input[type=checkbox]{accent-color:var(--gold);width:16px;height:16px;vertical-align:-3px}
+.big{font-size:32px;font-weight:700;color:var(--gold2);letter-spacing:-.02em}
+.ctl label{display:block;font-size:13px;margin:10px 0}
+.day{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.day:last-child{border:0}
+.day .dt{color:var(--gold2);font-weight:600;font-size:13px}
+.day .dt span{display:block;color:var(--dim);font-weight:400;font-size:12px}
+.ev{display:flex;gap:8px;align-items:baseline;font-size:13px;padding:2px 0}
+tr.done td{opacity:.45}tr.done td:nth-child(5){text-decoration:line-through}
+.drop{border:1.5px dashed var(--goldl);border-radius:var(--r);padding:26px;text-align:center;background:var(--goldf)}
+.drop.over{border-color:var(--gold)}
+.msg{padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px}
+.msg.ok{background:var(--grnf);color:var(--grn)}.msg.err{background:var(--redf);color:var(--red)}.msg.warn{background:var(--ambf);color:var(--amb)}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(560px,100%);background:var(--p1);border-left:1px solid var(--gold);z-index:20;transform:translateX(100%);transition:transform .2s;overflow-y:auto;padding:22px}
+#drawer.open{transform:none}
+#veil{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:19;display:none}
+#veil.open{display:block}
+.x{float:right}
+.pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px}
+.foot{color:var(--dim);font-size:12px;border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+code{background:var(--p3);border:1px solid var(--line);padding:0 5px;border-radius:4px;font-size:12.5px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){#drawer{transition:none}}
+@media (max-width:980px){.app{grid-template-columns:1fr;background:var(--bg)}aside{position:static;height:auto;display:flex;gap:4px;overflow-x:auto;padding:10px;border-right:0;border-bottom:1px solid var(--goldl)}.brand,.grp{display:none}.nv{white-space:nowrap;width:auto;flex:none}.g2,.g3{grid-template-columns:1fr}main,.top{padding-left:16px;padding-right:16px}.top{position:static}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside id="nav"></aside>
+  <div>
+    <div class="top">
+      <div class="cl" id="client"></div>
+      <select id="roleF" aria-label="Filter by role"></select>
+      <span class="badge" id="src"></span>
+      <button class="btn" id="goData">Upload Excel</button>
+    </div>
+    <main id="main"></main>
+  </div>
+</div>
+<div id="veil"></div>
+<div id="drawer" role="dialog" aria-label="Candidate profile"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>if (!window.XLSX) document.write('<script src="vendor/xlsx.full.min.js"><\/script>');</script>
+<script src="engine.js"></script>
+<script>
+{
+const E = window.SearchDesk, $ = id => document.getElementById(id);
+const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const L = x => '₹' + E.round1(x).toFixed(1) + 'L', P = E.pct;
+const firstName = n => { const w = String(n || '').trim().split(/\s+/); return /^(dr|mr|mrs|ms|prof)\.?$/i.test(w[0]) && w[1] ? w[0] + ' ' + w[1] : w[0]; };
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }, del(k) { try { localStorage.removeItem(k); } catch (e) {} } };
+
+let DS, S, roleF = 'all', lastReport = null;
+function load(ds) { DS = ds; S = E.analyze(ds); if (roleF !== 'all' && !S.roleById[roleF]) roleF = 'all'; }
+const saved = store.get('sd-dataset');
+if (saved) { try { load(JSON.parse(saved)); } catch (e) { store.del('sd-dataset'); load(E.generate()); } } else load(E.generate());
+
+const inRole = id => roleF === 'all' || id === roleF;
+const roleName = id => (S.roleById[id] || {}).title || id;
+const chipSt = (st, filled) => `<span class="chip ${st}">${filled ? "Filled" : { red: "Stuck", amber: "Watch", green: "On track" }[st]}</span>`;
+const candLink = (id, txt) => `<a href="#" data-cand="${esc(id)}">${esc(txt || (S.byCand[id] || {}).name || id)}</a>`;
+const kpi = (v, l, g) => `<div class="kpi"><b class="${g ? 'g' : ''}">${esc(v)}</b><span>${esc(l)}</span></div>`;
+const bar = (w, cls) => `<div class="bar"><i class="${cls || ''}" style="width:${Math.max(0, Math.min(100, w))}%"></i></div>`;
+const fmtD = s => { if (!s) return ''; const d = new Date(s + 'T00:00:00Z'); return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }); };
+const wkday = s => new Date(s + 'T00:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' });
+const TIERC = ['', 'red', 'amber', 'gold', 'grey'];
+
+const NAV = [
+  ['Command', [['overview', 'Overview'], ['today', 'Today', () => S.today.filter(t => t.tier === 1).length], ['calendar', 'Next 3 weeks', () => S.calendar.length]]],
+  ['Searches', [['health', 'Search health', () => S.summary.red], ['brief', 'Brief check'], ['board', 'Pipeline board'], ['planner', 'Funnel planner']]],
+  ['People', [['candidates', 'Candidates', () => S.candidates.length], ['matches', 'Matches'], ['follow', 'Follow-ups'], ['notice', 'Notice-period watch', () => S.notice.filter(n => n.risk.band === 'High').length]]],
+  ['Business', [['revenue', 'Fees & forecast'], ['update', 'Founder update']]],
+  ['Data', [['data', 'Your data'], ['method', 'How it works']]]
+];
+const HOT = { today: 1, health: 1, notice: 1 };
+let view = (location.hash || '#overview').slice(1);
+
+function shell() {
+  $('nav').innerHTML = '<div class="brand"><b>Hiring Command Center</b><span>Account manager console</span></div>' + NAV.map(([g, items]) => `<div class="grp">${g}</div>` + items.map(([id, label, cnt]) => {
+    const c = cnt ? cnt() : null;
+    return `<button class="nv ${id === view ? 'on' : ''}" data-v="${id}">${label}${c ? `<em class="${HOT[id] ? 'hot' : ''}">${c}</em>` : ''}</button>`;
+  }).join('')).join('');
+  const C = S.client || {};
+  $('client').innerHTML = `<b>${esc(C.name)}</b><div>${esc([C.stage, C.founder ? 'founder ' + C.founder : '', C.model].filter(Boolean).join(' · '))}</div>`;
+  $('roleF').innerHTML = '<option value="all">All roles</option>' + S.roles.map(r => `<option value="${esc(r.id)}" ${r.id === roleF ? 'selected' : ''}>${esc(r.title)}</option>`).join('');
+  $('src').className = 'badge' + (S.source === 'sample' ? '' : ' own');
+  $('src').textContent = (S.source === 'sample' ? 'Synthetic sample · seed ' + E.SEED : 'Your data · ' + S.source) + ' · as of ' + S.asOf;
+}
+function render(keepScroll) {
+  const y = window.scrollY; if (!keepScroll) closeCand(); shell(); $('main').innerHTML = ''; (V[view] || V.overview)();
+  $('main').insertAdjacentHTML('beforeend', `<div class="foot">${S.source === 'sample' ? 'All people, companies and figures in the sample are synthetic, generated from a fixed seed so the numbers never change. ' : ''}Every number on this page is computed in your browser by <code>engine.js</code> from the loaded dataset. Built by Rohit Vinod.</div>`);
+  window.scrollTo(0, keepScroll ? y : 0);
+}
+$('nav').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) go(b.dataset.v); });
+function go(v) { closeCand(); view = V[v] ? v : 'overview'; if (location.hash.slice(1) !== view) location.hash = view; render(); }
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== view && V[h]) { view = h; render(); } });
+$('roleF').addEventListener('change', e => { roleF = e.target.value; render(true); });
+$('goData').addEventListener('click', () => go('data'));
+document.addEventListener('click', e => { const a = e.target.closest('[data-cand]'); if (a) { e.preventDefault(); openCand(a.dataset.cand); return; } const g = e.target.closest('[data-go]'); if (g) { e.preventDefault(); go(g.dataset.go); } });
+$('veil').addEventListener('click', closeCand);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCand(); });
+
+const V = {};
+const head = (t, lead) => `<h1>${t}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}`;
+const roles = () => S.roles.filter(r => inRole(r.id));
+const health = () => S.health.filter(h => inRole(h.role.id));
+const todayFor = () => S.today.filter(t => roleF === 'all' || t.role === roleName(roleF) || t.role === 'All roles');
+
+// ---------------- Overview ----------------
+V.overview = () => {
+  const s = S.summary, f = roleF === 'all' ? S.allFunnel : (health()[0] || {}).funnel;
+  let h = head(roleF === 'all' ? 'Overview' : esc(roleName(roleF)), esc(S.client.ask || 'Every search for this client on one page.'));
+  h += '<div class="kpis">' + kpi(s.openings + ' hires', s.roles + ' roles') + kpi(L(s.feeAtStake), 'fee at stake (band midpoint × 15%)', 1) +
+    kpi(L(s.feeOnAccepted), 'fee on accepted offers') + kpi(L(s.expectedFee), 'expected fee (forecast)', 1) +
+    kpi(P(s.replyRate) + '%', 'reply rate, ' + s.replied + ' of ' + s.contacted) + kpi(s.accepted + ' of ' + s.openings, 'offers accepted') + '</div>';
+  h += '<div class="g2"><div class="card"><h2>Funnel' + (roleF === 'all' ? ', all roles' : '') + '</h2><div class="fn">';
+  if (f) {
+    const st = [['Contacted', f.contacted], ['Replied', f.replied], ['Interested', f.interested], ['Sent to founder', f.sentToFounder], ['Founder said yes', f.founderYes], ['Interviewed', f.interviewed], ['Offers', f.offers], ['Accepted', f.accepted]];
+    h += st.map(([l, n], i) => `<div class="s"><span class="sm">${l}${i && st[i - 1][1] ? ` <span class="dim">${P(n / st[i - 1][1])}% of previous</span>` : ''}</span><b style="text-align:right">${n}</b>${bar(st[0][1] ? 100 * n / st[0][1] : 0)}</div>`).join('');
+  }
+  h += '</div></div><div class="card"><h2>What needs you</h2><table><tbody>' + todayFor().slice(0, 7).map(t =>
+    `<tr><td><span class="chip ${TIERC[t.tier]}">${esc(t.kind)}</span></td><td class="sm">${t.cand ? candLink(t.cand, t.who) : esc(t.who)}<br><span class="dim">${esc(t.role)}</span></td><td class="n">${t.fee ? L(t.fee) : ''}</td></tr>`).join('') +
+    '</tbody></table><p class="sm"><a href="#" data-go="today">See all ' + todayFor().length + ' actions →</a></p></div></div>';
+  h += '<div class="card"><h2>Searches</h2><div class="scroll"><table><thead><tr><th>Role</th><th>Status</th><th class="n">Open</th><th class="n">To 1st shortlist</th><th class="n">Contacted</th><th class="n">Reply</th><th class="n">Waiting on founder</th><th class="n">Accepted</th><th class="n">Fee at stake</th><th>Main problem</th></tr></thead><tbody>' +
+    health().map(x => `<tr class="click" data-role="${esc(x.role.id)}"><td><b>${esc(x.role.title)}</b> <span class="dim">(${x.role.openings})</span></td><td>${chipSt(x.status, x.filled)}</td><td class="n">${x.daysOpen == null ? '–' : x.daysOpen + 'd'}</td><td class="n">${x.daysToShortlist == null ? '–' : x.daysToShortlist + 'd'}</td><td class="n">${x.funnel.contacted}</td><td class="n">${x.funnel.contacted ? P(x.funnel.replied / x.funnel.contacted) + '%' : '–'}</td><td class="n">${x.funnel.awaitingFounder}</td><td class="n">${x.funnel.accepted}/${x.role.openings}</td><td class="n">${L(x.feeAtStake)}</td><td class="sm ${x.status !== 'green' ? 'worst' : 'mute'}">${x.status === 'green' ? '–' : esc(x.why.split('. ')[0].replace(/\.$/, ''))}</td></tr>`).join('') +
+    '</tbody></table></div><p class="sm dim">Click a row to focus every view on that role. The role filter at the top does the same.</p></div>';
+  $('main').innerHTML = h;
+  document.querySelectorAll('tr[data-role]').forEach(r => r.onclick = () => { roleF = r.dataset.role; go('health'); });
+};
+
+// ---------------- Today ----------------
+V.today = () => {
+  const key = 'sd-done-' + S.source + '-' + S.asOf; let done = {}; try { done = JSON.parse(store.get(key) || '{}'); } catch (e) {}
+  const items = todayFor();
+  let h = head('Today, ' + esc(wkday(S.asOf)) + ' ' + esc(fmtD(S.asOf)), 'Sorted the way a good account manager works: first anything that could lose a hire today, then what is waiting on us or the founder, then stuck searches, then routine follow-ups. Inside each group, the bigger fee goes first. Tick items off as you go.');
+  const n1 = items.filter(t => t.tier === 1).length, open = items.filter(t => !done[t.key]).length;
+  h += '<div class="kpis">' + kpi(items.length, 'actions today') + kpi(n1, 'could lose a hire today') + kpi(open, 'still open') + kpi(L(items.reduce((a, t) => a + t.fee, 0)), 'fee attached to these actions', 1) + '</div>';
+  h += '<div class="card"><div class="row sp"><h2>Action list</h2><button class="btn" id="cp">Copy as a to-do list</button></div><div class="scroll"><table><thead><tr><th></th><th>#</th><th>Priority</th><th>Who · role</th><th>Do this</th><th>Why</th><th class="n">Fee</th></tr></thead><tbody>' +
+    items.map(t => `<tr class="${done[t.key] ? 'done' : ''}"><td><input type="checkbox" data-k="${esc(t.key)}" ${done[t.key] ? 'checked' : ''} aria-label="Done"></td><td>${t.n}</td><td><span class="chip ${TIERC[t.tier]}">${esc(t.kind)}</span></td><td class="sm"><b>${t.cand ? candLink(t.cand, t.who) : esc(t.who)}</b><br><span class="dim">${esc(t.role)}</span></td><td>${esc(t.action)}</td><td class="sm mute">${esc(t.why)}</td><td class="n">${t.fee ? L(t.fee) : '–'}</td></tr>`).join('') + '</tbody></table></div></div>';
+  $('main').innerHTML = h;
+  document.querySelectorAll('input[data-k]').forEach(c => c.onchange = () => { done[c.dataset.k] = c.checked; store.set(key, JSON.stringify(done)); render(true); });
+  $('cp').onclick = function () { copy(items.map(t => `${done[t.key] ? '[x]' : '[ ]'} ${t.n}. ${t.kind} (${t.role}, ${t.who}): ${t.action}`).join('\n'), this); };
+};
+function copy(text, btn) { const ok = () => { btn.textContent = 'Copied'; }; try { navigator.clipboard.writeText(text).then(ok, () => fallbackCopy(text, btn)); } catch (e) { fallbackCopy(text, btn); } }
+function fallbackCopy(text, btn) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); btn.textContent = 'Copied'; } catch (e) { btn.textContent = 'Select and copy manually'; } t.remove(); }
+
+// ---------------- Calendar ----------------
+V.calendar = () => {
+  const ev = S.calendar.filter(e => roleF === 'all' || S.pipeline.some(x => x.cand === e.cand && x.role === roleF));
+  const days = {}; ev.forEach(e => (days[e.date] = days[e.date] || []).push(e));
+  const KC = { 'Interview': 'gold', 'Follow-up': 'grey', 'Notice check-in': 'amber', 'Joining': 'green' };
+  let h = head('Next 3 weeks', 'Every dated commitment in one list: interviews, scheduled follow-ups, notice-period check-ins and joining dates. Red items need attention.');
+  const cnt = k => ev.filter(e => e.kind === k).length;
+  h += '<div class="kpis">' + kpi(cnt('Interview'), 'interviews') + kpi(cnt('Follow-up'), 'follow-ups') + kpi(cnt('Notice check-in'), 'notice check-ins') + kpi(cnt('Joining'), 'joining dates') + kpi(ev.filter(e => e.warn).length, 'need attention') + '</div>';
+  h += '<div class="card">' + (Object.keys(days).length ? Object.keys(days).sort().map(dt => `<div class="day"><div class="dt">${fmtD(dt)}<span>${wkday(dt)}${dt === S.asOf ? ' · today' : ''}</span></div><div>${days[dt].map(e => `<div class="ev"><span class="chip ${e.warn ? 'red' : KC[e.kind]}">${e.kind}</span><span>${e.cand ? candLink(e.cand, e.text) : esc(e.text)}</span></div>`).join('')}</div></div>`).join('') : '<p class="mute">Nothing dated in the next 21 days.</p>') + '</div>';
+  $('main').innerHTML = h;
+};
+
+// ---------------- Search health ----------------
+V.health = () => {
+  let h = head('Search health', `Each search is walked stage by stage against a benchmark. The weakest stage (once at least ${E.MIN_N} people reached it) gets one specific fix, instead of "source more people".`);
+  health().forEach(x => {
+    const f = x.funnel, r = x.role;
+    h += `<div class="card"><div class="row sp"><div><h2 style="margin:0">${esc(r.title)}</h2><span class="sm mute">${r.openings} opening${r.openings > 1 ? 's' : ''} · ${x.daysOpen == null ? '' : 'open ' + x.daysOpen + ' days · '}fee at stake ${L(x.feeAtStake)} · ${f.accepted} accepted</span></div>${chipSt(x.status, x.filled)}</div>`;
+    h += '<div class="scroll"><table style="margin-top:8px"><thead><tr><th>Stage</th><th class="n">People</th><th class="n">Rate</th><th class="n">Benchmark</th><th style="width:32%"></th></tr></thead><tbody>';
+    Object.keys(E.BENCH).forEach(k => {
+      const st = f.rates[k], w = x.worst && x.worst.stage === k && x.worst.vsBench < 0.75;
+      h += `<tr><td class="${w ? 'worst' : ''}">${esc(E.STAGE_LABEL[k])}</td><td class="n">${st.n ? st.k + ' of ' + st.n : '–'}</td><td class="n">${st.n ? P(st.rate) + '%' : '–'}</td><td class="n dim">${P(E.BENCH[k])}%</td><td><div style="position:relative">${bar(st.n ? 100 * st.rate : 0, w ? 'r' : '')}<span style="position:absolute;top:-3px;left:${100 * E.BENCH[k]}%;width:2px;height:13px;background:var(--ink);opacity:.55"></span></div></td></tr>`;
+    });
+    h += `</tbody></table></div><p class="sm" style="margin:10px 0 0"><b>Diagnosis:</b> ${esc(x.why)}<br><b style="color:var(--gold2)">Next step:</b> ${esc(x.fix)}</p>`;
+    const nos = S.pipeline.filter(p => p.role === r.id && p.stage === 'founder no' && p.why && !/^After interview/.test(p.why));
+    if (nos.length && x.worst && x.worst.stage === 'founderYes' && x.status === 'red') {
+      const cnt = {}; nos.forEach(p => cnt[p.why] = (cnt[p.why] || 0) + 1);
+      h += '<p class="sm mute" style="margin:6px 0 0">Founder\'s rejection notes: ' + Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).map(k => esc(k) + ' ×' + cnt[k]).join(' · ') + '</p>';
+    }
+    h += '</div>';
+  });
+  h += '<p class="sm dim">The thin light tick on each bar marks the benchmark.</p>';
+  $('main').innerHTML = h;
+};
+
+// ---------------- Brief check ----------------
+let briefRole = null;
+V.brief = () => {
+  if (roleF !== 'all') briefRole = roleF;
+  if (!briefRole || !S.roleById[briefRole]) briefRole = (S.briefs.find(b => b.verdict.status === 'red') || S.briefs[0]).role.id;
+  const role = S.roleById[briefRole], v = S.briefs.find(b => b.role.id === briefRole).verdict;
+  let h = head('Brief check', `Before contacting anyone: how many people in the pool of ${S.candidates.length} meet every condition in the brief, and which condition removes the most? This turns "the brief feels unrealistic" into a number the founder can act on.`);
+  h += `<div class="row" style="margin-bottom:14px"><select id="br">${S.roles.map(r => `<option value="${esc(r.id)}" ${r.id === briefRole ? 'selected' : ''}>${esc(r.title)}</option>`).join('')}</select><span class="chip ${v.status}">${v.status === 'red' ? 'Rethink the brief' : v.status === 'amber' ? 'Thin pool' : 'Healthy pool'}</span><span class="sm mute">Target: 15+ people per opening</span></div>`;
+  h += `<div class="g2"><div class="card"><h2>The brief</h2><table class="sm"><tbody>${[['Openings', role.openings], ['Experience', role.years[0] + '–' + role.years[1] + ' years'], ['Pay band', L(role.band[0]) + ' – ' + L(role.band[1]) + ' a year'], ['Location', role.city + (role.remote ? ' or remote' : ', on-site')], ['Must-have', role.must.join(', ')], ['Nice to have', role.nice.join(', ') || '–'], ['Preferred domains', role.domains.join(', ') || '–']].map(([a, b]) => `<tr><td class="mute">${a}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>`;
+  h += '<div class="card"><h2>Who survives each condition</h2><div class="fn" id="steps"></div></div></div>';
+  h += `<div class="g2"><div class="card"><h2>Trade-offs to offer the founder</h2><p class="sm mute">One change at a time, counted on the same pool. The founder chooses; we write the new brief down the same day.</p><table><thead><tr><th>Change</th><th class="n">People who fit</th></tr></thead><tbody><tr><td>Brief as written</td><td class="n"><b>${v.base.fits}</b></td></tr>${v.options.map(o => `<tr><td>${esc(o.label)}</td><td class="n" style="color:var(--gold2)">${o.fits}</td></tr>`).join('')}</tbody></table></div>`;
+  h += `<div class="card ctl"><h2>Try it yourself</h2><label>Lower the minimum experience by <b id="yv">0</b> years<input type="range" id="yd" min="0" max="${role.years[0]}" value="0"></label><label>Raise the top of the band by <b id="bv">0</b>%<input type="range" id="bu" min="0" max="50" step="5" value="0"></label><label><input type="checkbox" id="rm"> Allow hybrid / remote</label><label>Drop a must-have <select id="dm"><option value="">none</option>${role.must.map(m => `<option>${esc(m)}</option>`).join('')}</select></label><div class="row" style="margin-top:6px"><span>People who fit:</span><span class="big" id="fits"></span><span class="sm mute" id="per"></span></div><div id="who" class="sm" style="margin-top:8px"></div></div></div>`;
+  $('main').innerHTML = h;
+  $('br').onchange = e => { briefRole = e.target.value; if (roleF !== 'all') roleF = briefRole; render(true); };
+  const live = () => {
+    const o = { yearsDown: +$('yd').value, bandUp: +$('bu').value / 100, remote: $('rm').checked, dropMust: $('dm').value || null };
+    $('yv').textContent = o.yearsDown; $('bv').textContent = $('bu').value;
+    const c = E.briefCheck(S.candidates, role, o), max = c.steps[0].n || 1;
+    $('fits').textContent = c.fits; $('per').textContent = c.perOpening + ' per opening';
+    $('steps').innerHTML = c.steps.map(st => { const w = c.worst && st.label === c.worst.label; return `<div class="s"><span class="sm ${w ? 'worst' : ''}">${esc(st.label)}${st.cut !== undefined ? ` <span class="dim">−${P(st.cut)}%</span>` : ''}</span><b style="text-align:right">${st.n}</b>${bar(100 * st.n / max, w ? 'r' : '')}</div>`; }).join('') + (c.worst ? `<p class="sm" style="margin:8px 0 0">Biggest cut after skills: <span class="worst">${esc(c.worst.label)}</span></p>` : '');
+    $('who').innerHTML = c.people.length ? 'Who fits: ' + c.people.slice(0, 12).map(p => candLink(p.id)).join(', ') + (c.people.length > 12 ? ' and ' + (c.people.length - 12) + ' more' : '') : '';
+  };
+  ['yd', 'bu', 'rm', 'dm'].forEach(id => { $(id).oninput = live; $(id).onchange = live; });
+  live();
+};
+
+// ---------------- Pipeline board ----------------
+let boardQ = '';
+V.board = () => {
+  const rows = S.pipeline.filter(p => inRole(p.role) && S.byCand[p.cand] && (!boardQ || S.byCand[p.cand].name.toLowerCase().includes(boardQ)));
+  let h = head('Pipeline board', 'Everyone we have contacted, by stage. Cards show the match score in gold; click one for the full profile and history.');
+  h += `<div class="row" style="margin-bottom:12px"><input type="search" id="bq" placeholder="Search a name" value="${esc(boardQ)}" style="width:240px"><span class="sm mute">${rows.length} people${roleF === 'all' ? ' across all roles' : ''}</span></div><div class="board">`;
+  E.BOARD.forEach(([name, stages]) => {
+    const list = rows.filter(p => stages.includes(p.stage)).map(p => ({ p, c: S.byCand[p.cand], s: E.scoreCandidate(S.byCand[p.cand], S.roleById[p.role]).total })).sort((a, b) => b.s - a.s);
+    const cap = name === 'Contacted' || name === 'Closed' ? 12 : 30;
+    h += `<div class="col"><h3><span>${name}</span><span>${list.length}</span></h3>` + list.slice(0, cap).map(x => `<div class="cardlet" data-cand="${esc(x.c.id)}"><b>${esc(x.c.name)}</b><span class="dim">${esc(roleName(x.p.role))}</span><div class="row sp"><span class="${E.LOST.includes(x.p.stage) ? 'dim' : 'mute'}">${esc(x.p.stage)}</span><span style="color:var(--gold2)">${x.s}</span></div></div>`).join('') + (list.length > cap ? `<div class="sm dim">+ ${list.length - cap} more</div>` : '') + '</div>';
+  });
+  h += '</div>';
+  $('main').innerHTML = h;
+  $('bq').oninput = e => { boardQ = e.target.value.toLowerCase(); const pos = e.target.selectionStart; render(true); const q = $('bq'); q.focus(); q.setSelectionRange(pos, pos); };
+};
+
+// ---------------- Funnel planner ----------------
+let plan = null;
+V.planner = () => {
+  const f = roleF === 'all' ? S.allFunnel : health()[0].funnel;
+  const obs = k => f.rates[k].n >= E.MIN_N ? f.rates[k].rate : null;
+  if (!plan || plan.role !== roleF) plan = { role: roleF, hires: Math.max(1, roleF === 'all' ? S.summary.openings - S.summary.accepted : S.roleById[roleF].openings - f.accepted), r: Object.assign({}, E.BENCH, { join: E.JOIN_RATE }) };
+  let h = head('Funnel planner', 'Work backwards from the hires you need to how many people to contact, stage by stage. Start from benchmark rates or from this search\'s own observed rates, then adjust any stage.');
+  h += `<div class="g2"><div class="card ctl"><h2>Inputs</h2><label>Hires still needed <input type="number" id="ph" min="1" max="50" value="${plan.hires}" style="width:90px;margin-left:8px"></label><div class="row"><button class="btn" id="useB">Use benchmarks</button><button class="btn" id="useO">Use observed rates${roleF === 'all' ? ' (all roles)' : ''}</button></div>`;
+  h += [['reply', 'Reply'], ['interest', 'Interested'], ['screen', 'Sent to founder'], ['founderYes', 'Founder yes'], ['offer', 'Offer'], ['accept', 'Accept'], ['join', 'Join']].map(([k, l]) => { const o = k === 'join' ? null : obs(k); return `<label>${l}: <b>${P(plan.r[k])}%</b> <span class="dim sm">(benchmark ${P(k === 'join' ? E.JOIN_RATE : E.BENCH[k])}%${o != null ? ', observed ' + P(o) + '%' : ''})</span><input type="range" data-r="${k}" min="5" max="100" step="1" value="${P(plan.r[k])}"></label>`; }).join('');
+  const rows = E.planFunnel(plan.hires, plan.r), top = rows[rows.length - 1].n;
+  h += `</div><div class="card"><h2>What it takes</h2><div class="fn">${rows.slice().reverse().map(x => `<div class="s"><span class="sm">${x.label}</span><b style="text-align:right">${x.n}</b>${bar(100 * x.n / top)}</div>`).join('')}</div><p class="sm" style="margin-top:12px">So: contact about <b style="color:var(--gold2)">${top}</b> well-matched people for ${plan.hires} hire${plan.hires > 1 ? 's' : ''}, about ${Math.round(top / plan.hires)} per hire.</p><p class="sm mute">Already contacted${roleF === 'all' ? '' : ' for this role'}: ${f.contacted}. Notice periods in India are often 60–90 days, so a hire found today usually joins 2–3 months later.</p></div></div>`;
+  $('main').innerHTML = h;
+  $('ph').onchange = e => { plan.hires = Math.max(1, Math.round(+e.target.value) || 1); render(true); };
+  document.querySelectorAll('[data-r]').forEach(s => s.oninput = () => { plan.r[s.dataset.r] = +s.value / 100; render(true); });
+  $('useB').onclick = () => { plan.r = Object.assign({}, E.BENCH, { join: E.JOIN_RATE }); render(true); };
+  $('useO').onclick = () => { Object.keys(E.BENCH).forEach(k => { const o = obs(k); if (o) plan.r[k] = Math.max(0.05, o); }); render(true); };
+};
+
+// ---------------- Candidates ----------------
+let cq = { q: '', fam: '', city: '', page: 0, sort: 'best' };
+V.candidates = () => {
+  const fams = [...new Set(S.candidates.map(c => c.family))].sort(), cities = [...new Set(S.candidates.map(c => c.city))].sort();
+  const stageOf = {}; S.pipeline.forEach(p => { if (inRole(p.role)) (stageOf[p.cand] = stageOf[p.cand] || []).push(p); });
+  const best = c => { let b = null; roles().forEach(r => { const s = E.scoreCandidate(c, r).total; if (!b || s > b.s) b = { s, r }; }); return b || { s: 0, r: null }; };
+  const list = S.candidates.filter(c => (!cq.q || (c.name + ' ' + c.title + ' ' + c.skills.join(' ')).toLowerCase().includes(cq.q)) && (!cq.fam || c.family === cq.fam) && (!cq.city || c.city === cq.city))
+    .map(c => ({ c, b: best(c), st: stageOf[c.id] }));
+  list.sort(cq.sort === 'best' ? (a, b) => b.b.s - a.b.s : cq.sort === 'years' ? (a, b) => b.c.years - a.c.years : (a, b) => a.c.expected - b.c.expected);
+  const per = 40, pages = Math.max(1, Math.ceil(list.length / per)); cq.page = Math.min(cq.page, pages - 1);
+  let h = head('Candidates', `The whole pool of ${S.candidates.length}. Search by name, title or skill; filter by family and city. "Best fit" is the highest match score across ${roleF === 'all' ? 'all roles' : 'the selected role'}. Click anyone for their profile.`);
+  h += `<div class="row" style="margin-bottom:12px"><input type="search" id="cqq" placeholder="Search name, title or skill" value="${esc(cq.q)}" style="width:260px"><select id="cqf"><option value="">All families</option>${fams.map(f => `<option ${f === cq.fam ? 'selected' : ''}>${esc(f)}</option>`).join('')}</select><select id="cqc"><option value="">All cities</option>${cities.map(f => `<option ${f === cq.city ? 'selected' : ''}>${esc(f)}</option>`).join('')}</select><select id="cqs"><option value="best" ${cq.sort === 'best' ? 'selected' : ''}>Sort: best fit</option><option value="years" ${cq.sort === 'years' ? 'selected' : ''}>Sort: most experience</option><option value="pay" ${cq.sort === 'pay' ? 'selected' : ''}>Sort: lowest expected pay</option></select><span class="sm mute">${list.length} shown</span></div>`;
+  h += '<div class="card"><div class="scroll"><table><thead><tr><th>Name</th><th>Now</th><th class="n">Years</th><th class="n">Expects</th><th>City</th><th class="n">Notice</th><th>Best fit</th><th>In pipeline</th></tr></thead><tbody>' +
+    list.slice(cq.page * per, cq.page * per + per).map(x => `<tr class="click" data-cand="${esc(x.c.id)}"><td><b>${esc(x.c.name)}</b><br><span class="dim sm">${esc(x.c.id)} · ${esc(x.c.family)}</span></td><td class="sm">${esc(x.c.title)}<br><span class="dim">${esc(x.c.domain)}</span></td><td class="n">${x.c.years}</td><td class="n">${L(x.c.expected)}</td><td class="sm">${esc(x.c.city)}${x.c.relocate ? ' <span class="dim">· relocates</span>' : ''}</td><td class="n">${x.c.notice}d</td><td class="sm"><b style="color:var(--gold2)">${x.b.s}</b> ${x.b.r ? esc(x.b.r.title) : ''}</td><td class="sm">${x.st ? x.st.map(p => esc(p.stage)).join(', ') : '<span class="dim">–</span>'}</td></tr>`).join('') +
+    `</tbody></table></div><div class="pager"><button class="btn" id="pv" ${cq.page ? '' : 'disabled'}>Previous</button><span class="sm mute">Page ${cq.page + 1} of ${pages}</span><button class="btn" id="nx" ${cq.page < pages - 1 ? '' : 'disabled'}>Next</button></div></div>`;
+  $('main').innerHTML = h;
+  const upd = (k, v, focus) => { cq[k] = v; cq.page = 0; render(true); if (focus) { const q = $(focus); q.focus(); q.setSelectionRange(q.value.length, q.value.length); } };
+  $('cqq').oninput = e => upd('q', e.target.value.toLowerCase(), 'cqq');
+  $('cqf').onchange = e => upd('fam', e.target.value); $('cqc').onchange = e => upd('city', e.target.value); $('cqs').onchange = e => upd('sort', e.target.value);
+  $('pv').onclick = () => { cq.page--; render(); }; $('nx').onclick = () => { cq.page++; render(); };
+};
+
+// ---------------- Matches ----------------
+let matchRole = null, W = Object.assign({}, E.WEIGHTS);
+const COLORS = { must: '#818cf8', nice: '#4f46e5', years: '#2dd4bf', pay: '#0f9488', location: '#c4b5fd', domain: '#9b968b' };
+const NAMES = { must: 'Must-have skills', nice: 'Nice-to-have', years: 'Experience', pay: 'Pay fit', location: 'Location', domain: 'Domain' };
+V.matches = () => {
+  if (roleF !== 'all') matchRole = roleF;
+  if (!matchRole || !S.roleById[matchRole]) matchRole = S.roles[0].id;
+  const role = S.roleById[matchRole], inPipe = {}; S.pipeline.forEach(p => { if (p.role === role.id) inPipe[p.cand] = p; });
+  const ranked = S.candidates.map(c => ({ c, s: E.scoreCandidate(c, role, W) })).sort((a, b) => b.s.total - a.s.total).slice(0, 20);
+  const tot = Object.values(W).reduce((a, b) => a + b, 0);
+  let h = head('Matches', 'Every candidate is scored against the brief from six visible parts. Move the weights to see how the ranking changes; the score is always rescaled to 100. Name and college never count. Click a row for the reasons and a first outreach message.');
+  h += `<div class="row" style="margin-bottom:12px"><select id="mr">${S.roles.map(r => `<option value="${esc(r.id)}" ${r.id === matchRole ? 'selected' : ''}>${esc(r.title)}</option>`).join('')}</select><button class="btn" id="rw">Reset weights</button><span class="sm mute">Top 20 of ${S.candidates.length}</span></div>`;
+  h += '<div class="card ctl"><div class="g3">' + Object.keys(W).map(k => `<label><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${COLORS[k]};margin-right:6px"></i>${NAMES[k]}: <b>${W[k]}</b> <span class="dim sm">(${tot ? P(W[k] / tot) : 0}% of score)</span><input type="range" data-w="${k}" min="0" max="50" value="${W[k]}"></label>`).join('') + '</div></div>';
+  h += '<div class="card"><div class="scroll"><table><thead><tr><th>#</th><th>Candidate</th><th>Now</th><th class="n">Score</th><th style="width:26%">Breakdown</th><th>Pipeline</th></tr></thead><tbody>' +
+    ranked.map((x, i) => `<tr class="click" data-cand="${esc(x.c.id)}"><td>${i + 1}</td><td><b>${esc(x.c.name)}</b><br><span class="dim sm">${esc(x.c.id)}</span></td><td class="sm">${esc(x.c.title)}, ${esc(x.c.domain)}<br><span class="dim">${x.c.years} yrs · ${esc(x.c.city)} · expects ${L(x.c.expected)} · ${x.c.notice}d notice</span></td><td class="n"><b style="color:var(--gold2);font-size:15px">${x.s.total}</b></td><td><div class="bar" style="height:9px">${Object.keys(W).map(k => `<i title="${NAMES[k]}: ${x.s.parts[k]}" style="width:${tot ? 100 * x.s.parts[k] / tot : 0}%;background:${COLORS[k]}"></i>`).join('')}</div><span class="dim sm">${esc(x.s.reasons.slice(0, 2).join(' · '))}</span></td><td class="sm">${inPipe[x.c.id] ? esc(inPipe[x.c.id].stage) : '<span class="dim">not contacted</span>'}</td></tr>`).join('') + '</tbody></table></div></div>';
+  $('main').innerHTML = h;
+  $('mr').onchange = e => { matchRole = e.target.value; if (roleF !== 'all') roleF = matchRole; render(true); };
+  $('rw').onclick = () => { W = Object.assign({}, E.WEIGHTS); render(true); };
+  document.querySelectorAll('[data-w]').forEach(s => s.onchange = () => { W[s.dataset.w] = +s.value; render(true); });
+};
+
+// ---------------- Follow-ups ----------------
+V.follow = () => {
+  const pipe = S.pipeline.filter(p => inRole(p.role) && S.byCand[p.cand]), ch = S.channels;
+  const due = pipe.filter(p => p.nextStep && p.nextStep.due <= S.asOf).sort((a, b) => a.nextStep.due < b.nextStep.due ? -1 : 1);
+  const later = pipe.filter(p => p.nextStep && p.nextStep.due > S.asOf).sort((a, b) => a.nextStep.due < b.nextStep.due ? -1 : 1);
+  const waiting = pipe.filter(p => p.awaitingUs);
+  const tch = S.touches.filter(t => inRole(t.role));
+  let h = head('Follow-ups', 'Everyone contacted gets the same sequence until they reply: email on day 0, WhatsApp on day 2, a call on day 4. One list across all channels, so nobody falls through the cracks.');
+  h += '<div class="kpis">' + kpi(tch.filter(t => t.type === 'sent').length, 'touches sent') + kpi(pipe.length ? P(pipe.filter(p => E.reached(p, S.asOf).replied).length / pipe.length) + '%' : '–', 'of contacted people replied', 1) + kpi(due.length, 'follow-ups due today') + kpi(waiting.length, 'replies waiting on us') + kpi(later.length, 'scheduled later') + '</div>';
+  h += '<div class="g2"><div class="card"><h2>Reply rate by channel (per touch, all roles)</h2><table><thead><tr><th>Channel</th><th class="n">Sent</th><th class="n">Replies</th><th class="n">Rate</th><th style="width:35%"></th></tr></thead><tbody>' +
+    ['Email', 'WhatsApp', 'Call'].map(k => `<tr><td>${k}</td><td class="n">${ch[k].sent}</td><td class="n">${ch[k].replies}</td><td class="n"><b>${P(ch[k].rate)}%</b></td><td>${bar(200 * ch[k].rate)}</td></tr>`).join('') +
+    `</tbody></table><p class="sm mute">Each touch goes only to people who have not replied yet. No single channel gets near half; the sequence together reaches ${P(S.summary.replyRate)}%.</p></div>`;
+  h += '<div class="card"><h2>Replies waiting on us</h2>' + (waiting.length ? '<table><tbody>' + waiting.map(p => `<tr><td>${candLink(p.cand)}</td><td class="sm">${esc(roleName(p.role))}</td><td class="sm mute">${esc(p.channel || '')}, ${fmtD(p.replied)}</td></tr>`).join('') + '</tbody></table>' : '<p class="mute sm">None. Good.</p>') + '</div></div>';
+  const tbl = (rows, title) => `<div class="card"><h2>${title} <span class="dim">(${rows.length})</span></h2>${rows.length ? '<div class="scroll"><table><thead><tr><th>Candidate</th><th>Role</th><th>First contacted</th><th>Next step</th><th>Due</th><th class="n">Score</th></tr></thead><tbody>' + rows.slice(0, 60).map(p => `<tr><td>${candLink(p.cand)}</td><td class="sm">${esc(roleName(p.role))}</td><td class="sm">${fmtD(p.contacted)}</td><td>${esc(p.nextStep.channel)}</td><td class="sm ${p.nextStep.due < S.asOf ? 'worst' : ''}">${fmtD(p.nextStep.due)}</td><td class="n">${E.scoreCandidate(S.byCand[p.cand], S.roleById[p.role]).total}</td></tr>`).join('') + '</tbody></table></div>' : '<p class="sm mute">Nothing here.</p>'}</div>`;
+  h += tbl(due, 'Due today') + tbl(later, 'Coming up');
+  $('main').innerHTML = h;
+};
+
+// ---------------- Notice watch ----------------
+V.notice = () => {
+  const list = S.notice.filter(n => inRole(n.role.id));
+  let h = head('Notice-period watch', 'The riskiest time is after "yes". With 60–90 day notice periods, candidates drift if nobody calls, and the fee is earned only when they join. Each accepted offer gets a risk score with every point shown, and a check-in every two weeks.');
+  h += '<div class="kpis">' + kpi(list.length, 'accepted, serving notice') + kpi(list.filter(n => n.risk.band === 'High').length, 'high risk') + kpi(L(list.reduce((a, n) => a + n.p.offerCtc * E.FEE_RATE, 0)), 'fee waiting on these joins', 1) + kpi(list.length ? fmtD(list.map(n => n.p.joinDate).sort()[0]) : '–', 'first joining date') + '</div>';
+  if (!list.length) h += '<div class="card"><p class="mute">No accepted offers yet.</p></div>';
+  list.forEach(n => {
+    const col = { High: 'red', Medium: 'amber', Low: 'green' }[n.risk.band];
+    h += `<div class="card"><div class="row sp"><div><h2 style="margin:0">${candLink(n.c.id)}</h2><span class="sm mute">${esc(n.role.title)} · accepted ${fmtD(n.p.accepted)} · offer ${L(n.p.offerCtc)}${n.risk.hike != null ? ' (' + (n.risk.hike >= 0 ? '+' : '') + P(n.risk.hike) + '% on current)' : ''} · ${n.c.notice}-day notice · joins ${fmtD(n.p.joinDate)} · fee ${L(n.p.offerCtc * E.FEE_RATE)}</span></div><span class="chip ${col}">${n.risk.band} risk · ${n.risk.score}</span></div>`;
+    h += `<div class="g2" style="margin-top:10px"><div><table class="sm"><tbody>${n.risk.points.length ? n.risk.points.map(x => `<tr><td>${esc(x[1])}</td><td class="n" style="color:var(--red)">+${x[0]}</td></tr>`).join('') : '<tr><td class="mute">No risk signals</td><td></td></tr>'}</tbody></table><p class="sm mute">Last contact ${fmtD(n.p.lastContact || n.p.accepted)} (${n.risk.silentDays === 0 ? 'today' : n.risk.silentDays === 1 ? '1 day ago' : n.risk.silentDays + ' days ago'}). Counteroffer answer on the first call: ${esc(n.p.counteroffer || 'not asked')}.</p>${bar(n.risk.score, col === 'red' ? 'r' : col === 'amber' ? 'a' : 'gr')}</div>`;
+    h += `<div><b class="sm" style="color:var(--gold2)">Check-in plan</b><ul class="plan">${n.risk.plan.map(x => `<li class="${x.done ? 'done' : ''}"><b>${fmtD(x.date)}</b> · ${esc(x.what)}</li>`).join('')}</ul></div></div></div>`;
+  });
+  h += '<div class="card plain sm mute"><b style="color:var(--ink)">How the score works</b> (0–100): no contact for 7+ days +30 · would consider a counteroffer +30 (unsure +20) · 90-day notice +15 · hike under 25% +15 · no founder call since the offer +10. 50+ is High, 25–49 Medium.</div>';
+  $('main').innerHTML = h;
+};
+
+// ---------------- Revenue ----------------
+V.revenue = () => {
+  const fc = S.forecast.filter(f => inRole(f.role.id)), sum = k => fc.reduce((a, f) => a + f[k], 0);
+  let h = head('Fees & forecast', `The account is paid ${P(E.FEE_RATE)}% of first-year pay, only when a hire joins. This view separates what is promised, what is likely, and what is at risk.`);
+  h += '<div class="kpis">' + kpi(L(sum('atStake')), 'at stake if every role fills at band midpoint') + kpi(L(sum('secured')), 'on accepted offers', 1) + kpi(L(sum('atRisk')), 'of that, on high-risk offers') + kpi(E.round1(sum('expHires')) + ' of ' + fc.reduce((a, f) => a + f.role.openings, 0), 'hires expected (forecast)') + kpi(L(sum('expFee')), 'expected fee (forecast)', 1) + '</div>';
+  const max = Math.max(...fc.map(f => f.atStake), 1);
+  h += '<div class="card"><h2>By role</h2><div class="scroll"><table><thead><tr><th>Role</th><th class="n">At stake</th><th class="n">Accepted</th><th class="n">At risk</th><th class="n">Expected hires</th><th class="n">Expected fee</th><th style="width:26%">Expected vs at stake</th></tr></thead><tbody>' +
+    fc.map(f => `<tr><td><b>${esc(f.role.title)}</b> <span class="dim">(${f.role.openings})</span></td><td class="n">${L(f.atStake)}</td><td class="n">${L(f.secured)}</td><td class="n" style="color:${f.atRisk ? 'var(--red)' : 'inherit'}">${L(f.atRisk)}</td><td class="n">${E.round1(f.expHires)}</td><td class="n" style="color:var(--gold2)">${L(f.expFee)}</td><td><div class="bar" style="height:9px;width:${100 * f.atStake / max}%"><i style="width:${f.atStake ? 100 * f.expFee / f.atStake : 0}%"></i></div></td></tr>`).join('') + '</tbody></table></div><p class="sm dim">Bar length = fee at stake; the gold part = expected fee.</p></div>';
+  h += `<div class="g2"><div class="card plain sm"><h2>How the forecast works</h2>Each person still in a search gets a chance of joining: the benchmark rates still ahead of them, multiplied. For example, a profile waiting on the founder: ${P(E.BENCH.founderYes)}% × ${P(E.BENCH.offer)}% × ${P(E.BENCH.accept)}% × ${P(E.JOIN_RATE)}% join = ${(100 * E.BENCH.founderYes * E.BENCH.offer * E.BENCH.accept * E.JOIN_RATE).toFixed(1)}%. Chances are added per role, capped at the openings, and priced at the band midpoint. People whose 3-step sequence ended with no reply count as zero.</div><div class="card plain sm"><h2>What moves the number</h2>The biggest lever is usually not more sourcing. Fixing a brief nobody fits, or getting the founder to decide on waiting profiles, moves people to the stages where a hire is most likely. If a hire leaves in the first 60 days a free replacement is owed, so a weak match costs real money.</div></div>`;
+  $('main').innerHTML = h;
+};
+
+// ---------------- Founder update ----------------
+V.update = () => {
+  let h = head('Founder update', 'A short weekly note, written from the same numbers as every other view. It says where each search stands and ends with exactly what we need from the founder.');
+  h += `<div class="card"><div class="row sp"><h2>Weekly note</h2><button class="btn solid" id="cpn">Copy note</button></div><pre class="note">${esc(S.note)}</pre></div>`;
+  const n = S.notice[0];
+  let msg = null;
+  if (n) {
+    msg = `Hi ${firstName(n.c.name)}, a quick check-in from my side. How is the notice period going, and has anything changed at your current company? ${firstName(S.client.founder)} would like a short call this week to walk you through your first project. Does Thursday or Friday work for you?`;
+    h += `<div class="card"><div class="row sp"><h2>Check-in message for the highest-risk hire (${esc(n.c.name)})</h2><button class="btn" id="cpm">Copy</button></div><pre class="note">${esc(msg)}</pre></div>`;
+  }
+  $('main').innerHTML = h;
+  $('cpn').onclick = function () { copy(S.note, this); };
+  if (msg) $('cpm').onclick = function () { copy(msg, this); };
+};
+
+// ---------------- Data ----------------
+V.data = () => {
+  const own = S.source !== 'sample', c = { roles: DS.roles.length, candidates: DS.candidates.length, pipeline: DS.pipeline.length, touches: DS.touches.length };
+  let h = head('Your data', 'Download the synthetic dataset, or upload your own Excel file in the same layout and every view recalculates from it. Files are read inside your browser and are not sent anywhere.');
+  h += `<div class="g2"><div class="card"><h2>Download</h2><p class="sm mute">The workbook has an About sheet, a data dictionary and five data sheets (Client, Roles, Candidates, Pipeline, Touches). The template has the same layout with one example row per sheet.</p><div class="row"><a class="btn solid" href="data/hiring_command_center_dataset.xlsx" download>Synthetic dataset (.xlsx)</a><a class="btn" href="data/hiring_command_center_template.xlsx" download>Blank template (.xlsx)</a></div><div class="row" style="margin-top:10px"><button class="btn" id="dlCur">Download the data now loaded</button></div><p class="sm dim" id="dlMsg">${window.self !== window.top ? 'This embedded preview blocks downloads. Get the files from the GitHub repo (docs/data) or the copies sent with this demo.' : 'CSV versions are in docs/data/csv/ on GitHub.'}</p></div>`;
+  h += `<div class="card"><h2>Upload</h2><div class="drop" id="drop"><p style="margin:0 0 10px">Drop an .xlsx file here, or CSVs named roles.csv, candidates.csv, pipeline.csv, touches.csv</p><label class="btn solid">Choose file(s)<input type="file" id="file" accept=".xlsx,.xls,.csv" multiple hidden></label></div><div id="rep"></div>${own ? '<button class="btn" id="reset" style="margin-top:10px">Go back to the synthetic sample</button>' : ''}</div></div>`;
+  h += `<div class="card"><h2>Loaded now</h2><div class="kpis" style="margin:0"><div class="kpi"><b style="font-size:15px;word-break:break-all;line-height:1.3;display:block">${esc(own ? S.source : 'Synthetic sample')}</b><span>source</span></div>${kpi(c.roles, 'roles')}${kpi(c.candidates, 'candidates')}${kpi(c.pipeline, 'pipeline rows')}${kpi(c.touches, 'touches')}${kpi(S.asOf, '"today" for the analysis')}</div></div>`;
+  h += '<div class="card"><h2>What each sheet needs</h2><p class="sm mute">Only <b>Roles</b> and <b>Candidates</b> are required. With just those two, Brief check, Matches and Candidates work. Add <b>Pipeline</b> and <b>Touches</b> for search health, follow-ups, notice watch, the calendar and the forecast. Column names are matched loosely (capitals and spaces do not matter). Pay is in lakh ₹ a year. Dates are YYYY-MM-DD or DD/MM/YYYY.</p><div class="scroll"><table class="sm"><thead><tr><th>Sheet</th><th>Column</th><th>Required</th><th>Meaning</th><th>Example</th></tr></thead><tbody>' +
+    E.dictionary().slice(1).map(r => `<tr><td>${esc(r[0])}</td><td><code>${esc(r[1])}</code></td><td>${r[2] ? '<span class="chip gold">yes</span>' : ''}</td><td>${esc(r[3])}</td><td class="dim">${esc(r[4])}</td></tr>`).join('') + '</tbody></table></div></div>';
+  $('main').innerHTML = h;
+  if (lastReport) showReport(lastReport);
+  $('file').onchange = e => readFiles([...e.target.files]);
+  const dr = $('drop');
+  dr.ondragover = e => { e.preventDefault(); dr.classList.add('over'); }; dr.ondragleave = () => dr.classList.remove('over');
+  dr.ondrop = e => { e.preventDefault(); dr.classList.remove('over'); readFiles([...e.dataTransfer.files]); };
+  if ($('reset')) $('reset').onclick = () => { store.del('sd-dataset'); lastReport = null; load(E.generate()); render(); };
+  $('dlCur').onclick = () => {
+    try { if (!window.XLSX) throw 0; const wb = XLSX.utils.book_new(), sh = E.toSheets(DS); Object.keys(sh).forEach(k => XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(sh[k]), k)); XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(E.dictionary()), 'Data dictionary'); XLSX.writeFile(wb, 'hiring_command_center_' + (own ? 'my_data' : 'synthetic') + '.xlsx'); $('dlMsg').textContent = 'Download started.'; }
+    catch (e) { $('dlMsg').textContent = 'This preview blocks downloads. Open the GitHub Pages version to download.'; }
+  };
+};
+function readFiles(files) {
+  if (!files.length) return;
+  if (!window.XLSX) { lastReport = { errors: ['The Excel reader did not load. Refresh the page and try again.'], warnings: [] }; showReport(lastReport); return; }
+  const book = {}; let left = files.length; const name = files.map(f => f.name).join(', ');
+  files.forEach(f => {
+    const r = new FileReader();
+    r.onload = () => {
+      try {
+        const wb = XLSX.read(new Uint8Array(r.result), { type: 'array' });
+        if (/\.csv$/i.test(f.name)) { const base = f.name.replace(/\.csv$/i, ''); const k = ['Roles', 'Candidates', 'Pipeline', 'Touches', 'Client'].find(s => base.toLowerCase().includes(s.toLowerCase())) || base; book[k] = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, defval: '', raw: true }); }
+        else wb.SheetNames.forEach(n => book[n] = XLSX.utils.sheet_to_json(wb.Sheets[n], { header: 1, defval: '', raw: true }));
+      } catch (e) { book.__err = 'Could not read ' + f.name + '. Is it a real Excel or CSV file?'; }
+      if (--left === 0) finish();
+    };
+    r.onerror = () => { book.__err = 'Could not open ' + f.name + '.'; if (--left === 0) finish(); };
+    r.readAsArrayBuffer(f);
+  });
+  function finish() {
+    if (book.__err) { lastReport = { errors: [book.__err], warnings: [] }; showReport(lastReport); return; }
+    const res = E.fromSheets(book, name);
+    lastReport = res.report;
+    if (res.dataset) {
+      try { load(res.dataset); } catch (e) { lastReport = { errors: ['The file loaded but could not be analysed: ' + e.message], warnings: res.report.warnings }; load(E.generate()); render(); return; }
+      if (!store.set('sd-dataset', JSON.stringify(res.dataset))) res.report.warnings.push('Your browser would not keep the file for next time; it stays loaded until you close the page.');
+      roleF = 'all'; render();
+    } else showReport(res.report);
+  }
+}
+function showReport(r) {
+  const el = $('rep'); if (!el) return;
+  el.innerHTML = (r.errors.length ? r.errors.map(e => `<div class="msg err">${esc(e)}</div>`).join('') : `<div class="msg ok">Loaded ${esc(r.file)}: ${r.counts.roles} roles, ${r.counts.candidates} candidates, ${r.counts.pipeline} pipeline rows, ${r.counts.touches} touches. Every view now uses this data.</div>`) +
+    (r.warnings.length ? `<div class="msg warn"><b>${r.warnings.length} note${r.warnings.length > 1 ? 's' : ''}</b><br>${r.warnings.slice(0, 12).map(esc).join('<br>')}${r.warnings.length > 12 ? '<br>…and ' + (r.warnings.length - 12) + ' more' : ''}</div>` : '');
+}
+
+// ---------------- Method ----------------
+V.method = () => {
+  let h = head('How it works', 'One JavaScript file, <code>engine.js</code>, computes every number from whatever dataset is loaded. The rules are simple on purpose: a founder or a recruiter must be able to check each one.');
+  h += `<div class="g2"><div class="card"><h2>Match score (out of 100)</h2><p class="sm">Must-have skills 35 · nice-to-have 10 · experience 20 (loses 5 per year outside the range) · pay fit 15 (falls to 0 at 30% above the band) · location 10 (7 if willing to relocate) · domain 10 (5 for a nearby finance domain). On Matches you can change the weights; the score is rescaled to 100.</p></div>
+  <div class="card"><h2>Brief check</h2><p class="sm">Counts the pool through each hard condition: all must-haves, minimum years, expected pay at or below the band top, and location. Trade-offs change one condition at a time. Under 5 people per opening is "rethink", under 15 is "thin".</p></div>
+  <div class="card"><h2>Search health</h2><p class="sm">Each stage against a benchmark: reply ${P(E.BENCH.reply)}%, interested ${P(E.BENCH.interest)}%, sent to founder ${P(E.BENCH.screen)}%, founder yes ${P(E.BENCH.founderYes)}%, offer ${P(E.BENCH.offer)}%, accept ${P(E.BENCH.accept)}%. A stage is judged once ${E.MIN_N}+ people reach it. Under half the benchmark is Stuck, under three quarters is Watch. 3+ profiles waiting on the founder, or a brief nobody fits, also means Watch.</p></div>
+  <div class="card"><h2>Notice-period risk</h2><p class="sm">No contact for 7+ days +30 · would consider a counteroffer +30 (unsure +20) · 90-day notice +15 · hike under 25% +15 · no founder call since the offer +10. 50+ High, 25–49 Medium. Check-ins every 14 days from acceptance to joining.</p></div>
+  <div class="card"><h2>Today</h2><p class="sm">1: could lose a hire today (high-risk offer, unconfirmed interview today or tomorrow, open offer question). 2: waiting on us or the founder. 3: stuck search or impossible brief. 4: routine follow-ups. Bigger fee first inside each group.</p></div>
+  <div class="card"><h2>Fees and forecast</h2><p class="sm">Fee = ${P(E.FEE_RATE)}% of first-year pay. At stake = band midpoint × openings. Expected = each person's chance of joining (benchmark rates still ahead × ${P(E.JOIN_RATE)}% join rate), summed per role, capped at openings.</p></div></div>`;
+  h += '<div class="card plain sm"><b style="color:var(--gold2)">What is honest to claim.</b> The sample data is synthetic, and some problems were planted on purpose so the console has something to catch: an over-specified senior brief, a pay band below market, a founder who rejects every profile and a founder who is slow to give feedback. Benchmarks are rough industry figures. Scores are rules, not a trained model. Outreach messages are filled templates; in real use an AI model would draft them and read replies, with a person approving before anything is sent, and data would come from the ATS and outreach tools.</div>';
+  $('main').innerHTML = h;
+};
+
+// ---------------- Candidate drawer ----------------
+function openCand(id) {
+  const c = S.byCand[id]; if (!c) return;
+  const rows = S.pipeline.filter(p => p.cand === id), tch = S.touches.filter(t => t.cand === id).sort((a, b) => a.date < b.date ? -1 : 1);
+  const scores = S.roles.map(r => ({ r, s: E.scoreCandidate(c, r) })).sort((a, b) => b.s.total - a.s.total);
+  const top = (rows.length && scores.find(x => x.r.id === (rows.find(p => inRole(p.role)) || rows[0]).role)) || (roleF !== 'all' && scores.find(x => x.r.id === roleF)) || scores[0];
+  const role = top.r, n = S.notice.find(x => x.c.id === id), nxt = n && n.risk.plan.find(x => !x.done);
+  let h = `<button class="btn x" id="cx">Close</button><h1 style="margin-top:0">${esc(c.name)}</h1><p class="mute" style="margin-top:0">${esc(c.title)} · ${esc(c.domain)} · ${c.years} yrs · ${esc(c.city)}${c.relocate ? ' (open to relocate)' : ''}</p>`;
+  h += '<div class="kpis">' + kpi(c.ctc == null ? '–' : L(c.ctc), 'current pay') + kpi(L(c.expected), 'expects') + kpi(c.notice + 'd', 'notice') + kpi(c.lastActive == null ? '–' : c.lastActive + 'd', 'since last active') + '</div>';
+  h += `<div class="skills" style="margin-bottom:14px">${c.skills.map(s => `<span class="${role.must.concat(role.nice).some(m => m.toLowerCase() === s.toLowerCase()) ? 'hit' : ''}">${esc(s)}</span>`).join('')}</div>`;
+  if (n) h += `<div class="card"><div class="row sp"><h2 style="margin:0">Notice-period risk</h2><span class="chip ${{ High: 'red', Medium: 'amber', Low: 'green' }[n.risk.band]}">${n.risk.band} · ${n.risk.score}</span></div><p class="sm">${n.risk.points.map(x => esc(x[1]) + ' (+' + x[0] + ')').join(' · ') || 'No risk signals'}</p><p class="sm mute">Joins ${fmtD(n.p.joinDate)}.${nxt ? ' Next check-in: ' + esc(nxt.what) + ' on ' + fmtD(nxt.date) + '.' : ''}</p></div>`;
+  h += '<div class="card"><h2>Fit for each role</h2><table class="sm"><tbody>' + scores.map(x => `<tr><td>${esc(x.r.title)}</td><td style="width:40%">${bar(x.s.total, x.s.total >= 80 ? '' : 'a')}</td><td class="n"><b style="color:var(--gold2)">${x.s.total}</b></td></tr>`).join('') + '</tbody></table>';
+  h += `<p class="sm" style="margin-bottom:0"><b>${esc(role.title)}:</b> ${esc(top.s.reasons.join(' · '))}</p><table class="sm" style="margin-top:6px"><tbody>${Object.keys(E.WEIGHTS).map(k => `<tr><td class="mute">${NAMES[k]}</td><td class="n">${top.s.parts[k]} / ${E.WEIGHTS[k]}</td></tr>`).join('')}</tbody></table></div>`;
+  if (rows.length) h += '<div class="card"><h2>Pipeline</h2><table class="sm"><tbody>' + rows.map(p => `<tr><td>${esc(roleName(p.role))}</td><td><span class="chip ${E.LOST.includes(p.stage) ? 'grey' : 'gold'}">${esc(p.stage)}</span></td><td class="mute">${[['contacted', p.contacted], ['replied', p.replied], ['to founder', p.sentToFounder], ['interview', p.interview], ['offer', p.offerDate], ['accepted', p.accepted]].filter(x => x[1]).map(x => x[0] + ' ' + fmtD(x[1])).join(' → ')}${p.why ? '<br>' + esc(p.why) : ''}${p.question ? '<br>' + esc(p.question) : ''}</td></tr>`).join('') + '</tbody></table></div>';
+  if (tch.length) h += '<div class="card"><h2>Messages</h2><ul class="plan">' + tch.map(t => `<li class="${t.type === 'reply' ? 'done' : ''}"><b>${fmtD(t.date)}</b> · ${t.type === 'reply' ? 'They replied on ' : 'We sent by '}${esc(t.channel)} <span class="dim">(${esc(roleName(t.role))})</span></li>`).join('') + '</ul></div>';
+  const hard = role.hard || 'owning ' + role.title.toLowerCase() + ' work from day one.';
+  const dom = c.domain ? 'in ' + (c.domain === c.domain.toUpperCase() ? c.domain : c.domain.toLowerCase()) + ' ' : '';
+  const msg = `Hi ${firstName(c.name)}, I'm ${S.client.account_manager || 'Rohit'}. I help ${S.client.name}${S.client.stage ? ' (' + String(S.client.stage).split(',')[0] + ')' : ''} hire their ${role.title}.\n\nI'm reaching out because of your ${c.years} years ${dom}as ${/^[AEIOU]/i.test(c.title || 'a') ? 'an' : 'a'} ${c.title || 'analyst'}${top.s.mustHit.length ? ', especially ' + top.s.mustHit.slice(0, 2).join(' and ') : ''}.\n\nThe hard part of this role: ${hard}\n\nThe band is ${L(role.band[0])}–${L(role.band[1])}. Open to a 15-minute call this week to hear what you'd want in your next move?`;
+  h += `<div class="card"><div class="row sp"><h2 style="margin:0">First outreach for ${esc(role.title)}</h2><button class="btn" id="cpo">Copy</button></div><pre class="note" style="margin-top:10px">${esc(msg)}</pre><p class="sm dim">Order: why them, the hard problem, the pay range, then a small ask. Filled from their own data.</p></div>`;
+  $('drawer').innerHTML = h; $('drawer').classList.add('open'); $('veil').classList.add('open'); $('drawer').scrollTop = 0;
+  $('cx').onclick = closeCand; $('cpo').onclick = function () { copy(msg, this); }; $('cx').focus();
+}
+function closeCand() { $('drawer').classList.remove('open'); $('veil').classList.remove('open'); }
+
+render();
+}
+</script>
+</body>
+</html>
