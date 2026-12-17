@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hiring Command Center · account manager console</title>
+<title>Hiring Command Center · Search operations console</title>
 <meta name="claude:search" content="A working console for a recruiting account manager running hiring searches for a startup founder. It checks whether a brief is realistic, ranks candidates with an explainable score, tracks every search stage against benchmarks, follow-ups, notice-period drop-out risk, fees and today's priorities. Runs on a synthetic sample or an uploaded Excel workbook. Black dashboard with indigo and teal accents.">
 <meta name="description" content="An account manager's console for outbound hiring searches: brief check, explainable matching, search health, follow-ups, notice-period risk, revenue forecast. Runs on synthetic data or your own Excel file.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,9 +18,10 @@ a{color:var(--gold2)}
 button,input,select{font:inherit;color:inherit}
 .app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh;background:linear-gradient(to right,var(--p1) 231px,var(--goldl) 231px,var(--goldl) 232px,var(--bg) 232px)}
 aside{background:var(--p1);border-right:1px solid var(--goldl);padding:18px 12px;position:sticky;top:0;height:100vh;overflow-y:auto}
-.brand{padding:4px 10px 16px;border-bottom:1px solid var(--line);margin-bottom:10px}
-.brand b{font-size:17px;letter-spacing:.01em;color:var(--gold2)}
-.brand span{display:block;font-size:12px;color:var(--mute)}
+.brand{padding:4px 8px 16px;border-bottom:1px solid var(--line);margin-bottom:10px;display:flex;gap:11px;align-items:center}
+.brand .mk{flex:none;width:34px;height:34px;border-radius:8px;border:1px solid var(--gold);display:grid;place-items:center;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--gold2);background:var(--goldf)}
+.brand b{display:block;font-size:15.5px;line-height:1.2;letter-spacing:.01em;color:var(--ink);font-weight:650}
+.brand span{display:block;font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.09em;margin-top:3px}
 .grp{font-size:11px;color:var(--dim);padding:12px 10px 4px}
 .nv{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:7px;padding:7px 10px;color:var(--mute);cursor:pointer;font-size:13.5px}
 .nv:hover{background:var(--p2);color:var(--ink)}
@@ -75,11 +76,33 @@ pre.note{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);
 .plan li{position:relative;padding:3px 0 3px 20px;font-size:13px}
 .plan li:before{content:"";position:absolute;left:3px;top:9px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--gold)}
 .plan li.done{color:var(--dim)}.plan li.done:before{background:var(--gold)}
-.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(128px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px}
 .col{background:var(--p1);border:1px solid var(--line);border-radius:var(--r);padding:10px;min-height:120px}
 .col h3{font-size:12.5px;margin:0 0 8px;display:flex;justify-content:space-between;color:var(--gold2);font-weight:600}
 .cardlet{background:var(--p2);border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin-bottom:6px;cursor:pointer;font-size:12.5px}
 .cardlet:hover{border-color:var(--goldl)}
+.cardlet[draggable=true]{cursor:grab}.cardlet.drag{opacity:.4}
+.col.over{border-color:var(--gold);background:var(--goldf)}
+.col .more{width:100%;margin-top:4px}
+.mv{font-size:11.5px;color:var(--teal)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.dayb{background:var(--p1);border:1px solid var(--line);border-radius:var(--r);padding:10px 8px;text-align:center;color:var(--ink);cursor:pointer;font:inherit}
+.dayb b{display:block;font-size:22px;line-height:1.1;color:var(--gold2)}.dayb span{display:block;font-size:11.5px;color:var(--mute)}
+.dayb.on{border-color:var(--gold);background:var(--goldf)}.dayb.zero b{color:var(--dim)}
+.prog{height:8px;background:var(--p3);border-radius:5px;overflow:hidden;margin:10px 0 0}.prog i{display:block;height:100%;background:var(--teal)}
+.tgrp h2{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tgrp h2 .dot{width:9px;height:9px;border-radius:50%}
+.task{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:12px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+.tgrp h2+.task{border-top:0}
+.task input{width:18px;height:18px;margin-top:2px;accent-color:var(--gold)}
+.task .t{font-size:14.5px;font-weight:550}.task .w{font-size:12.5px;color:var(--mute);margin-top:2px}
+.task.done .t{text-decoration:line-through;color:var(--dim)}.task.done .w{opacity:.5}
+.task .fee{font-size:13px;color:var(--gold2);white-space:nowrap}
+.nw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,1.3fr) auto;gap:16px;align-items:start}
+.nw .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--dim);margin-bottom:3px}
+.nw ul{margin:0;padding-left:16px;font-size:13.5px}
+details.more summary{cursor:pointer;color:var(--gold2);font-size:13px;margin-top:10px}
+@media (max-width:980px){.days{grid-template-columns:repeat(4,minmax(0,1fr))}.nw{grid-template-columns:1fr}}
 .cardlet b{display:block;font-weight:600;font-size:13px}
 .skills span{display:inline-block;font-size:11.5px;border:1px solid var(--line);border-radius:12px;padding:1px 8px;margin:2px 4px 2px 0;color:var(--mute)}
 .skills span.hit{border-color:var(--goldl);color:var(--gold2)}
@@ -137,8 +160,36 @@ const L = x => '₹' + E.round1(x).toFixed(1) + 'L', P = E.pct;
 const firstName = n => { const w = String(n || '').trim().split(/\s+/); return /^(dr|mr|mrs|ms|prof)\.?$/i.test(w[0]) && w[1] ? w[0] + ' ' + w[1] : w[0]; };
 const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }, del(k) { try { localStorage.removeItem(k); } catch (e) {} } };
 
-let DS, S, roleF = 'all', lastReport = null;
-function load(ds) { DS = ds; S = E.analyze(ds); if (roleF !== 'all' && !S.roleById[roleF]) roleF = 'all'; }
+let DS, S, roleF = 'all', lastReport = null, moves = {};
+const movesKey = ds => 'hcc-moves|' + ds.source + '|' + ds.asOf;
+const COLSTAGE = { 'Contacted': 'contacted', 'Replied': 'replied', 'Interested': 'interested', 'With founder': 'awaiting founder', 'Interviews': 'interview booked', 'Offer': 'offer pending', 'Accepted': 'accepted' };
+const LOSTFOR = s => { const r = E.STAGES[s] || 0; return r <= 1 ? 'not interested' : r <= 3 ? 'screen fail' : r <= 5 ? 'founder no' : r === 6 ? 'offer declined' : 'dropped'; };
+// Moving a card fills the dates the new stage needs (as of "today") and clears the ones it no longer has.
+function applyMove(ds, p, to) {
+  const asOf = ds.asOf, c = ds.candidates.find(x => x.id === p.cand), role = ds.roles.find(x => x.id === p.role);
+  if (!c || !role) return;
+  if (E.LOST.includes(to)) { p.stage = to; p.why = 'Closed on the pipeline board'; delete p.nextStep; delete p.awaitingUs; return; }
+  const r = E.STAGES[to];
+  p.stage = to; delete p.why;
+  if (r >= 1) { delete p.nextStep; if (!p.replied) { p.replied = asOf; p.channel = p.channel || 'Email'; } }
+  if (r === 1) p.awaitingUs = true; else delete p.awaitingUs;
+  if (r >= 4) p.sentToFounder = p.sentToFounder || asOf; else delete p.sentToFounder;
+  if (r >= 5) { if (!p.interview) { p.interview = E.addDays(asOf, 2); p.confirmed = false; } } else { delete p.interview; delete p.confirmed; }
+  if (r >= 6) { p.offerDate = p.offerDate || asOf; p.offerCtc = p.offerCtc || E.round1(Math.min(role.band[1], Math.max(role.band[0], c.expected))); } else { delete p.offerDate; delete p.offerCtc; delete p.question; }
+  if (r >= 7) { if (!p.accepted) { p.accepted = asOf; p.lastContact = asOf; p.hmCall = false; } p.joinDate = p.joinDate || E.addDays(p.accepted, c.notice); delete p.question; }
+  else { delete p.accepted; delete p.joinDate; delete p.lastContact; delete p.counteroffer; delete p.hmCall; }
+}
+function load(ds) {
+  DS = ds; try { moves = JSON.parse(store.get(movesKey(ds)) || '{}'); } catch (e) { moves = {}; }
+  Object.keys(moves).forEach(k => { const [r, c] = k.split('|'); const p = ds.pipeline.find(x => x.role === r && x.cand === c); if (p) applyMove(ds, p, moves[k]); });
+  S = E.analyze(ds); if (roleF !== 'all' && !S.roleById[roleF]) roleF = 'all';
+}
+function moveCard(role, cand, to) {
+  const p = DS.pipeline.find(x => x.role === role && x.cand === cand); if (!p || p.stage === to) return;
+  applyMove(DS, p, to); moves[role + '|' + cand] = to; store.set(movesKey(DS), JSON.stringify(moves));
+  S = E.analyze(DS); render(true);
+}
+function undoMoves() { store.del(movesKey(DS)); const saved = store.get('sd-dataset'); let ds = null; if (saved) { try { ds = JSON.parse(saved); } catch (e) {} } load(ds || E.generate()); render(true); }
 const saved = store.get('sd-dataset');
 if (saved) { try { load(JSON.parse(saved)); } catch (e) { store.del('sd-dataset'); load(E.generate()); } } else load(E.generate());
 
@@ -153,7 +204,7 @@ const wkday = s => new Date(s + 'T00:00:00Z').toLocaleDateString('en-GB', { week
 const TIERC = ['', 'red', 'amber', 'gold', 'grey'];
 
 const NAV = [
-  ['Command', [['overview', 'Overview'], ['today', 'Today', () => S.today.filter(t => t.tier === 1).length], ['calendar', 'Next 3 weeks', () => S.calendar.length]]],
+  ['Command', [['overview', 'Overview'], ['today', 'Tasks', () => S.today.filter(t => t.tier === 1).length], ['calendar', 'Next 3 weeks', () => S.calendar.length]]],
   ['Searches', [['health', 'Search health', () => S.summary.red], ['brief', 'Brief check'], ['board', 'Pipeline board'], ['planner', 'Funnel planner']]],
   ['People', [['candidates', 'Candidates', () => S.candidates.length], ['matches', 'Matches'], ['follow', 'Follow-ups'], ['notice', 'Notice-period watch', () => S.notice.filter(n => n.risk.band === 'High').length]]],
   ['Business', [['revenue', 'Fees & forecast'], ['update', 'Founder update']]],
@@ -163,7 +214,7 @@ const HOT = { today: 1, health: 1, notice: 1 };
 let view = (location.hash || '#overview').slice(1);
 
 function shell() {
-  $('nav').innerHTML = '<div class="brand"><b>Hiring Command Center</b><span>Account manager console</span></div>' + NAV.map(([g, items]) => `<div class="grp">${g}</div>` + items.map(([id, label, cnt]) => {
+  $('nav').innerHTML = '<div class="brand"><div class="mk">HCC</div><div><b>Hiring Command Center</b><span>Search operations console</span></div></div>' + NAV.map(([g, items]) => `<div class="grp">${g}</div>` + items.map(([id, label, cnt]) => {
     const c = cnt ? cnt() : null;
     return `<button class="nv ${id === view ? 'on' : ''}" data-v="${id}">${label}${c ? `<em class="${HOT[id] ? 'hot' : ''}">${c}</em>` : ''}</button>`;
   }).join('')).join('');
@@ -216,17 +267,30 @@ V.overview = () => {
 };
 
 // ---------------- Today ----------------
+let todayDay = null;
 V.today = () => {
   const key = 'sd-done-' + S.source + '-' + S.asOf; let done = {}; try { done = JSON.parse(store.get(key) || '{}'); } catch (e) {}
   const items = todayFor();
-  let h = head('Today, ' + esc(wkday(S.asOf)) + ' ' + esc(fmtD(S.asOf)), 'Sorted the way a good account manager works: first anything that could lose a hire today, then what is waiting on us or the founder, then stuck searches, then routine follow-ups. Inside each group, the bigger fee goes first. Tick items off as you go.');
-  const n1 = items.filter(t => t.tier === 1).length, open = items.filter(t => !done[t.key]).length;
-  h += '<div class="kpis">' + kpi(items.length, 'actions today') + kpi(n1, 'could lose a hire today') + kpi(open, 'still open') + kpi(L(items.reduce((a, t) => a + t.fee, 0)), 'fee attached to these actions', 1) + '</div>';
-  h += '<div class="card"><div class="row sp"><h2>Action list</h2><button class="btn" id="cp">Copy as a to-do list</button></div><div class="scroll"><table><thead><tr><th></th><th>#</th><th>Priority</th><th>Who · role</th><th>Do this</th><th>Why</th><th class="n">Fee</th></tr></thead><tbody>' +
-    items.map(t => `<tr class="${done[t.key] ? 'done' : ''}"><td><input type="checkbox" data-k="${esc(t.key)}" ${done[t.key] ? 'checked' : ''} aria-label="Done"></td><td>${t.n}</td><td><span class="chip ${TIERC[t.tier]}">${esc(t.kind)}</span></td><td class="sm"><b>${t.cand ? candLink(t.cand, t.who) : esc(t.who)}</b><br><span class="dim">${esc(t.role)}</span></td><td>${esc(t.action)}</td><td class="sm mute">${esc(t.why)}</td><td class="n">${t.fee ? L(t.fee) : '–'}</td></tr>`).join('') + '</tbody></table></div></div>';
+  const ev = S.calendar.filter(e => roleF === 'all' || S.pipeline.some(x => x.cand === e.cand && x.role === roleF));
+  const days = Array.from({ length: 7 }, (_, i) => E.addDays(S.asOf, i));
+  const dayTasks = dt => dt === S.asOf ? items.map(t => ({ key: t.key, tier: t.tier, title: t.action, who: t.who, cand: t.cand, role: t.role, why: t.why, kind: t.kind, fee: t.fee }))
+    : ev.filter(e => e.date === dt).map((e, i) => ({ key: 'ev|' + dt + '|' + i + '|' + e.text, tier: e.warn ? 1 : 2, title: e.text, cand: e.cand, kind: e.kind, why: e.kind === 'Notice check-in' ? 'Keeps an accepted hire warm until joining day.' : e.kind === 'Interview' ? 'Confirm the slot the day before.' : '', fee: 0 }));
+  if (!todayDay || !days.includes(todayDay)) todayDay = S.asOf;
+  const list = dayTasks(todayDay), doneN = list.filter(t => done[t.key]).length;
+  let h = head('Tasks', 'What to do, day by day. Today comes first and is sorted by what matters most: anything that could lose a hire, then anything waiting on us or the founder, then the rest. Tick a task when it is done.');
+  h += '<div class="days">' + days.map(dt => { const n = dayTasks(dt).length; return `<button class="dayb ${dt === todayDay ? 'on' : ''} ${n ? '' : 'zero'}" data-day="${dt}"><span>${dt === S.asOf ? 'Today' : esc(wkday(dt).slice(0, 3))}</span><b>${n}</b><span>${esc(fmtD(dt))}</span></button>`; }).join('') + '</div>';
+  h += `<div class="card"><div class="row sp"><div><h2 style="margin:0">${todayDay === S.asOf ? 'Today' : esc(wkday(todayDay))}, ${esc(fmtD(todayDay))}</h2><span class="sm mute">${doneN} of ${list.length} done</span></div><button class="btn" id="cp">Copy as a to-do list</button></div><div class="prog"><i style="width:${list.length ? 100 * doneN / list.length : 0}%"></i></div></div>`;
+  const groups = todayDay === S.asOf ? [[1, 'Do first', 'could lose a hire today', 'var(--red)'], [2, 'Then', 'waiting on us or the founder', 'var(--amb)'], [3, 'When you have time', 'stuck searches and routine follow-ups', 'var(--gold)']] : [[1, 'Needs attention', '', 'var(--red)'], [2, 'Planned', '', 'var(--gold)']];
+  const grp = t => Math.min(t.tier, groups.length);
+  if (!list.length) h += '<div class="card"><p class="mute" style="margin:0">Nothing planned for this day.</p></div>';
+  groups.forEach(([g, name, sub, col]) => {
+    const ts = list.filter(t => grp(t) === g); if (!ts.length) return;
+    h += `<div class="card tgrp"><h2><span class="dot" style="background:${col}"></span>${name} <span class="sm mute" style="font-weight:400">${sub ? esc(sub) + ' · ' : ''}${ts.length} task${ts.length > 1 ? 's' : ''}</span></h2>` + ts.map(t => `<div class="task ${done[t.key] ? 'done' : ''}"><input type="checkbox" data-k="${esc(t.key)}" ${done[t.key] ? 'checked' : ''} aria-label="Done"><div><div class="t">${esc(t.title)}</div><div class="w">${esc(t.kind)}${t.cand && t.who ? ' · ' + candLink(t.cand, t.who) : ''}${t.role ? ' · ' + esc(t.role) : ''}${t.why ? ' · ' + esc(t.why) : ''}</div></div><div class="fee">${t.fee ? L(t.fee) : ''}</div></div>`).join('') + '</div>';
+  });
   $('main').innerHTML = h;
+  document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { todayDay = b.dataset.day; render(true); });
   document.querySelectorAll('input[data-k]').forEach(c => c.onchange = () => { done[c.dataset.k] = c.checked; store.set(key, JSON.stringify(done)); render(true); });
-  $('cp').onclick = function () { copy(items.map(t => `${done[t.key] ? '[x]' : '[ ]'} ${t.n}. ${t.kind} (${t.role}, ${t.who}): ${t.action}`).join('\n'), this); };
+  $('cp').onclick = function () { copy(list.map((t, i) => `${done[t.key] ? '[x]' : '[ ]'} ${i + 1}. ${t.title}${t.role ? ' (' + t.role + ')' : ''}`).join('\n'), this); };
 };
 function copy(text, btn) { const ok = () => { btn.textContent = 'Copied'; }; try { navigator.clipboard.writeText(text).then(ok, () => fallbackCopy(text, btn)); } catch (e) { fallbackCopy(text, btn); } }
 function fallbackCopy(text, btn) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); btn.textContent = 'Copied'; } catch (e) { btn.textContent = 'Select and copy manually'; } t.remove(); }
@@ -294,18 +358,37 @@ V.brief = () => {
 
 // ---------------- Pipeline board ----------------
 let boardQ = '';
+let boardOpen = {};
 V.board = () => {
   const rows = S.pipeline.filter(p => inRole(p.role) && S.byCand[p.cand] && (!boardQ || S.byCand[p.cand].name.toLowerCase().includes(boardQ)));
-  let h = head('Pipeline board', 'Everyone we have contacted, by stage. Cards show the match score in gold; click one for the full profile and history.');
-  h += `<div class="row" style="margin-bottom:12px"><input type="search" id="bq" placeholder="Search a name" value="${esc(boardQ)}" style="width:240px"><span class="sm mute">${rows.length} people${roleF === 'all' ? ' across all roles' : ''}</span></div><div class="board">`;
+  const nMoves = Object.keys(moves).length;
+  let h = head('Pipeline board', 'Everyone we have contacted, by stage. <b>Drag a card to another column</b> when someone replies, says yes or drops out, and every view updates: tasks, search health, the forecast and the notice watch. Click a card for the full profile.');
+  h += `<div class="row" style="margin-bottom:12px"><input type="search" id="bq" placeholder="Search a name" value="${esc(boardQ)}" style="width:240px"><span class="sm mute">${rows.length} people${roleF === 'all' ? ' across all roles' : ''}</span>${nMoves ? `<span class="sm mv">${nMoves} card${nMoves > 1 ? 's' : ''} moved by you</span><button class="btn" id="undoMv">Undo my moves</button>` : ''}</div><div class="board">`;
   E.BOARD.forEach(([name, stages]) => {
-    const list = rows.filter(p => stages.includes(p.stage)).map(p => ({ p, c: S.byCand[p.cand], s: E.scoreCandidate(S.byCand[p.cand], S.roleById[p.role]).total })).sort((a, b) => b.s - a.s);
-    const cap = name === 'Contacted' || name === 'Closed' ? 12 : 30;
-    h += `<div class="col"><h3><span>${name}</span><span>${list.length}</span></h3>` + list.slice(0, cap).map(x => `<div class="cardlet" data-cand="${esc(x.c.id)}"><b>${esc(x.c.name)}</b><span class="dim">${esc(roleName(x.p.role))}</span><div class="row sp"><span class="${E.LOST.includes(x.p.stage) ? 'dim' : 'mute'}">${esc(x.p.stage)}</span><span style="color:var(--gold2)">${x.s}</span></div></div>`).join('') + (list.length > cap ? `<div class="sm dim">+ ${list.length - cap} more</div>` : '') + '</div>';
+    const list = rows.filter(p => stages.includes(p.stage)).map(p => ({ p, c: S.byCand[p.cand], s: E.scoreCandidate(S.byCand[p.cand], S.roleById[p.role]).total })).sort((a, b) => (moves[b.p.role + '|' + b.p.cand] ? 1 : 0) - (moves[a.p.role + '|' + a.p.cand] ? 1 : 0) || b.s - a.s);
+    const cap = boardOpen[name] ? 1e9 : (name === 'Contacted' || name === 'Closed' ? 12 : 30);
+    h += `<div class="col" data-col="${esc(name)}"><h3><span>${name}</span><span>${list.length}</span></h3>` + list.slice(0, cap).map(x => { const k = x.p.role + '|' + x.p.cand; return `<div class="cardlet" draggable="true" data-cand="${esc(x.c.id)}" data-role="${esc(x.p.role)}"><b>${esc(x.c.name)}</b><span class="dim">${esc(roleName(x.p.role))}</span><div class="row sp"><span class="${E.LOST.includes(x.p.stage) ? 'dim' : 'mute'}">${esc(x.p.stage)}${moves[k] ? ' <span class="mv">· moved</span>' : ''}</span><span style="color:var(--gold2)">${x.s}</span></div></div>`; }).join('') + (list.length > cap ? `<button class="btn more" data-open="${esc(name)}">Show ${list.length - cap} more</button>` : '') + '</div>';
   });
-  h += '</div>';
+  h += '</div><p class="sm dim">Moves are saved in this browser and never change your file. On a phone, open a card and use "Move to". The number on each card is the match score.</p>';
   $('main').innerHTML = h;
   $('bq').oninput = e => { boardQ = e.target.value.toLowerCase(); const pos = e.target.selectionStart; render(true); const q = $('bq'); q.focus(); q.setSelectionRange(pos, pos); };
+  if ($('undoMv')) $('undoMv').onclick = undoMoves;
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { boardOpen[b.dataset.open] = 1; render(true); });
+  let dragged = null;
+  document.querySelectorAll('.cardlet[draggable]').forEach(el => {
+    el.addEventListener('dragstart', e => { dragged = { role: el.dataset.role, cand: el.dataset.cand }; el.classList.add('drag'); e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', el.dataset.cand); } catch (x) {} });
+    el.addEventListener('dragend', () => el.classList.remove('drag'));
+  });
+  document.querySelectorAll('.col[data-col]').forEach(col => {
+    col.addEventListener('dragover', e => { if (dragged) { e.preventDefault(); col.classList.add('over'); } });
+    col.addEventListener('dragleave', () => col.classList.remove('over'));
+    col.addEventListener('drop', e => {
+      e.preventDefault(); col.classList.remove('over'); if (!dragged) return;
+      const name = col.dataset.col, p = S.pipeline.find(x => x.role === dragged.role && x.cand === dragged.cand);
+      const to = name === 'Closed' ? LOSTFOR(p.stage) : COLSTAGE[name];
+      const d = dragged; dragged = null; moveCard(d.role, d.cand, to);
+    });
+  });
 };
 
 // ---------------- Funnel planner ----------------
@@ -390,16 +473,19 @@ V.follow = () => {
 // ---------------- Notice watch ----------------
 V.notice = () => {
   const list = S.notice.filter(n => inRole(n.role.id));
-  let h = head('Notice-period watch', 'The riskiest time is after "yes". With 60–90 day notice periods, candidates drift if nobody calls, and the fee is earned only when they join. Each accepted offer gets a risk score with every point shown, and a check-in every two weeks.');
-  h += '<div class="kpis">' + kpi(list.length, 'accepted, serving notice') + kpi(list.filter(n => n.risk.band === 'High').length, 'high risk') + kpi(L(list.reduce((a, n) => a + n.p.offerCtc * E.FEE_RATE, 0)), 'fee waiting on these joins', 1) + kpi(list.length ? fmtD(list.map(n => n.p.joinDate).sort()[0]) : '–', 'first joining date') + '</div>';
-  if (!list.length) h += '<div class="card"><p class="mute">No accepted offers yet.</p></div>';
+  const nxt = n => n.risk.plan.find(x => !x.done);
+  let h = head('Notice-period watch', 'Everyone who has accepted an offer but has not joined yet. Notice periods run 30 to 90 days, and people can change their mind if nobody stays in touch, so the fee is only safe on joining day. <b>Call the red ones first.</b>');
+  h += '<div class="kpis">' + kpi(list.length, 'said yes, not joined yet') + kpi(list.filter(n => n.risk.band === 'High').length, 'high risk: call today') + kpi(L(list.reduce((a, n) => a + n.p.offerCtc * E.FEE_RATE, 0)), 'fee that depends on them joining', 1) + kpi(list.length ? fmtD(list.map(n => n.p.joinDate).sort()[0]) : '–', 'next joining date') + '</div>';
+  if (!list.length) h += '<div class="card"><p class="mute" style="margin:0">No accepted offers yet. Drag someone to Accepted on the pipeline board and they appear here.</p></div>';
   list.forEach(n => {
-    const col = { High: 'red', Medium: 'amber', Low: 'green' }[n.risk.band];
-    h += `<div class="card"><div class="row sp"><div><h2 style="margin:0">${candLink(n.c.id)}</h2><span class="sm mute">${esc(n.role.title)} · accepted ${fmtD(n.p.accepted)} · offer ${L(n.p.offerCtc)}${n.risk.hike != null ? ' (' + (n.risk.hike >= 0 ? '+' : '') + P(n.risk.hike) + '% on current)' : ''} · ${n.c.notice}-day notice · joins ${fmtD(n.p.joinDate)} · fee ${L(n.p.offerCtc * E.FEE_RATE)}</span></div><span class="chip ${col}">${n.risk.band} risk · ${n.risk.score}</span></div>`;
-    h += `<div class="g2" style="margin-top:10px"><div><table class="sm"><tbody>${n.risk.points.length ? n.risk.points.map(x => `<tr><td>${esc(x[1])}</td><td class="n" style="color:var(--red)">+${x[0]}</td></tr>`).join('') : '<tr><td class="mute">No risk signals</td><td></td></tr>'}</tbody></table><p class="sm mute">Last contact ${fmtD(n.p.lastContact || n.p.accepted)} (${n.risk.silentDays === 0 ? 'today' : n.risk.silentDays === 1 ? '1 day ago' : n.risk.silentDays + ' days ago'}). Counteroffer answer on the first call: ${esc(n.p.counteroffer || 'not asked')}.</p>${bar(n.risk.score, col === 'red' ? 'r' : col === 'amber' ? 'a' : 'gr')}</div>`;
-    h += `<div><b class="sm" style="color:var(--gold2)">Check-in plan</b><ul class="plan">${n.risk.plan.map(x => `<li class="${x.done ? 'done' : ''}"><b>${fmtD(x.date)}</b> · ${esc(x.what)}</li>`).join('')}</ul></div></div></div>`;
+    const col = { High: 'red', Medium: 'amber', Low: 'green' }[n.risk.band], x = nxt(n);
+    const todo = n.risk.band === 'High' ? 'Call today, and ask the founder for a short call with them this week.' : x ? esc(x.what) + ' by ' + fmtD(x.date) + '.' : 'Confirm the joining-day plan.';
+    h += `<div class="card"><div class="nw"><div><h2 style="margin:0 0 2px">${candLink(n.c.id)}</h2><div class="sm mute">${esc(n.role.title)} · joins ${fmtD(n.p.joinDate)}<br>fee ${L(n.p.offerCtc * E.FEE_RATE)}</div></div>`;
+    h += `<div><div class="lbl">Why</div><ul>${n.risk.points.length ? n.risk.points.map(x => `<li>${esc(x[1])}</li>`).join('') : '<li class="mute">Nothing worrying</li>'}</ul></div>`;
+    h += `<div><div class="lbl">Do next</div><div style="font-size:13.5px">${todo}</div></div><span class="chip ${col}">${n.risk.band} risk</span></div>`;
+    h += `<details class="more"><summary>Check-in plan until joining day</summary><ul class="plan">${n.risk.plan.map(x => `<li class="${x.done ? 'done' : ''}"><b>${fmtD(x.date)}</b> · ${esc(x.what)}</li>`).join('')}</ul></details></div>`;
   });
-  h += '<div class="card plain sm mute"><b style="color:var(--ink)">How the score works</b> (0–100): no contact for 7+ days +30 · would consider a counteroffer +30 (unsure +20) · 90-day notice +15 · hike under 25% +15 · no founder call since the offer +10. 50+ is High, 25–49 Medium.</div>';
+  h += '<details class="card plain sm mute more"><summary>How the risk level is decided</summary><p>Points for each warning sign: no contact for 7+ days (30), would stay for a counteroffer (30, or 20 if unsure), a 90-day notice (15), a pay rise under 25% (15), no call with the founder since the offer (10). 50 points or more is High risk, 25 to 49 Medium, below 25 Low.</p></details>';
   $('main').innerHTML = h;
 };
 
@@ -511,7 +597,8 @@ function openCand(id) {
   if (n) h += `<div class="card"><div class="row sp"><h2 style="margin:0">Notice-period risk</h2><span class="chip ${{ High: 'red', Medium: 'amber', Low: 'green' }[n.risk.band]}">${n.risk.band} · ${n.risk.score}</span></div><p class="sm">${n.risk.points.map(x => esc(x[1]) + ' (+' + x[0] + ')').join(' · ') || 'No risk signals'}</p><p class="sm mute">Joins ${fmtD(n.p.joinDate)}.${nxt ? ' Next check-in: ' + esc(nxt.what) + ' on ' + fmtD(nxt.date) + '.' : ''}</p></div>`;
   h += '<div class="card"><h2>Fit for each role</h2><table class="sm"><tbody>' + scores.map(x => `<tr><td>${esc(x.r.title)}</td><td style="width:40%">${bar(x.s.total, x.s.total >= 80 ? '' : 'a')}</td><td class="n"><b style="color:var(--gold2)">${x.s.total}</b></td></tr>`).join('') + '</tbody></table>';
   h += `<p class="sm" style="margin-bottom:0"><b>${esc(role.title)}:</b> ${esc(top.s.reasons.join(' · '))}</p><table class="sm" style="margin-top:6px"><tbody>${Object.keys(E.WEIGHTS).map(k => `<tr><td class="mute">${NAMES[k]}</td><td class="n">${top.s.parts[k]} / ${E.WEIGHTS[k]}</td></tr>`).join('')}</tbody></table></div>`;
-  if (rows.length) h += '<div class="card"><h2>Pipeline</h2><table class="sm"><tbody>' + rows.map(p => `<tr><td>${esc(roleName(p.role))}</td><td><span class="chip ${E.LOST.includes(p.stage) ? 'grey' : 'gold'}">${esc(p.stage)}</span></td><td class="mute">${[['contacted', p.contacted], ['replied', p.replied], ['to founder', p.sentToFounder], ['interview', p.interview], ['offer', p.offerDate], ['accepted', p.accepted]].filter(x => x[1]).map(x => x[0] + ' ' + fmtD(x[1])).join(' → ')}${p.why ? '<br>' + esc(p.why) : ''}${p.question ? '<br>' + esc(p.question) : ''}</td></tr>`).join('') + '</tbody></table></div>';
+  const mvOpts = p => E.BOARD.map(([n, st]) => `<option value="${esc(n)}" ${st.includes(p.stage) ? 'selected' : ''}>${esc(n)}</option>`).join('');
+  if (rows.length) h += '<div class="card"><h2>Pipeline</h2><table class="sm"><tbody>' + rows.map(p => `<tr><td>${esc(roleName(p.role))}<br><label class="dim" style="font-size:11.5px">Move to <select data-mv="${esc(p.role)}" style="min-height:28px;padding:2px 6px;font-size:12px">${mvOpts(p)}</select></label></td><td><span class="chip ${E.LOST.includes(p.stage) ? 'grey' : 'gold'}">${esc(p.stage)}</span></td><td class="mute">${[['contacted', p.contacted], ['replied', p.replied], ['to founder', p.sentToFounder], ['interview', p.interview], ['offer', p.offerDate], ['accepted', p.accepted]].filter(x => x[1]).map(x => x[0] + ' ' + fmtD(x[1])).join(' → ')}${p.why ? '<br>' + esc(p.why) : ''}${p.question ? '<br>' + esc(p.question) : ''}</td></tr>`).join('') + '</tbody></table></div>';
   if (tch.length) h += '<div class="card"><h2>Messages</h2><ul class="plan">' + tch.map(t => `<li class="${t.type === 'reply' ? 'done' : ''}"><b>${fmtD(t.date)}</b> · ${t.type === 'reply' ? 'They replied on ' : 'We sent by '}${esc(t.channel)} <span class="dim">(${esc(roleName(t.role))})</span></li>`).join('') + '</ul></div>';
   const hard = role.hard || 'owning ' + role.title.toLowerCase() + ' work from day one.';
   const dom = c.domain ? 'in ' + (c.domain === c.domain.toUpperCase() ? c.domain : c.domain.toLowerCase()) + ' ' : '';
@@ -519,6 +606,7 @@ function openCand(id) {
   h += `<div class="card"><div class="row sp"><h2 style="margin:0">First outreach for ${esc(role.title)}</h2><button class="btn" id="cpo">Copy</button></div><pre class="note" style="margin-top:10px">${esc(msg)}</pre><p class="sm dim">Order: why them, the hard problem, the pay range, then a small ask. Filled from their own data.</p></div>`;
   $('drawer').innerHTML = h; $('drawer').classList.add('open'); $('veil').classList.add('open'); $('drawer').scrollTop = 0;
   $('cx').onclick = closeCand; $('cpo').onclick = function () { copy(msg, this); }; $('cx').focus();
+  document.querySelectorAll('#drawer select[data-mv]').forEach(sel => sel.onchange = () => { const p = S.pipeline.find(x => x.role === sel.dataset.mv && x.cand === id); const to = sel.value === 'Closed' ? LOSTFOR(p.stage) : COLSTAGE[sel.value]; moveCard(sel.dataset.mv, id, to); openCand(id); });
 }
 function closeCand() { $('drawer').classList.remove('open'); $('veil').classList.remove('open'); }
 

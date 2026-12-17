@@ -61,16 +61,16 @@ Fifteen views in five groups, all driven by the same dataset.
 | Group | View | The question it answers |
 |---|---|---|
 | **Command** | Overview | How are all the searches doing, and what is the main problem in each? |
-| | Today | What do I do first? Actions are ranked by "could we lose a hire today?", then by fee. |
+| | Tasks | What do I do today, and this week? A 7-day strip, then today's tasks in three groups (do first, then, when you have time) with tick boxes and a progress bar. |
 | | Next 3 weeks | What is booked: interviews, follow-ups, notice check-ins, joining dates? |
 | **Searches** | Search health | Which stage is below its benchmark, and what is the fix? |
 | | Brief check | How many people fit every condition, and which trade-off adds the most? |
-| | Pipeline board | Where is everyone we contacted, by stage? |
+| | Pipeline board | Where is everyone we contacted, by stage? Drag a card to another column when someone replies, says yes or drops out, and every view updates. Moves stay in your browser and can be undone. |
 | | Funnel planner | To make N hires, how many people do we need to contact? |
 | **People** | Candidates | Search and filter the whole pool. Click any name for a full profile. |
 | | Matches | Who are the best matches, with the score broken into visible parts? |
 | | Follow-ups | Who needs a nudge today, whose reply is waiting on us, and which channel works? |
-| | Notice-period watch | Which accepted hire might drop out, and why, point by point? |
+| | Notice-period watch | Who said yes but has not joined yet, how risky each one is, why, and what to do next. Red means call today. |
 | **Business** | Fees & forecast | How much fee is at stake, already accepted, at risk, and likely? |
 | | Founder update | A weekly note ready to send to the founder. |
 | **Data** | Your data | Download the dataset or the template, or upload your own file. |
@@ -79,11 +79,14 @@ Fifteen views in five groups, all driven by the same dataset.
 <table>
 <tr>
 <td width="50%"><b>Brief check</b>: who survives each condition, and live sliders to test a trade-off before taking it to the founder.<br><br><img src="docs/assets/brief.webp" alt="Brief check"></td>
-<td width="50%"><b>Today</b>: one ranked list of actions, each with the reason and the fee at stake.<br><br><img src="docs/assets/today.webp" alt="Today"></td>
+<td width="50%"><b>Tasks</b>: today's tasks grouped by urgency, with a 7-day strip to see what is coming.<br><br><img src="docs/assets/today.webp" alt="Tasks"></td>
 </tr>
 <tr>
 <td width="50%"><b>Search health</b>: each stage of the funnel against a benchmark, with one specific fix for the weakest stage.<br><br><img src="docs/assets/health.webp" alt="Search health"></td>
-<td width="50%"><b>Notice-period watch</b>: drop-out risk for every accepted offer, with each point explained and a check-in plan up to joining day.<br><br><img src="docs/assets/notice.webp" alt="Notice-period watch"></td>
+<td width="50%"><b>Notice-period watch</b>: everyone who accepted but has not joined, with the risk, the reasons and the next step on one card.<br><br><img src="docs/assets/notice.webp" alt="Notice-period watch"></td>
+</tr>
+<tr>
+<td colspan="2"><b>Pipeline board</b>: drag a card from one column to the next as replies come in; tasks, search health, the forecast and the notice watch update straight away.<br><br><img src="docs/assets/board.webp" alt="Pipeline board"></td>
 </tr>
 </table>
 
@@ -106,7 +109,7 @@ Fifteen views in five groups, all driven by the same dataset.
 - **Reply rate per message:** email 18%, WhatsApp 24%, call 16%. No single channel comes close to half; the three-step sequence does the work.
 - **Money:** ₹4.8L on accepted offers, of which ₹2.3L is at risk.
 - **Forecast:** about **3.5 of 6 hires** and **₹9.2L** in expected fees if nothing changes.
-- **Today:** 9 ranked actions.
+- **Tasks:** 9 actions today.
 
 ---
 
